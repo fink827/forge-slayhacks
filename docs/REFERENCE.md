@@ -69,8 +69,8 @@ and a duty to check it against. Code: `backend/forge/systems/`.
   `PRINTING.md`, `drawing.pdf` (the assembly, then a dimensioned sheet for each made part with a hole
   table, where they can be projected), `REPORT.pdf`, parts list, assembly steps, validation report and the specification
   (`system.json`).
-- FORGE's own small model proposes a machine from a sentence, with no key ([how it is served](OWN_MODEL_SERVING.md),
-  [how it was trained](evidence/ownmodel/TRAINING.md)).
+- FORGE's own small model is not released and not on the site: it missed the bar of its sealed exam ([how it was
+  trained](evidence/ownmodel/TRAINING.md)). The code that asks a model is here ([how one is served](OWN_MODEL_SERVING.md)).
 - The Systems Architect lets a larger model (your own Gemini, Groq or OpenRouter key) propose a system that
   FORGE then builds and checks, for up to six proposals by default. It accepts a proposal that builds
   with no failed check; the benchmark also compares the request's numbers with the design. Measured on 2026-12-08 with
@@ -211,7 +211,7 @@ curl -s http://127.0.0.1:8000/api/mcp -H 'Content-Type: application/json' \
 
 ### API keys and who pays
 
-Describing a machine to FORGE's own small model needs no key. For a request on the Parts page, FORGE picks an interpreter:
+FORGE's own small model is not released, so the site has no box for it. For a request on the Parts page, FORGE picks an interpreter:
 
 1. **The visitor's own key.** Anyone can paste a key in **Settings** (or the assistant panel) and
    pick the provider: Anthropic, or the free tiers of Google Gemini, Groq or OpenRouter. It's held
@@ -546,7 +546,7 @@ cd backend && .venv/bin/python scripts/review_evidence.py    # regenerates docs/
 
 ```bash
 cd frontend && npm run test:e2e                 # 414 Playwright tests (starts/reuses both servers; latest results: 372 passed, 42 skipped; see docs/evidence/release-slayhacks-runs-2026-12-21.md); some provider tests need scripted stand-ins, and the no-key sketch case needs server vision to be disabled
-cd frontend && npm run screenshots              # regenerates the root gallery in docs/screenshots/ (37 PNGs; the 13 in docs/screenshots/systems/ come from `node shots/systems-live.mjs`, and picture 34 is photographed from a run page by `node shots/run-view.mjs <page.html> <out.png>`; the two PDF pages come from the Systems README steps in `docs/screenshots/systems/README.md`)
+cd frontend && npm run screenshots              # regenerates the root gallery in docs/screenshots/ (37 PNGs; the 13 in docs/screenshots/systems/ come from `node shots/systems-live.mjs`, and picture 34 is photographed from a run page by `node shots/run-view.mjs <page.html> <out.png>`)
 cd frontend && npm run demo-video && ../backend/.venv/bin/python video/postprocess.py
                                                       # docs/demo/forge-demo.mp4: real app, captioned;
                                                       # only logged computation waits sped up 4× (labelled)
@@ -695,7 +695,7 @@ The suite covers:
   reported otherwise.
 - Multi-part mechanisms are supported only in the bounded Systems format (up to its part, link and mate
   limits, with the supported checks); other machines are not. A caller can write its own `SystemSpec`, and the
-  app offers a single-plate starter, FORGE's own small model and the Architect.
+  app offers a single-plate starter and the Architect (with your own key).
 - Very large helical gear pairs (around 400 teeth on the gear, wide faces) can take longer than
   the 45 s CAD timeout and are stopped there.
 - Any safety certification.

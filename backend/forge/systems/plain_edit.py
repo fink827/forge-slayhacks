@@ -1056,7 +1056,7 @@ def _too_far(s: _Sentence, out: Reading, errors: list[str]) -> Reading:
         return Reading("refused", why=raw)
     pid, param, asked = sizes[0][1], sizes[0][2], float(sizes[0][3])
     d = TEMPLATES[s.res.spec.part(pid).template].param(param)
-    ref, have, unit = f"{pid}.{param}", float(s.res.values[pid][param]), definition(s.res.spec.part(pid), param)[1]
+    have, unit = float(s.res.values[pid][param]), definition(s.res.spec.part(pid), param)[1]
     less = asked < have
 
     @lru_cache(maxsize=None)

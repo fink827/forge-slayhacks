@@ -1,7 +1,6 @@
 # Builds the downloadable app on each operating system's own runner and smoke-tests it
-# (desktop/build.py, desktop/smoke_test.py). Runs when the desktop build itself changes on main
-# (desktop/** or this file) and by hand (Actions → Desktop app → Run workflow), not on every
-# push: each build takes a while and the bundles are hundreds of MB. The finished downloads of a
+# (desktop/build.py, desktop/smoke_test.py). Runs only by hand
+# (Actions → Desktop app → Run workflow): each build takes a while and the bundles are hundreds of MB. The finished downloads of a
 # run started by hand are kept as workflow artifacts for 7 days; publishing them (a GitHub Release) is a separate,
 # manual decision. On a private repository, macOS runner minutes count 10x against the
 # free monthly allowance (Windows 2x); on a public repository they are free.

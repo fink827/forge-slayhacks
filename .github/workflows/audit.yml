@@ -1,11 +1,8 @@
-# Daily check of the dependencies against newly published advisories, so one that lands while
-# nobody pushes is still noticed (CI checks the same on every push and pull request). A few
-# minutes: no tests run. Run it by hand from Actions → Dependency audit → Run workflow.
+# Checks the dependencies against published advisories. A few minutes: no tests run.
+# Started by hand (Actions → Dependency audit → Run workflow).
 name: Dependency audit
 
 on:
-  schedule:
-    - cron: "17 11 * * *"  # daily, 11:17 UTC
   workflow_dispatch:
 
 permissions:

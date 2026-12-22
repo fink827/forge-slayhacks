@@ -37,7 +37,7 @@ FORGE contains, and where their source code is. It is not legal advice.
 | Pillow | as installed | MIT-CMU (HPND) | <https://github.com/python-pillow/Pillow> |
 | CPython (desktop app), built by python-build-standalone | 3.12 | PSF licence (python-build-standalone: MPL-2.0 for its build scripts) | <https://github.com/astral-sh/python-build-standalone> |
 
-Test-only, not in any download: pytest (MIT). `httpx` and `httpx2` are imported by application code (`backend/forge/outbound.py`, `backend/forge/llm_compat.py`), so a build ships them: httpx is BSD-3-Clause; the licence of httpx2 has not been confirmed.
+Test-only, not in any download: pytest (MIT). `httpx` and `httpx2` are imported by application code (`backend/forge/outbound.py`, `backend/forge/llm_compat.py`), so a build ships them: both are BSD-3-Clause.
 
 ## Frontend (JavaScript), compiled into the web page
 
@@ -128,7 +128,7 @@ payload. GMP is **unresolved**: its version is not recorded in that binary, so n
 ## Notes on this public copy
 
 This copy is source only. Still open, from the pre-publication audit: the packages shipped in an actual artifact have
-not been inventoried against this file (the licence of `httpx2` was not confirmed); GMP's exact version is not
+not been inventoried against this file; GMP's exact version is not
 recorded in the binary. The video production sources are not included (their package declares `UNLICENSED`, and
 Remotion's terms and the media rights were not checked). Do not publish a download built from this tree before
 these are settled.

@@ -32,7 +32,7 @@ timeout", checked 2026-11-12). A "Fast" generative run takes about 1½ min and a
 at 120 s is not stated and was not tested. On one VM the only proxy is Next.js itself
 (`proxyTimeout` 600 s in `next.config.ts`) plus Caddy/nginx, which you configure.
 
-CI is set to build both images and start them on x86-64 Linux on every push to `main` (the "Docker
+CI is set to build both images and start them on x86-64 Linux when started by hand (the "Docker
 images build and start" job; the release checks below were
 also run on the development Mac and are recorded in `docs/evidence/`): the health check through the frontend proxy must report CAD, FEA
 and generative design available and no server key, and a bracket must build.

@@ -1,4 +1,4 @@
-# Runs on every pull request and every push to main, the backend tests in eight parallel jobs. The browser e2e suite is slow (~7 min plus
+# Started by hand (Actions → CI → Run workflow), the backend tests in eight parallel jobs. The browser e2e suite is slow (~7 min plus
 # setup) and uses Actions minutes, so it runs only when started by hand (Actions → CI → Run workflow).
 name: CI
 

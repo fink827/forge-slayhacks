@@ -2,7 +2,7 @@
 
 > Say how a machine should change. FORGE rebuilds it as real CAD, checks it, runs it to see what hits, and guides you through building it.
 
-> **About this copy.** This repository is a one-commit public copy of the author's development repository, made on 2026-12-22, so it carries no history; commit numbers of that history are marked as omitted. Internal working notes and 3 files over 5 MB (`docs/demo/forge-demo.mp4`, `docs/evidence/generative/bracket_part.stl`, `docs/evidence/generative/bracket_part_stress.stl`; available on request) were left out; [`NOTICE.md`](NOTICE.md) covers third-party licences and binary distribution.
+> **About this copy.** This repository is a public copy of the author's development repository, made on 2026-12-22, so it doesn't carry that history; commit numbers of that history are marked as omitted. Internal working notes and 3 files over 5 MB (`docs/demo/forge-demo.mp4`, `docs/evidence/generative/bracket_part.stl`, `docs/evidence/generative/bracket_part_stress.stl`; available on request) were left out; [`NOTICE.md`](NOTICE.md) covers third-party licences and binary distribution.
 
 ![An arm stopped on a screw head, with a tested fix](docs/screenshots/own-model/02-run-it-collision-and-fix.png)
 
@@ -118,7 +118,7 @@ FORGE's own model missed its bar and is not published. The code that asks a mode
 
 ```bash
 cd backend
-FORGE_OWN_MODEL_URL=http://127.0.0.1:8198 ./run.sh
+FORGE_OWN_MODEL_URL=http://127.0.0.1:8198 FORGE_OWN_MODEL_NAME="stand-in, not a model" ./run.sh
 ```
 
 ### With Docker
@@ -192,7 +192,7 @@ The machine code is in `backend/forge/systems/`, the lesson generator in `backen
 ## Limits
 
 - Only three things FORGE designed have been 3D-printed: a shelf bracket, a phone stand and a box with a lid. Only the bracket was load-tested,
-  once, with 13 lb (5.9 kg). No machine has been built. Results are calculations and CAD measurements. Don't rely on them where a failure could
+  once, with 13 lb (5.9 kg). It was printed in PLA; FORGE's strength calculation was for PETG, and one test doesn't prove the safety factor. No machine has been built. Results are calculations and CAD measurements. Don't rely on them where a failure could
   hurt someone.
 - FORGE's own model is not on the site: it missed its bar. It is small and can be wrong; on the sealed exam it got 21 of 48 machines
   wrong. It knows the parts FORGE has (plates, brackets, blocks, wheels, spur gears, shafts, bearings, screws and NEMA 17 motors) and only
