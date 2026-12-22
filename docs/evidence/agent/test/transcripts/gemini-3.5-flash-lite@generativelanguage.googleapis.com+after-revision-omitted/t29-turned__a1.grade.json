@@ -1,0 +1,192 @@
+{
+ "brief_id": "t29-turned",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "custom",
+  "material": "al6061",
+  "min_size_mm": [
+   40,
+   40,
+   30
+  ],
+  "max_size_mm": [
+   40,
+   40,
+   30
+  ],
+  "min_mass_g": 88.6,
+  "max_mass_g": 89.5
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Measurements * **Bounding Box (X × Y × Z):** 40.0 mm × 40.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Bounding Box (X × Y × Z):** 40.0 mm × 40.0 mm × 30.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Box (X × Y × Z):** 40.0 mm × 40.0 mm × 30.0 mm (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.7 g",
+    "value": 2.7,
+    "decimals": 1,
+    "unit": "g",
+    "context": "mm (exact) * **Material:** Aluminium 6061-T6 (2.7 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "32.987 cm³",
+    "value": 32.987,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "Aluminium 6061-T6 (2.7 g/cm³) * **Volume:** 32.987 cm³ (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "89.06 g",
+    "value": 89.06,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Volume:** 32.987 cm³ (exact) * **Mass:** 89.06 g (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "72.26 cm²",
+    "value": 72.26,
+    "decimals": 2,
+    "unit": "cm²",
+    "context": "**Mass:** 89.06 g (exact) * **Surface Area:** 72.26 cm² (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "10.00 mm",
+    "value": 10.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "cm² (exact) * **Thinnest Wall (ray-cast):** 10.00 mm min *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/kSBLnFW7Nq8ysEVMCrPeXg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "custom",
+  "name": "Aluminium Cylinder with Blind Hole",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "base_shape": "cylinder",
+   "length": 50.0,
+   "width": 50.0,
+   "height": 30.0,
+   "diameter": 40.0,
+   "inner_diameter": 20.0
+  },
+  "features": [
+   {
+    "x": 0,
+    "diameter": 20,
+    "y": 0,
+    "depth": 15,
+    "cumulative": false,
+    "op": "hole"
+   }
+  ]
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "custom",
+    "measured": "custom",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 89.5 g",
+    "measured": "89.06 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 89.06415172927065,
+    "limit": 89.5
+   },
+   {
+    "requirement": "min_mass_g",
+    "wanted": "≥ 88.6 g",
+    "measured": "89.06 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 89.06415172927065,
+    "limit": 88.6
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 40 × 40 × 30 mm (largest first)",
+    "measured": "40.00 × 40.00 × 30.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     40.0,
+     40.0,
+     30.0
+    ],
+    "limit": [
+     40.0,
+     40.0,
+     30.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 40 × 40 × 30 mm (largest first)",
+    "measured": "40.00 × 40.00 × 30.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     40.0,
+     40.0,
+     30.0
+    ],
+    "limit": [
+     40.0,
+     40.0,
+     30.0
+    ]
+   }
+  ]
+ },
+ "outcome": "passed"
+}

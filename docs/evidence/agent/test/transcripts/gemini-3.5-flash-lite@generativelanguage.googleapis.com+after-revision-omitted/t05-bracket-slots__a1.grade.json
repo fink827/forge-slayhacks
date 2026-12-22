@@ -1,0 +1,161 @@
+{
+ "brief_id": "t05-bracket-slots",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "bracket",
+  "params": {
+   "slotted_holes": {
+    "equals": true
+   },
+   "hole_diameter": {
+    "min": 6.4,
+    "max": 7.0
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Measurements & Engineering Checks * **Size:** 60.0 × 30.0 × 60.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Measurements & Engineering Checks * **Size:** 60.0 × 30.0 × 60.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Measurements & Engineering Checks * **Size:** 60.0 × 30.0 × 60.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "16.64 g",
+    "value": 16.64,
+    "decimals": 2,
+    "unit": "g",
+    "context": "30.0 × 60.0 mm (exact bounding box) * **Mass:** 16.64 g (PETG, 1.27",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(exact bounding box) * **Mass:** 16.64 g (PETG, 1.27 g/cm³) * **Hole",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.6 mm",
+    "value": 6.6,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "16.64 g (PETG, 1.27 g/cm³) * **Hole Diameter:** 6.6 mm (proper M6",
+    "found": "tool_result"
+   },
+   {
+    "text": "7.0 mm",
+    "value": 7.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Diameter:** 6.6 mm (proper M6 clearance for 6.4–7.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "6 mm",
+    "value": 6.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "leg features vertical adjustment slots with 6 mm slot",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/8Tg3FX40jQtGBkaj8BdPiw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "L-Bracket with M6 Slotted Holes",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 60.0,
+   "upright_height": 60.0,
+   "width": 30.0,
+   "thickness": 4.0,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 6.6,
+   "slotted_holes": true,
+   "slot_length": 6.0,
+   "gusset": false,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "no_warnings",
+    "wanted": "no check warns or fails",
+    "measured": "0 warn or fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "params.slotted_holes",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   },
+   {
+    "requirement": "params.hole_diameter",
+    "wanted": "6.4 ≤ x ≤ 7 mm",
+    "measured": "6.6 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.6
+   }
+  ]
+ },
+ "outcome": "passed"
+}

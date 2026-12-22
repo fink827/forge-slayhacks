@@ -1,0 +1,347 @@
+{
+ "id": "held_stand_50",
+ "kind": "near",
+ "request": "A NEMA 17 motor with a 20 mm long shaft on an L-bracket on a 150 × 100 mm base plate 8 mm thick, with a 50 mm wheel that is 12 mm wide.",
+ "date": "2026-12-08",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 10414,
+ "seconds": 6.5,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 4
+  }
+ ],
+ "notes": [
+  "The base plate is sized 150x100 mm and 8 mm thick as requested.",
+  "The NEMA 17 motor is configured with a 20 mm shaft length.",
+  "The wheel is 50 mm in diameter and 12 mm wide.",
+  "The bracket is sized from the motor's flange by links."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 3 mates hold. 3 were measured on the solids (axes in line, clearances, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (53 pairs checked). 2 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 2 × ISO 4762 M3×12, 4 × ISO 4762 M3×8. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "wheel is free away from motor (−x). Only friction in the fit holds a free part. wheel toward motor (+x): held by screw_1 after 1.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Motor stand with wheel",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 150.0,
+     "width": 100.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "nema17",
+    "name": "Motor",
+    "material": null,
+    "params": {
+     "body_length": 40.0,
+     "shaft_length": 20.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 50.0,
+     "width": 12.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bracket on the base"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket screw 2"
+   }
+  ],
+  "duty": null
+ }
+}

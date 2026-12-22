@@ -1,0 +1,100 @@
+{
+ "set": "dev",
+ "about": "One design per brief that meets its requirements, found by hand and checked by scripts/agent_brief_witness.py. It shows each brief can be solved. Never given to a model.",
+ "witness": {
+  "d01-bracket-light": {
+   "part_type": "bracket",
+   "params": {
+    "thickness": 3.0
+   }
+  },
+  "d02-wheel-clean": {
+   "part_type": "wheel",
+   "params": {
+    "diameter": 80,
+    "width": 20,
+    "bore_type": "round",
+    "bore_diameter": 6,
+    "web_position": "flush"
+   }
+  },
+  "d03-enclosure": {
+   "part_type": "enclosure",
+   "params": {
+    "length": 104,
+    "width": 74,
+    "height": 32,
+    "wall": 2.5,
+    "vent_slots": 4
+   }
+  },
+  "d04-gear-pair": {
+   "part_type": "gear_pair",
+   "params": {
+    "module": 2,
+    "pinion_teeth": 18,
+    "gear_teeth": 72
+   }
+  },
+  "d05-u-channel": {
+   "part_type": "sheet_metal_bracket",
+   "params": {
+    "form": "u_channel",
+    "thickness": 1.5,
+    "width": 60,
+    "flange_a": 25,
+    "flange_b": 40,
+    "flange_c": 25
+   }
+  },
+  "d06-plate": {
+   "part_type": "mounting_plate",
+   "material": "al6061",
+   "params": {
+    "length": 120,
+    "width": 80,
+    "thickness": 5,
+    "corner_hole_diameter": 5.5,
+    "corner_hole_inset": 8
+   }
+  },
+  "d07-standoff": {
+   "part_type": "standoff",
+   "params": {
+    "size": "m4",
+    "length": 25,
+    "across": 8,
+    "thread_depth": 8
+   }
+  },
+  "d08-pillow-block": {
+   "part_type": "bearing_housing",
+   "params": {
+    "bearing": "6001",
+    "style": "pillow_block",
+    "bolt_diameter": 5.5
+   }
+  },
+  "d09-gusset-bracket": {
+   "part_type": "bracket",
+   "params": {
+    "base_length": 60,
+    "upright_height": 50,
+    "width": 40,
+    "gusset": true,
+    "thickness": 5,
+    "gusset_size": 30
+   }
+  },
+  "d10-spacer": {
+   "part_type": "custom",
+   "material": "pom",
+   "params": {
+    "base_shape": "tube",
+    "diameter": 30,
+    "inner_diameter": 12,
+    "height": 10
+   }
+  }
+ }
+}

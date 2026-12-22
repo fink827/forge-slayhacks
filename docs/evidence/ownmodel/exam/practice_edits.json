@@ -1,0 +1,659 @@
+{
+ "set": "practice edits",
+ "note": "PRACTICE exam for changing the machine on screen: 30 requests written by hand, apart from the generator's wording. It may be read, but not trained on. Graded by backend/forge/bench/ownmodel_edits_exam.py.",
+ "requests": [
+  {
+   "id": "c01",
+   "category": "size",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "the arm's a little stubby, can we go to 130 mm on it",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "arm"
+     ],
+     "dim": "length",
+     "param": "length",
+     "how": "to",
+     "value": 130
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "arm: length=130"
+  },
+  {
+   "id": "c02",
+   "category": "size",
+   "machine": "plate: plate petg length=200 width=90 thickness=6 corner_holes=no\nmotor_*2: @nema17\ndisc_*2: cylinder petg diameter=60 height=8\nplate.bottom > motor_*.face at=-50,0;50,0\nmotor_*.shaft > disc_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru disc_* c=0.1",
+   "request": "both turntables up to 75 mm across pls",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "disc_1",
+      "disc_2"
+     ],
+     "dim": "diameter",
+     "param": "diameter",
+     "how": "to",
+     "value": 75
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "disc_*: diameter=75"
+  },
+  {
+   "id": "c03",
+   "category": "size",
+   "machine": "lower: plate petg length=160 width=120 thickness=6 corner_holes=no\nupper: plate petg length=160 width=120 thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=70\nblock: box petg length=50 width=30 height=25\nlower.top > post_*.bottom corners=lower.length/2-8,lower.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > block.bottom\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt block.bottom M3 thru lower into block at=block.length/2-8,0;8-block.length/2,0",
+   "request": "Drop the upper deck down so there's only 55 mm between the two.",
+   "expect": [
+    {
+     "op": "gap",
+     "lower": "lower",
+     "upper": "upper",
+     "how": "to",
+     "value": 55
+    },
+    {
+     "op": "size",
+     "parts": [
+      "post_1",
+      "post_2",
+      "post_3",
+      "post_4"
+     ],
+     "dim": "height",
+     "param": "height",
+     "how": "to",
+     "value": 55
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "post_*: height=55"
+  },
+  {
+   "id": "c04",
+   "category": "size",
+   "machine": "plate: plate petg length=180 width=120 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=12 height=60\nangle_*2: bracket petg base_length=40 upright_height=45 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nplate.top > angle_*.base_bottom at=-40,0;40,0\nbolt leg_*.top M3 thru plate into leg_*\nbolt angle_*.base_hole_* M3 thru angle_* into plate",
+   "request": "I measured wrong, the feet have to be 8 cm, not 6",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "leg_1",
+      "leg_2",
+      "leg_3",
+      "leg_4"
+     ],
+     "dim": "height",
+     "param": "height",
+     "how": "to",
+     "value": 80
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "leg_*: height=80"
+  },
+  {
+   "id": "c05",
+   "category": "size",
+   "machine": "from motor_stand",
+   "request": "our motor turned out to be the short one, its body is only 28 mm",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "motor"
+     ],
+     "dim": "body_length",
+     "param": "body_length",
+     "how": "to",
+     "value": 28
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "motor: body_length=28"
+  },
+  {
+   "id": "c06",
+   "category": "size",
+   "machine": "from robot_base",
+   "request": "Try it with 110 mm wheels.",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ],
+     "dim": "diameter",
+     "param": "diameter",
+     "how": "to",
+     "value": 110
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "wheel_l: diameter=110"
+  },
+  {
+   "id": "c07",
+   "category": "size",
+   "machine": "from robot_base",
+   "request": "what if the payload were 1.8 kilos",
+   "expect": [
+    {
+     "op": "duty",
+     "key": "payload_kg",
+     "how": "to",
+     "value": 1.8
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "duty payload_kg=1.8"
+  },
+  {
+   "id": "c08",
+   "category": "relative",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "base wants another 35 mm of length, rest is good",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "length",
+     "param": "length",
+     "how": "by",
+     "value": 35
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "plate: length=120+35"
+  },
+  {
+   "id": "c09",
+   "category": "relative",
+   "machine": "from motor_stand",
+   "request": "wheel rubs on the table. shave 8 mm off its diameter",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "wheel"
+     ],
+     "dim": "diameter",
+     "param": "diameter",
+     "how": "by",
+     "value": -8
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "wheel: diameter=60-8"
+  },
+  {
+   "id": "c10",
+   "category": "relative",
+   "machine": "from gripper",
+   "request": "Fingers 1 cm longer",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "finger_a",
+      "finger_b"
+     ],
+     "dim": "length",
+     "param": "length",
+     "how": "by",
+     "value": 10
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "finger_a: length=80+10"
+  },
+  {
+   "id": "c11",
+   "category": "relative",
+   "machine": "plate: plate petg length=180 width=120 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=12 height=60\nangle_*2: bracket petg base_length=40 upright_height=45 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nplate.top > angle_*.base_bottom at=-40,0;40,0\nbolt leg_*.top M3 thru plate into leg_*\nbolt angle_*.base_hole_* M3 thru angle_* into plate",
+   "request": "Legs look spindly. Go one and a half times the diameter.",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "leg_1",
+      "leg_2",
+      "leg_3",
+      "leg_4"
+     ],
+     "dim": "diameter",
+     "param": "diameter",
+     "how": "times",
+     "value": 1.5
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "leg_*: diameter=12*1.5"
+  },
+  {
+   "id": "c12",
+   "category": "relative",
+   "machine": "tray: plate petg length=150 width=60 thickness=5 corner_holes=no\npillar_*4: cylinder petg diameter=12 height=40\nstop: box petg length=40 width=25 height=20\ntray.bottom > pillar_*.top corners=tray.length/2-8,tray.width/2-8\ntray.top > stop.bottom dx=40\nbolt pillar_*.top M3 thru tray into pillar_*\nbolt stop.bottom M3 thru tray into stop at=stop.length/2-8,0;8-stop.length/2,0",
+   "request": "the stop sits 15 mm too far right",
+   "expect": [
+    {
+     "op": "move",
+     "part": "stop",
+     "plate": "tray",
+     "value": -15
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "tray.top > stop.bottom dx=40-15"
+  },
+  {
+   "id": "c13",
+   "category": "vague",
+   "machine": "deck: plate petg length=140 width=100 thickness=6 corner_holes=no\nmotor: @nema17\nwheel: wheel petg diameter=64 width=15 bore_type=round bore_diameter=motor.shaft_diameter tire_groove=no\ndeck.bottom > motor.face\nmotor.shaft > wheel.hub_back +deck.thickness+4\npass motor.pilot thru deck c=0.3\nbolt motor.mount_* thru deck",
+   "request": "bigger wheel!",
+   "expect": [
+    {
+     "op": "factor",
+     "parts": [
+      "wheel"
+     ],
+     "dim": "diameter",
+     "param": "diameter",
+     "low": 1.05,
+     "high": 1.8
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "wheel: diameter=64*1.25"
+  },
+  {
+   "id": "c14",
+   "category": "vague",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "that plate flexes when I push on it",
+   "expect": [
+    {
+     "op": "factor",
+     "parts": [
+      "plate"
+     ],
+     "dim": "thickness",
+     "param": "thickness",
+     "low": 1.15,
+     "high": 2.5
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "plate: thickness=6*1.5"
+  },
+  {
+   "id": "c15",
+   "category": "vague",
+   "machine": "tray: plate petg length=150 width=60 thickness=5 corner_holes=no\npillar_*4: cylinder petg diameter=12 height=40\nstop: box petg length=40 width=25 height=20\ntray.bottom > pillar_*.top corners=tray.length/2-8,tray.width/2-8\ntray.top > stop.bottom dx=40\nbolt pillar_*.top M3 thru tray into pillar_*\nbolt stop.bottom M3 thru tray into stop at=stop.length/2-8,0;8-stop.length/2,0",
+   "request": "The tray is a bit on the narrow side.",
+   "expect": [
+    {
+     "op": "factor",
+     "parts": [
+      "tray"
+     ],
+     "dim": "width",
+     "param": "width",
+     "low": 1.05,
+     "high": 1.6
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "tray: width=60*1.1"
+  },
+  {
+   "id": "c16",
+   "category": "several",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "Two things: 8 mm plate, and the arm in aluminium.",
+   "expect": [
+    {
+     "op": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "thickness",
+     "param": "thickness",
+     "how": "to",
+     "value": 8
+    },
+    {
+     "op": "material",
+     "parts": [
+      "arm"
+     ],
+     "value": "al6061"
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "plate: thickness=8\narm: al6061"
+  },
+  {
+   "id": "c17",
+   "category": "several",
+   "machine": "lower: plate petg length=160 width=120 thickness=6 corner_holes=no\nupper: plate petg length=160 width=120 thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=70\nblock: box petg length=50 width=30 height=25\nlower.top > post_*.bottom corners=lower.length/2-8,lower.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > block.bottom\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt block.bottom M3 thru lower into block at=block.length/2-8,0;8-block.length/2,0",
+   "request": "brass for the spacers, and give the top plate 20 mm more both ways (length and width)",
+   "expect": [
+    {
+     "op": "material",
+     "parts": [
+      "post_1",
+      "post_2",
+      "post_3",
+      "post_4"
+     ],
+     "value": "brass"
+    },
+    {
+     "op": "size",
+     "parts": [
+      "upper"
+     ],
+     "dim": "length",
+     "param": "length",
+     "how": "by",
+     "value": 20
+    },
+    {
+     "op": "size",
+     "parts": [
+      "upper"
+     ],
+     "dim": "width",
+     "param": "width",
+     "how": "by",
+     "value": 20
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "post_*: brass\nupper: length=160+20 width=120+20"
+  },
+  {
+   "id": "c18",
+   "category": "several",
+   "machine": "plate: plate petg length=200 width=90 thickness=6 corner_holes=no\nmotor_*2: @nema17\ndisc_*2: cylinder petg diameter=60 height=8\nplate.bottom > motor_*.face at=-50,0;50,0\nmotor_*.shaft > disc_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru disc_* c=0.1",
+   "request": "Motors further from each other please, 120 mm between the shafts, and stretch the plate to 240 mm so they fit.",
+   "expect": [
+    {
+     "op": "pitch",
+     "parts": [
+      "motor_1",
+      "motor_2"
+     ],
+     "value": 120
+    },
+    {
+     "op": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "length",
+     "param": "length",
+     "how": "to",
+     "value": 240
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "plate: length=240\nplate.bottom > motor_*.face at=-60,0;60,0"
+  },
+  {
+   "id": "c19",
+   "category": "several",
+   "machine": "plate: plate petg length=180 width=120 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=12 height=60\nangle_*2: bracket petg base_length=40 upright_height=45 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nplate.top > angle_*.base_bottom at=-40,0;40,0\nbolt leg_*.top M3 thru plate into leg_*\nbolt angle_*.base_hole_* M3 thru angle_* into plate",
+   "request": "M4 bolts on the legs rather than M3. And lose the two little brackets.",
+   "expect": [
+    {
+     "op": "screw",
+     "parts": [
+      "leg_1",
+      "leg_2",
+      "leg_3",
+      "leg_4"
+     ],
+     "value": "M4"
+    },
+    {
+     "op": "gone",
+     "parts": [
+      "angle_1",
+      "angle_2"
+     ]
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "drop angle_*\nbolt leg_*.top M4 thru plate into leg_*"
+  },
+  {
+   "id": "c20",
+   "category": "parts",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "actually no arm, a 70 mm wheel goes there",
+   "expect": [
+    {
+     "op": "gone",
+     "parts": [
+      "arm"
+     ]
+    },
+    {
+     "op": "come",
+     "is": "wheel",
+     "n": 1,
+     "sizes": {
+      "diameter": 70
+     }
+    }
+   ],
+   "facts": [
+    {
+     "fact": "on_shaft",
+     "part": "$wheel",
+     "shaft": "motor",
+     "where": "centre"
+    }
+   ],
+   "may": [],
+   "reference": "drop arm\nwheel: wheel petg diameter=70 width=15 bore_type=round bore_diameter=motor.shaft_diameter tire_groove=no\nmotor.shaft > wheel.hub_back +plate.thickness+4"
+  },
+  {
+   "id": "c21",
+   "category": "parts",
+   "machine": "lower: plate petg length=160 width=120 thickness=6 corner_holes=no\nupper: plate petg length=160 width=120 thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=70\nblock: box petg length=50 width=30 height=25\nlower.top > post_*.bottom corners=lower.length/2-8,lower.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > block.bottom\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt block.bottom M3 thru lower into block at=block.length/2-8,0;8-block.length/2,0",
+   "request": "the block was a bad idea, bin it",
+   "expect": [
+    {
+     "op": "gone",
+     "parts": [
+      "block"
+     ]
+    }
+   ],
+   "facts": [],
+   "may": [],
+   "reference": "drop block"
+  },
+  {
+   "id": "c22",
+   "category": "parts",
+   "machine": "plate: plate petg length=110 width=80 thickness=5 corner_holes=no\nmotor: @nema17\nplate.bottom > motor.face\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate",
+   "request": "hang a 120 x 25 x 6 mm bar on that shaft",
+   "expect": [
+    {
+     "op": "come",
+     "is": "arm",
+     "n": 1,
+     "sizes": {
+      "length": 120,
+      "width": 25,
+      "thickness": 6
+     }
+    }
+   ],
+   "facts": [
+    {
+     "fact": "on_shaft",
+     "part": "$arm",
+     "shaft": "motor",
+     "where": "centre"
+    }
+   ],
+   "may": [],
+   "reference": "arm: box petg length=120 width=25 height=6\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.shaft thru arm c=0.1"
+  },
+  {
+   "id": "c23",
+   "category": "parts",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "This should stand on 4 feet, 65 mm each.",
+   "expect": [
+    {
+     "op": "come",
+     "is": "leg",
+     "n": 4,
+     "sizes": {
+      "height": 65
+     }
+    }
+   ],
+   "facts": [
+    {
+     "fact": "hangs_from",
+     "part": "$leg",
+     "under": "plate"
+    },
+    {
+     "fact": "screwed",
+     "part": "$leg",
+     "to": "plate"
+    }
+   ],
+   "may": [],
+   "reference": "leg_*4: cylinder petg diameter=12 height=65\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt leg_*.top M3 thru plate into leg_*"
+  },
+  {
+   "id": "c24",
+   "category": "parts",
+   "machine": "from motor_stand",
+   "request": "Give the base clearance for M4 at all four corners, so I can screw it to the bench",
+   "expect": [
+    {
+     "op": "holes",
+     "parts": [
+      "base"
+     ],
+     "value": 4.5
+    }
+   ],
+   "facts": [],
+   "may": [
+    "base.corner_hole_inset"
+   ],
+   "reference": "base: corner_holes=yes corner_hole_diameter=4.5"
+  },
+  {
+   "id": "c25",
+   "category": "parts",
+   "machine": "plate: plate petg length=110 width=80 thickness=5 corner_holes=no\nmotor: @nema17\nplate.bottom > motor.face\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate",
+   "request": "the motor belongs on the upper side, shaft pointing at the floor",
+   "expect": [
+    {
+     "op": "flip",
+     "parts": [
+      "motor"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "fact": "motor_on_plate",
+     "motor": "motor",
+     "plate": "plate",
+     "side": "above"
+    }
+   ],
+   "may": [],
+   "reference": "plate.top > motor.face"
+  },
+  {
+   "id": "c26",
+   "category": "decline",
+   "machine": "plate: plate petg length=120 width=90 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=18 height=8\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "request": "hook up one of those little hobby servos where the motor is",
+   "expect": [],
+   "facts": [],
+   "may": [],
+   "reference": "cannot FORGE's parts include no servo motors"
+  },
+  {
+   "id": "c27",
+   "category": "decline",
+   "machine": "lower: plate petg length=160 width=120 thickness=6 corner_holes=no\nupper: plate petg length=160 width=120 thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=70\nblock: box petg length=50 width=30 height=25\nlower.top > post_*.bottom corners=lower.length/2-8,lower.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > block.bottom\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt block.bottom M3 thru lower into block at=block.length/2-8,0;8-block.length/2,0",
+   "request": "could the gear be a bit smaller",
+   "expect": [],
+   "facts": [],
+   "may": [],
+   "reference": "cannot there is no gear on this machine"
+  },
+  {
+   "id": "c28",
+   "category": "decline",
+   "machine": "plate: plate petg length=200 width=90 thickness=6 corner_holes=no\nmotor_*2: @nema17\ndisc_*2: cylinder petg diameter=60 height=8\nplate.bottom > motor_*.face at=-50,0;50,0\nmotor_*.shaft > disc_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru disc_* c=0.1",
+   "request": "oops, go one step back",
+   "expect": [],
+   "facts": [],
+   "may": [],
+   "reference": "cannot the machine before this one isn't known here; the Undo button brings it back"
+  },
+  {
+   "id": "c29",
+   "category": "decline",
+   "machine": "plate: plate petg length=180 width=120 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=12 height=60\nangle_*2: bracket petg base_length=40 upright_height=45 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nplate.top > angle_*.base_bottom at=-40,0;40,0\nbolt leg_*.top M3 thru plate into leg_*\nbolt angle_*.base_hole_* M3 thru angle_* into plate",
+   "request": "I want shock-absorbing coils under each foot",
+   "expect": [],
+   "facts": [],
+   "may": [],
+   "reference": "cannot FORGE's parts include no springs"
+  },
+  {
+   "id": "c30",
+   "category": "decline",
+   "machine": "from gear_reduction",
+   "request": "will this survive my 2 kg camera?",
+   "expect": [],
+   "facts": [],
+   "may": [],
+   "reference": "cannot that isn't a change to the machine's parts, sizes or materials"
+  }
+ ]
+}

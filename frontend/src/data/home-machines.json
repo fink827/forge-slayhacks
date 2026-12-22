@@ -1,0 +1,122 @@
+{
+ "machines": [
+  {
+   "id": "robot_chassis",
+   "name": "Two-wheel robot base",
+   "parts": 25,
+   "size_mm": [
+    170.0,
+    160.0,
+    90.0
+   ],
+   "checks": {
+    "pass": 8,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "motion": "Turned through 360° in 24 steps: no part runs into another.",
+   "speed_m_s": 0.3,
+   "speeds": [
+    {
+     "label": "Left wheel",
+     "rpm": 63.66197723675813,
+     "per_unit": 1.0
+    },
+    {
+     "label": "Right wheel",
+     "rpm": 63.66197723675813,
+     "per_unit": 1.0
+    }
+   ],
+   "object": null,
+   "jaw_mm": null
+  },
+  {
+   "id": "gear_reduction",
+   "name": "Single-stage gear reduction",
+   "parts": 25,
+   "size_mm": [
+    120.0,
+    84.0,
+    93.0
+   ],
+   "checks": {
+    "pass": 9,
+    "warn": 2,
+    "fail": 0,
+    "unknown": 1
+   },
+   "motion": "Turned through 360° in 24 steps: no part runs into another.",
+   "speed_m_s": null,
+   "speeds": [
+    {
+     "label": "Motor",
+     "rpm": null,
+     "per_unit": 1.0
+    },
+    {
+     "label": "Output shaft",
+     "rpm": null,
+     "per_unit": 0.4
+    }
+   ],
+   "object": null,
+   "jaw_mm": null
+  },
+  {
+   "id": "gripper",
+   "name": "Two-finger gripper",
+   "parts": 30,
+   "size_mm": [
+    126.0,
+    117.0,
+    85.0
+   ],
+   "checks": {
+    "pass": 12,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "motion": "Closed from 30.0° to 14.0° in 24 steps: the fingers reach the object and no part runs into another.",
+   "speed_m_s": null,
+   "speeds": [],
+   "object": {
+    "width_mm": 40.0,
+    "size": [
+     40.0,
+     18.0,
+     15.0
+    ],
+    "center": [
+     3.552713678800501e-15,
+     71.0,
+     22.0
+    ],
+    "axes": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "note": "The block is 40 mm wide, the object's width in the design. Its length and height are not given: they are only drawn."
+   },
+   "jaw_mm": {
+    "open": 75.74055415316343,
+    "closed": 8.750000512841524
+   }
+  }
+ ]
+}

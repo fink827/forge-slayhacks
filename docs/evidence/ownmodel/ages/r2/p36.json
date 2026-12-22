@@ -1,0 +1,20 @@
+{
+ "n": 1,
+ "answer": "cannot FORGE's parts include no solenoids",
+ "kind": "decline",
+ "reason": "FORGE's parts include no solenoids",
+ "error": "",
+ "built": false,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "sound": false,
+ "stop": true,
+ "grade": {
+  "pass": true,
+  "declined": true,
+  "why": [],
+  "reason": "FORGE's parts include no solenoids"
+ },
+ "seconds": 17.4
+}

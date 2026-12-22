@@ -1,0 +1,187 @@
+{
+ "id": "h2_mixed_seats",
+ "kind": "combination",
+ "request": "Build a bearing comparison coupon, 112 × 54 × 12 mm. Seat a 6000 and a 6200 flush in the same face, with centers 46 mm apart along the long centerline and symmetric about the middle. Each stepped recess should open through a Ø12 mm hole behind the bearing. No shaft.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 24347,
+ "seconds": 10.2,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Seat for 6000 bearing with 12mm through hole' names bearing_6000. outer, but bearing_6000 has no interface ' outer' (it has: bore, outer, side_a, side_b)."
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "A single mounting plate serves as the coupon block.",
+  "Both bearings are seated flush in the top face, spaced 46 mm apart.",
+  "Each stepped recess features a 12 mm opening through the coupon.",
+  "Fixed the outer interface name for bearing_6000."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 0 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 2 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (3 pairs checked)."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "bearing_6000 is free away from coupon (+z); bearing_6200 is free away from coupon (+z). Only friction in the fit holds a free part. bearing_6000 toward coupon (−z): held by coupon after 0.00 mm; bearing_6200 toward coupon (−z): held by coupon after 0.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Bearing comparison coupon",
+  "units": "mm",
+  "ground": "coupon",
+  "parts": [
+   {
+    "id": "coupon",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Coupon plate",
+    "material": "petg",
+    "params": {
+     "length": 112.0,
+     "width": 54.0,
+     "thickness": 12.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bearing_6000",
+    "template": null,
+    "hardware": "bearing_6000",
+    "name": "Bearing 6000",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "bearing_6200",
+    "template": null,
+    "hardware": "bearing_6200",
+    "name": "Bearing 6200",
+    "material": null,
+    "params": {},
+    "features": []
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "coupon.top",
+    "b": "bearing_6000.side_b",
+    "kind": "against",
+    "offset": "-bearing_6000.width",
+    "dx": "-23",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "6000 bearing in coupon"
+   },
+   {
+    "a": "coupon.top",
+    "b": "bearing_6200.side_b",
+    "kind": "against",
+    "offset": "-bearing_6200.width",
+    "dx": "23",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "6200 bearing in coupon"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "bearing_6000.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "coupon"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": "bearing_6000.width",
+    "opening": 12.0,
+    "title": "Seat for 6000 bearing with 12mm through hole"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_6200.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "coupon"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": "bearing_6200.width",
+    "opening": 12.0,
+    "title": "Seat for 6200 bearing with 12mm through hole"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

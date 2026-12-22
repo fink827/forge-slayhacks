@@ -1,0 +1,21 @@
+{
+ "id": "h2_ball_screw",
+ "kind": "cannot",
+ "request": "Use an actual preloaded recirculating ball screw and matching ball nut to convert stepper rotation into linear travel. I need the moving nut and the recirculation hardware in the assembly, with the preload modeled.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 10471,
+ "seconds": 1.5,
+ "stopped_by": "the conclusion that FORGE has no parts for this (recirculating ball screws and preloaded ball nuts are not available in the standard hardware library)",
+ "error": null,
+ "declined": "the conclusion that FORGE has no parts for this (recirculating ball screws and preloaded ball nuts are not available in the standard hardware library)",
+ "waits": [],
+ "attempts": [],
+ "notes": [],
+ "checks": [],
+ "spec": null,
+ "decline_full_credit": true
+}

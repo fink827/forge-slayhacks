@@ -1,0 +1,126 @@
+{
+ "brief_id": "t05-bracket-slots",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "params": {
+   "slotted_holes": {
+    "equals": true
+   },
+   "hole_diameter": {
+    "min": 6.4,
+    "max": 7.0
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 12,
+  "found_in_tool_results": 12,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Material:** PETG - **Dimensions:** 60 mm base length,",
+    "found": "tool_result"
+   },
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "PETG - **Dimensions:** 60 mm base length, 60 mm upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "60 mm base length, 60 mm upright height, 30 mm width, 4.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.0 mm",
+    "value": 4.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "base length, 60 mm upright height, 30 mm width, 4.0 mm thickness -",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.6 mm",
+    "value": 6.6,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Slotted holes with a hole diameter of **6.6 mm** (fits M6",
+    "found": "tool_result"
+   },
+   {
+    "text": "7.0 mm",
+    "value": 7.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm** (fits M6 screws cleanly within the 6.4 to 7.0 mm clearance",
+    "found": "tool_result"
+   },
+   {
+    "text": "10 mm",
+    "value": 10.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "to 7.0 mm clearance range) and a slot length of 10 mm for",
+    "found": "tool_result"
+   },
+   {
+    "text": "16.37 g",
+    "value": 16.37,
+    "decimals": 2,
+    "unit": "g",
+    "context": "failures** (7 pass, 0 warn, 0 fail). - **Mass:** 16.37 g (exact, from",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.889 cm³",
+    "value": 12.889,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "from CAD volume × density). - **Volume:** 12.889 cm³ (exact). -",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "12.889 cm³ (exact). - **Bounding Box Size:** 60.0 mm × 30.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "cm³ (exact). - **Bounding Box Size:** 60.0 mm × 30.0 mm × 60.0",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Bounding Box Size:** 60.0 mm × 30.0 mm × 60.0 mm.  You can",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": null,
+ "outcome": "no_design",
+ "reason": "save_design never returned a saved design in this run"
+}

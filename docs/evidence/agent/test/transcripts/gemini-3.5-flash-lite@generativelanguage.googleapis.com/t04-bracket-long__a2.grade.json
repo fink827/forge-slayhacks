@@ -1,0 +1,110 @@
+{
+ "brief_id": "t04-bracket-long",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 30,
+  "params": {
+   "base_length": {
+    "equals": 80
+   },
+   "upright_height": {
+    "equals": 60
+   }
+  },
+  "load": {
+   "load_kg": 20,
+   "min_safety_factor": 2
+  }
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://localhost:3000/s/WiRRJPrlOcFDaczdO_52rg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG L-Bracket 80x60 Gusset",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 80.0,
+   "upright_height": 60.0,
+   "width": 30.0,
+   "thickness": 5.0,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 4.0,
+   "gusset_size": 30.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 30 g",
+    "measured": "27.68 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 27.67544976070473,
+    "limit": 30
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 2 under 196.1 N (≈ 20.00 kg)",
+    "measured": "2.45",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (28,165 10-node quadratic tetrahedrons, 2.64 mm): tensile strength of PETG (50 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 2.4527776994233053,
+    "limit": 2
+   },
+   {
+    "requirement": "params.base_length",
+    "wanted": "= 80 mm",
+    "measured": "80.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 80.0
+   },
+   {
+    "requirement": "params.upright_height",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

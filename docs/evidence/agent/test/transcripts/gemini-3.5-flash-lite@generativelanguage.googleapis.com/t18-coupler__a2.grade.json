@@ -1,0 +1,252 @@
+{
+ "brief_id": "t18-coupler",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "shaft_coupler",
+  "params": {
+   "length": {
+    "equals": 30
+   },
+   "bore_a_type": {
+    "equals": "round"
+   },
+   "bore_a_diameter": {
+    "equals": 6.35
+   },
+   "bore_b_type": {
+    "equals": "d_shaft"
+   },
+   "bore_b_diameter": {
+    "equals": 8
+   },
+   "set_screws": {
+    "equals": 2
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 14,
+  "found_in_tool_results": 14,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "19.0 mm",
+    "value": 19.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(Exact CAD & FEA Code) * **Overall Size:** 19.0 mm outer",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Overall Size:** 19.0 mm outer diameter × 30.0 mm length (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "19.0 mm",
+    "value": 19.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "diameter × 30.0 mm length (exact bounding box: 19.0 × 19.0 × 30.0 mm) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "19.0 mm",
+    "value": 19.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "diameter × 30.0 mm length (exact bounding box: 19.0 × 19.0 × 30.0 mm) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "diameter × 30.0 mm length (exact bounding box: 19.0 × 19.0 × 30.0 mm) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "× 19.0 × 30.0 mm) * **Material:** PETG (density 1.27 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "9.03 g",
+    "value": 9.03,
+    "decimals": 2,
+    "unit": "g",
+    "context": "PETG (density 1.27 g/cm³) * **Mass:** 9.03 g (volume 7.11",
+    "found": "tool_result"
+   },
+   {
+    "text": "7.11 cm³",
+    "value": 7.11,
+    "decimals": 2,
+    "unit": "cm³",
+    "context": "(density 1.27 g/cm³) * **Mass:** 9.03 g (volume 7.11 cm³, surface area",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.93 cm²",
+    "value": 30.93,
+    "decimals": 2,
+    "unit": "cm²",
+    "context": "**Mass:** 9.03 g (volume 7.11 cm³, surface area 30.93 cm²) * **Bore",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.35 mm",
+    "value": 6.35,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "7.11 cm³, surface area 30.93 cm²) * **Bore A:** 6.35 mm round shaft",
+    "found": "tool_result"
+   },
+   {
+    "text": "15 mm",
+    "value": 15.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "cm²) * **Bore A:** 6.35 mm round shaft bore (15 mm depth) with 2",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "screw holes (tap-drill Ø2.5 mm) * **Bore B:** 8.0 mm D-shaft bore",
+    "found": "tool_result"
+   },
+   {
+    "text": "15 mm",
+    "value": 15.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Ø2.5 mm) * **Bore B:** 8.0 mm D-shaft bore (15 mm depth) with 2",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.22 mm",
+    "value": 3.22,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "holes (tap-drill Ø2.5 mm) * **Thinnest Wall:** 3.22 mm measured",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/jy6pJoFYjValnIxu3SrHrQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "shaft_coupler",
+  "name": "Rigid Shaft Coupler (6.35 mm to 8 mm D-shaft)",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 30.0,
+   "outer_diameter": 19.0,
+   "bore_a_type": "round",
+   "bore_a_diameter": 6.35,
+   "bore_a_depth": 15.0,
+   "bore_b_type": "d_shaft",
+   "bore_b_diameter": 8.0,
+   "bore_b_depth": 15.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.15,
+   "set_screws": 2,
+   "set_screw_diameter": 2.5,
+   "clamp_slot": false,
+   "slot_width": 1.0,
+   "chamfer": 0.5
+  },
+  "features": []
+ },
+ "check": {
+  "met": 9,
+  "total": 9,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "shaft_coupler",
+    "measured": "shaft_coupler",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 7 checks of this part"
+   },
+   {
+    "requirement": "no_warnings",
+    "wanted": "no check warns or fails",
+    "measured": "0 warn or fail",
+    "passed": true,
+    "how": "status of FORGE's 7 checks of this part"
+   },
+   {
+    "requirement": "params.length",
+    "wanted": "= 30 mm",
+    "measured": "30.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 30.0
+   },
+   {
+    "requirement": "params.bore_a_type",
+    "wanted": "= round",
+    "measured": "round",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "round"
+   },
+   {
+    "requirement": "params.bore_a_diameter",
+    "wanted": "= 6.35 mm",
+    "measured": "6.35 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.35
+   },
+   {
+    "requirement": "params.bore_b_type",
+    "wanted": "= d_shaft",
+    "measured": "d_shaft",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "d_shaft"
+   },
+   {
+    "requirement": "params.bore_b_diameter",
+    "wanted": "= 8 mm",
+    "measured": "8.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8.0
+   },
+   {
+    "requirement": "params.set_screws",
+    "wanted": "= 2",
+    "measured": "2",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 2
+   }
+  ]
+ },
+ "outcome": "passed"
+}

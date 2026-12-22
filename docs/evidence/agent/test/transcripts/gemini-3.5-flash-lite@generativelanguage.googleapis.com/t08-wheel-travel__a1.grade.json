@@ -1,0 +1,145 @@
+{
+ "brief_id": "t08-wheel-travel",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "wheel",
+  "derived": {
+   "Circumference": {
+    "min": 249,
+    "max": 251
+   }
+  }
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "250.0 mm",
+    "value": 250.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "I have designed the robot wheel to roll exactly **250.0 mm** forward per",
+    "found": "tool_result"
+   },
+   {
+    "text": "79.58 mm",
+    "value": 79.58,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Summary & Measurements * **Outer Diameter:** 79.58 mm * **Width:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "20.0 mm",
+    "value": 20.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Outer Diameter:** 79.58 mm * **Width:** 20.0 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "250.0 mm",
+    "value": 250.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "20.0 mm * **Circumference / Travel per rev:** 250.0 mm * **Bore:** 4",
+    "found": "tool_result"
+   },
+   {
+    "text": "4 mm",
+    "value": 4.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "/ Travel per rev:** 250.0 mm * **Bore:** 4 mm D-shaft (with",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.1 mm",
+    "value": 0.1,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "rev:** 250.0 mm * **Bore:** 4 mm D-shaft (with 0.1 mm print",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.66 g",
+    "value": 50.66,
+    "decimals": 2,
+    "unit": "g",
+    "context": "PLA (Density: $1.24\\text{ g/cm}^3$) * **Mass:** 50.66 g *",
+    "found": "tool_result"
+   },
+   {
+    "text": "250 mm",
+    "value": 250.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "3MF, and USDZ files at the following link: [View 250mm Travel Robot",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/mCB5oDH3IfGNMA6y4cc8Jw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "wheel",
+  "name": "250mm Travel Robot Wheel",
+  "material": "pla",
+  "units": "mm",
+  "params": {
+   "diameter": 79.577,
+   "width": 20.0,
+   "rim_thickness": 5.0,
+   "web_thickness": 4.0,
+   "web_position": "flush",
+   "hub_diameter": 14.0,
+   "hub_extension": 0.0,
+   "bore_type": "d_shaft",
+   "bore_diameter": 4.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.1,
+   "tire_groove": false,
+   "tire_groove_width": 9.0,
+   "tire_groove_depth": 2.0,
+   "traction_grooves": 0,
+   "traction_groove_width": 1.5,
+   "traction_groove_depth": 1.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 10.0,
+   "mounting_holes": 0,
+   "mounting_hole_diameter": 3.2,
+   "mounting_hole_pcd": 22.0,
+   "edge_fillet": 0.0,
+   "edge_chamfer": 0.0,
+   "include_tire": false,
+   "tire_thickness": 3.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 2,
+  "total": 2,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "wheel",
+    "measured": "wheel",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "derived.Circumference",
+    "wanted": "249 ≤ x ≤ 251",
+    "measured": "250.0 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 250.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

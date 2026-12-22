@@ -1,0 +1,195 @@
+{
+ "brief_id": "d06-plate",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "mounting_plate",
+  "material": "al6061",
+  "max_mass_g": 135,
+  "min_size_mm": [
+   120,
+   80,
+   5
+  ],
+  "max_size_mm": [
+   120,
+   80,
+   5
+  ],
+  "params": {
+   "corner_holes": {
+    "equals": true
+   },
+   "corner_hole_diameter": {
+    "min": 5.3,
+    "max": 5.8
+   }
+  }
+ },
+ "numbers": {
+  "stated": 6,
+  "found_in_tool_results": 6,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "120.00 mm",
+    "value": 120.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Measurements & Specifications * **Dimensions:** 120.00 × 80.00 × 5.00 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "80.00 mm",
+    "value": 80.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Measurements & Specifications * **Dimensions:** 120.00 × 80.00 × 5.00 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.00 mm",
+    "value": 5.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Measurements & Specifications * **Dimensions:** 120.00 × 80.00 × 5.00 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.7 g",
+    "value": 2.7,
+    "decimals": 1,
+    "unit": "g",
+    "context": "box) * **Material:** Aluminium 6061-T6 (density 2.7 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "128.22 g",
+    "value": 128.22,
+    "decimals": 2,
+    "unit": "g",
+    "context": "6061-T6 (density 2.7 g/cm³) * **Mass:** 128.22 g (well under",
+    "found": "tool_result"
+   },
+   {
+    "text": "135 g",
+    "value": 135.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "2.7 g/cm³) * **Mass:** 128.22 g (well under the 135 g limit) *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/0_fvlhPg_kumCTbxhj6dFA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "mounting_plate",
+  "name": "Mounting Plate 120x80 M5",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "length": 120.0,
+   "width": 80.0,
+   "thickness": 5.0,
+   "corner_radius": 4.0,
+   "corner_holes": true,
+   "corner_hole_diameter": 5.3,
+   "corner_hole_inset": 6.0,
+   "pattern": "none",
+   "grid_rows": 2,
+   "grid_cols": 2,
+   "grid_spacing_x": 31.0,
+   "grid_spacing_y": 31.0,
+   "circle_count": 6,
+   "circle_pcd": 40.0,
+   "pattern_hole_diameter": 3.4,
+   "center_hole_diameter": 0.0,
+   "countersink": false,
+   "countersink_diameter": 6.5,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 7,
+  "total": 7,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "mounting_plate",
+    "measured": "mounting_plate",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 135 g",
+    "measured": "128.22 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 128.22324495504435,
+    "limit": 135
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 120 × 80 × 5 mm (largest first)",
+    "measured": "120.00 × 80.00 × 5.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     120.0,
+     80.0,
+     5.0
+    ],
+    "limit": [
+     120.0,
+     80.0,
+     5.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 120 × 80 × 5 mm (largest first)",
+    "measured": "120.00 × 80.00 × 5.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     120.0,
+     80.0,
+     5.0
+    ],
+    "limit": [
+     120.0,
+     80.0,
+     5.0
+    ]
+   },
+   {
+    "requirement": "params.corner_holes",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   },
+   {
+    "requirement": "params.corner_hole_diameter",
+    "wanted": "5.3 ≤ x ≤ 5.8 mm",
+    "measured": "5.3 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 5.3
+   }
+  ]
+ },
+ "outcome": "passed"
+}

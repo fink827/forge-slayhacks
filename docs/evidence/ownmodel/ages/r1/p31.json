@@ -1,0 +1,15 @@
+{
+ "n": 1,
+ "answer": "name Plate with motors and arm\nplate: plate petg length=160 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\narm_*2: box petg length=80 width=20 height=10\nplate.top > motor_*.face at=-35,0;35,0\nmotor_*.shaft > arm_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru arm_* c=0.1",
+ "kind": "spec",
+ "reason": "",
+ "error": "",
+ "built": true,
+ "problems": [
+  "Interference between parts: 1 pair of parts overlap: arm_1 and arm_2 by 2000.00 mm³"
+ ],
+ "advice": [],
+ "feedback": "FORGE built and checked that. It is not acceptable yet:\n- Interference between parts: 1 pair of parts overlap: arm_1 and arm_2 by 2000.00 mm³\nAnswer with the whole corrected answer.",
+ "grade": null,
+ "seconds": 65.7
+}

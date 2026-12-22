@@ -1,0 +1,437 @@
+{
+ "source": "docs/evidence/systems/architect_runs/heldout2/ARCHITECT_HELDOUT_2.md",
+ "requests": [
+  {
+   "id": "h2_lap_splice",
+   "kind": "far",
+   "request": "Join a 96 × 34 × 9 mm strip and a 76 × 34 × 5 mm strip end to end with a 24 mm lap. Put the thinner strip on top and run two M3 screws down through it into the thick strip.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      96,
+      34
+     ],
+     "thickness": 9
+    },
+    {
+     "plate": [
+      76,
+      34
+     ],
+     "thickness": 5
+    },
+    {
+     "screws": 2
+    }
+   ]
+  },
+  {
+   "id": "h2_opposed_fences",
+   "kind": "far",
+   "request": "Make a bench guide from a 160 × 94 × 10 mm base and two mirror-facing L brackets. Each bracket has a 32 mm foot, a 38 mm upright, a width of 48 mm and 5 mm stock. Leave a 44 mm clear channel between the two upright faces facing the channel. Bolt each foot to the base with two M3 screws.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      160,
+      94
+     ],
+     "thickness": 10
+    },
+    {
+     "template": "bracket",
+     "params": {
+      "base_length": 32,
+      "upright_height": 38,
+      "width": 48,
+      "thickness": 5
+     },
+     "n": 2
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "h2_bench_feet",
+   "kind": "far",
+   "request": "Give me a 126 × 82 × 8 mm bench plate with four separate Ø18 × 12 mm cylindrical feet. Put the feet underneath on a centered 96 × 54 mm rectangular pattern, and secure each with its own M3 screw from above.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      126,
+      82
+     ],
+     "thickness": 8
+    },
+    {
+     "disc": 18,
+     "width": 12,
+     "n": 4
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "h2_inspection_bridge",
+   "kind": "far",
+   "request": "I need a freestanding inspection bridge. The crosspiece is 142 × 46 × 8 mm. Use two solid 28 × 46 mm end blocks, 34 mm tall, with their outer faces flush with the crosspiece ends. Screw down into each block with two M4 screws. Leave the passage open underneath.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      142,
+      46
+     ],
+     "thickness": 8
+    },
+    {
+     "template": "custom",
+     "params": {
+      "length": 28,
+      "width": 46,
+      "height": 34
+     },
+     "n": 2
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "h2_guide_insert",
+   "kind": "far",
+   "request": "A replaceable guide insert for a fixture: Ø32 mm outside, Ø14 mm through bore, 16 mm tall. Sit it centered on a 92 × 70 × 8 mm shoe with a matching Ø14 mm through-hole. Fasten the insert with three M3 screws from beneath the shoe on a Ø24 mm bolt circle.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      92,
+      70
+     ],
+     "thickness": 8
+    },
+    {
+     "disc": 32,
+     "width": 16,
+     "n": 1
+    },
+    {
+     "template": "custom",
+     "params": {
+      "inner_diameter": 14,
+      "diameter": 32,
+      "height": 16
+     }
+    },
+    {
+     "screws": 3
+    }
+   ]
+  },
+  {
+   "id": "h2_pin_gauge",
+   "kind": "far",
+   "request": "Model a Ø10 × 46 mm loose gauge pin centered through a 68 × 46 × 12 mm rectangular gauge block. Leave 0.30 mm diametral clearance and center the pin through the thickness so the same length sticks out on either side.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      68,
+      46
+     ],
+     "thickness": 12
+    },
+    {
+     "rod": [
+      10,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2_nesting_demo",
+   "kind": "far",
+   "request": "For a nesting sample, make three separate concentric pieces. Start with a flat Ø76 × 8 mm base. Seat a Ø30 mm solid plug, 11 mm tall, at its center. Around the plug put a Ø54 mm outside ring, 8 mm tall, with 0.40 mm clearance across the diameter. Plug and ring both sit directly on the base.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "disc": 76,
+     "width": 8,
+     "n": 1
+    },
+    {
+     "disc": 30,
+     "width": 11,
+     "n": 1
+    },
+    {
+     "disc": 54,
+     "width": 8,
+     "n": 1
+    },
+    {
+     "template": "custom",
+     "params": {
+      "diameter": 54,
+      "height": 8,
+      "inner_diameter": 30.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "h2_capture",
+   "kind": "combination",
+   "request": "I need a three-piece retaining sandwich: a 106 × 78 × 10 mm lower plate, a Ø68 × 7 mm round mask with a Ø36 mm clear center, and an 82 × 62 × 5 mm top cover. Center all three and clamp them together with four M3 screws through both upper pieces into the lower plate.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      106,
+      78
+     ],
+     "thickness": 10
+    },
+    {
+     "plate": [
+      82,
+      62
+     ],
+     "thickness": 5
+    },
+    {
+     "disc": 68,
+     "width": 7,
+     "n": 1
+    },
+    {
+     "template": "custom",
+     "params": {
+      "diameter": 68,
+      "height": 7,
+      "inner_diameter": 36
+     }
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "h2_blind_seat",
+   "kind": "far",
+   "request": "Put one 626 bearing in the middle of a 64 × 56 × 10 mm coupon. It should sit flush in a blind pocket entered from above, with solid material below the pocket. Leave this as a bearing-seat sample without a shaft.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      64,
+      56
+     ],
+     "thickness": 10
+    },
+    {
+     "hardware_prefix": "bearing_626"
+    }
+   ]
+  },
+  {
+   "id": "h2_mixed_seats",
+   "kind": "combination",
+   "request": "Build a bearing comparison coupon, 112 × 54 × 12 mm. Seat a 6000 and a 6200 flush in the same face, with centers 46 mm apart along the long centerline and symmetric about the middle. Each stepped recess should open through a Ø12 mm hole behind the bearing. No shaft.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      112,
+      54
+     ],
+     "thickness": 12
+    },
+    {
+     "hardware_prefix": "bearing_6000"
+    },
+    {
+     "hardware_prefix": "bearing_6200"
+    }
+   ]
+  },
+  {
+   "id": "h2_motor_coupon",
+   "kind": "far",
+   "request": "Make a 92 × 66 × 9 mm motor-fit coupon for a generic NEMA 17 with a 36 mm body and a 30 mm shaft. Set the shaft axis 17 mm from the plate center along the long direction. The motor bolts to the back with all four mounting screws, and the pilot and shaft must pass into or through the plate as appropriate. Leave the shaft bare.",
+   "expect": [
+    {
+     "plate": [
+      92,
+      66
+     ],
+     "thickness": 9
+    },
+    {
+     "motors": [
+      "nema17"
+     ],
+     "n": 1
+    },
+    {
+     "motor_option": "body_length",
+     "is": 36
+    },
+    {
+     "motor_option": "shaft_length",
+     "is": 30
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "h2_dual_face",
+   "kind": "combination",
+   "request": "Use a single 166 × 82 × 9 mm plate as a two-sided motor fit-up. Fit two StepperOnline 17HS19-2004S1 motors flush on opposite faces, at 39 mm each side of center along the long axis. Each shaft must come out the far side of its own mounting face. Use all four mounting screws on each motor. No wheels or gears.",
+   "expect": [
+    {
+     "plate": [
+      166,
+      82
+     ],
+     "thickness": 9
+    },
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 2
+    },
+    {
+     "screws": 8
+    }
+   ]
+  },
+  {
+   "id": "h2_corner_fixture",
+   "kind": "far",
+   "request": "A corner locating jig for the bench: 132 × 116 × 9 mm base, two identical L brackets with 30 mm feet, 32 mm upright legs, 36 mm widths and 5 mm stock. Put them at right angles to make two adjacent sides of a square pocket, with both feet outside the pocket. The upright faces facing the pocket should each be 25 mm from the base center. Two M3 bolts per bracket.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      132,
+      116
+     ],
+     "thickness": 9
+    },
+    {
+     "template": "bracket",
+     "params": {
+      "base_length": 30,
+      "upright_height": 32,
+      "width": 36,
+      "thickness": 5
+     },
+     "n": 2
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "h2_ball_screw",
+   "kind": "cannot",
+   "cannot": true,
+   "request": "Use an actual preloaded recirculating ball screw and matching ball nut to convert stepper rotation into linear travel. I need the moving nut and the recirculation hardware in the assembly, with the preload modeled.",
+   "expect": []
+  },
+  {
+   "id": "h2_vacuum_pickup",
+   "kind": "cannot",
+   "cannot": true,
+   "request": "Make a vacuum pickup head with a functioning pump, flexible suction cup and sealed vacuum circuit. The acceptance check must establish that the cup will hold a porous workpiece when the pump runs.",
+   "expect": []
+  },
+  {
+   "id": "h2_catalog_servo",
+   "kind": "cannot",
+   "cannot": true,
+   "request": "Build the linkage around the exact purchased Hitec HS-55 servo with its real spline and matching horn. The servo and horn must appear as the specified bought parts in the bill of materials.",
+   "expect": []
+  }
+ ]
+}

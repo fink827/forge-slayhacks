@@ -1,0 +1,399 @@
+[
+ {
+  "id": "p01",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor bracket and wheel\nplate: plate petg length=110 width=75 thickness=7 corner_holes=no\nbracket: bracket petg base_length=50 upright_height=motor.flange+bracket.thickness+10 width=motor.flange+4 thickness=4 upright_holes=0 hole_diameter=3.4\nmotor: @nema17 body_length=34\nwheel: wheel petg diameter=70 width=18 bore_type=round bore_diameter=motor.shaft_diameter tire_groove=no\nplate.top > bracket.base_bottom dx=-(plate.length/2-bracket.base_length/2)\nbracket.upright_inner > motor.face\nmotor.shaft > wheel.hub_back +bracket.thickness+4\npass motor.pilot thru bracket c=0.3\nbolt motor.mount_* thru bracket\nbolt bracket.base_hole_* M3 thru bracket into plate"
+  ]
+ },
+ {
+  "id": "p02",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from robot_base\ndeck: length=190 width=135\nwheel_l: diameter=100\nduty payload_kg=2 slope_deg=4"
+  ]
+ },
+ {
+  "id": "p03",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from gear_reduction\npinion: module=1.5\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nduty load_torque_ncm=80"
+  ]
+ },
+ {
+  "id": "p04",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from gripper\nfinger_a: length=90 width=14\nduty object_width=35 payload_kg=0.08"
+  ]
+ },
+ {
+  "id": "p05",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from motor_stand\nbase: length=100 width=80 thickness=5\nmotor: body_length=60 shaft_length=30\nwheel: diameter=50"
+  ]
+ },
+ {
+  "id": "p06",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from robot_base\ndeck: length=203.2 width=127\nwheel_l: diameter=101.6"
+  ]
+ },
+ {
+  "id": "p07",
+  "kind": "near",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from gear_reduction\npinion: teeth=24 module=1.25\ngear: teeth=48\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nduty load_torque_ncm=100"
+  ]
+ },
+ {
+  "id": "p08",
+  "kind": "near",
+  "pass": false,
+  "why": [
+   "Line 6: 'wheel' needs what it is right after the colon: @ and a library item, or one of plate, gear, box, cylinder, tube, bracket, wheel; not 'diameter=60'."
+  ],
+  "answers": [
+   "from motor_stand\ndrop wheel\nbase: length=90 width=90 thickness=4\nmotor: body_length=48\nbracket: base_length=60\nwheel: diameter=60 width=20",
+   "from motor_stand\ndrop wheel\nbase: length=90 width=90 thickness=4\nmotor: body_length=48\nbracket: base_length=60\nwheel: diameter=60 width=20",
+   "from motor_stand\ndrop wheel\nbase: length=90 width=90 thickness=4\nmotor: body_length=48\nbracket: base_length=60\nwheel: diameter=60 width=20"
+  ]
+ },
+ {
+  "id": "p09",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Two plates\nlower: plate petg length=140 width=60 thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=4 corner_holes=no\npost_*6: cylinder petg diameter=10 height=28\nlower.top > post_*.bottom at=upper.length/2-8,upper.width/2-8;0,upper.width/2-8;-(upper.length/2-8),upper.width/2-8;upper.length/2-8,-(upper.width/2-8);0,-(upper.width/2-8);-(upper.length/2-8),-(upper.width/2-8)\nlower.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*"
+  ]
+ },
+ {
+  "id": "p10",
+  "kind": "compose",
+  "pass": false,
+  "why": [
+   "a check failed: Interference between parts: 12 pairs of parts overlap: screw_1 and screw_5 by 51.13 mm³; screw_2 and screw_6 by 51.13 mm³; screw_3 and screw_7 by 51.13 mm³"
+  ],
+  "answers": [
+   "name Plate with a cover\nplate: plate petg length=150 width=100 thickness=6 corner_holes=no\ncover: plate petg length=150 width=100 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=14 height=80\nplate.top > cover.bottom\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt cover.bottom M3 thru plate into cover corners=cover.length/2-7,cover.width/2-7\nbolt leg_*.top M3 thru plate into leg_*",
+   "name Plate with a cover\nplate: plate petg length=150 width=100 thickness=6 corner_holes=no\ncover: plate petg length=150 width=100 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=14 height=80\nplate.top > cover.bottom\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt cover.bottom M3 thru plate into cover corners=cover.length/2-7,cover.width/2-7\nbolt leg_*.top M3 thru plate into leg_*",
+   "name Plate with a cover on legs\nplate: plate petg length=150 width=100 thickness=6 corner_holes=no\ncover: plate petg length=150 width=100 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=14 height=80\nplate.top > cover.bottom\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt cover.bottom M3 thru plate into cover corners=cover.length/2-7,cover.width/2-7\nbolt leg_*.top M3 thru plate into leg_*"
+  ]
+ },
+ {
+  "id": "p11",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor and drum\nplate: plate petg length=90 width=90 thickness=5 corner_holes=no\nmotor: @nema17 shaft_length=40\ndrum: cylinder petg diameter=25 height=30\nplate.top > motor.face\nmotor.shaft > drum.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru drum c=0.1"
+  ]
+ },
+ {
+  "id": "p12",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor bracket and arm\nplate: plate petg length=100 width=70 thickness=6 corner_holes=no\nbracket: bracket petg base_length=50 upright_height=motor.flange+bracket.thickness+10 width=motor.flange+4 thickness=4 upright_holes=0 hole_diameter=3.4\nmotor: @nema17\narm: box petg length=120 width=14 height=6\nplate.top > bracket.base_bottom dx=-(plate.length/2-bracket.base_length/2)\nbracket.upright_inner > motor.face\nmotor.shaft > arm.bottom +bracket.thickness+4\npass motor.pilot thru bracket c=0.3\nbolt motor.mount_* thru bracket\nbolt bracket.base_hole_* M3 thru bracket into plate\npass motor.shaft thru arm c=0.1"
+  ]
+ },
+ {
+  "id": "p13",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor bracket and gear\nplate: plate petg length=100 width=80 thickness=6 corner_holes=no\nbracket: bracket petg base_length=50 upright_height=motor.flange+bracket.thickness+10 width=motor.flange+4 thickness=4 upright_holes=0 hole_diameter=3.4\nmotor: @nema17\ngear: gear petg module=2 teeth=24 face_width=8 bore_diameter=motor.shaft_diameter\nplate.top > bracket.base_bottom dx=-(plate.length/2-bracket.base_length/2)\nbracket.upright_inner > motor.face\nmotor.shaft = gear.bore +bracket.thickness+4\npass motor.pilot thru bracket c=0.3\nbolt motor.mount_* thru bracket\nbolt bracket.base_hole_* M3 thru bracket into plate"
+  ]
+ },
+ {
+  "id": "p14",
+  "kind": "compose",
+  "pass": false,
+  "why": [
+   "a check failed: Interference between parts: 8 pairs of parts overlap: upper and bearing_1 by 959.72 mm³; upper and bearing_2 by 959.72 mm³; upper and support_1 by 886.29 mm³"
+  ],
+  "answers": [
+   "name Two plates with shaft in bearings\nlower: plate petg length=100 width=60 thickness=6 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=35\nsupport_*2: bracket petg base_length=30 upright_height=2*30-support_1.thickness width=bearing_1.outer_diameter+12 thickness=bearing_1.width bend_radius=1 base_holes=1 upright_holes=0 hole_diameter=3.4\nbearing_*2: @bearing_6000\nshaft: cylinder steel1018 diameter=bearing_1.bore_diameter height=110\nlower.top > post_*.bottom corners=upper.length/2-8,upper.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > support_*.base_bottom at=support_1.base_length/2-support_1.thickness/2-41,0,0;-(support_1.base_length/2-support_1.thickness/2-41),0,180\nsupport_*.upright_inner > bearing_*.side_b +1-bearing_*.width\nbearing_1.bore = shaft.axis -(shaft.height-80)/2\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt support_*.base_hole_* M3 thru support_* into lower\npass bearing_*.outer thru support_* c=0 depth=bearing_*.width-1 opening=bearing_*.outer_diameter-2.6",
+   "name Two plates with shaft in bearings\nlower: plate petg length=100 width=60 thickness=6 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=35\nsupport_*2: bracket petg base_length=30 upright_height=2*30-support_1.thickness width=bearing_1.outer_diameter+12 thickness=bearing_1.width bend_radius=1 base_holes=1 upright_holes=0 hole_diameter=3.4\nbearing_*2: @bearing_6000\nshaft: cylinder steel1018 diameter=bearing_1.bore_diameter height=110\nlower.top > post_*.bottom corners=upper.length/2-8,upper.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > support_*.base_bottom at=support_1.base_length/2-support_1.thickness/2-41,0,0;-(support_1.base_length/2-support_1.thickness/2-41),0,180\nsupport_*.upright_inner > bearing_*.side_b +1-bearing_*.width\nbearing_1.bore = shaft.axis -(shaft.height-80)/2\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt support_*.base_hole_* M3 thru support_* into lower\npass bearing_*.outer thru support_* c=0 depth=bearing_*.width-1 opening=bearing_*.outer_diameter-2.6",
+   "name Two plates with shaft in bearings\nlower: plate petg length=100 width=60 thickness=6 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=35\nsupport_*2: bracket petg base_length=30 upright_height=2*30-support_1.thickness width=bearing_1.outer_diameter+12 thickness=bearing_1.width bend_radius=1 base_holes=1 upright_holes=0 hole_diameter=3.4\nbearing_*2: @bearing_6000\nshaft: cylinder steel1018 diameter=bearing_1.bore_diameter height=110\nlower.top > post_*.bottom corners=upper.length/2-8,upper.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > support_*.base_bottom at=support_1.base_length/2-support_1.thickness/2-41,0,0;-(support_1.base_length/2-support_1.thickness/2-41),0,180\nsupport_*.upright_inner > bearing_*.side_b +1-bearing_*.width\nbearing_1.bore = shaft.axis -(shaft.height-80)/2\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\nbolt support_*.base_hole_* M3 thru support_* into lower\npass bearing_*.outer thru support_* c=0 depth=bearing_*.width-1 opening=bearing_*.outer_diameter-2.6"
+  ]
+ },
+ {
+  "id": "p15",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motors and disc\nplate: plate petg length=200 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\ndisc_*2: cylinder petg diameter=30 height=5\nplate.top > motor_*.face at=-75,0;75,0\nmotor_*.shaft > disc_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru disc_* c=0.1"
+  ]
+ },
+ {
+  "id": "p16",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Three plates\nlower: plate petg length=100 width=70 thickness=4 corner_holes=no\nmiddle: plate petg length=lower.length width=lower.width thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=4 corner_holes=no\npost_*4: cylinder petg diameter=10 height=20\nmiddle_post_*4: cylinder petg diameter=10 height=45\nlower.top > post_*.bottom corners=middle.length/2-8,middle.width/2-8\nlower.top > middle.bottom +post_1.height\nmiddle.top > middle_post_*.bottom corners=upper.length/2-20,upper.width/2-8\nmiddle.top > upper.bottom +middle_post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru middle into post_*\nbolt middle_post_*.bottom M3 thru middle into middle_post_*\nbolt middle_post_*.top M3 thru upper into middle_post_*"
+  ]
+ },
+ {
+  "id": "p17",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor\nplate: plate petg length=120 width=70 thickness=5 corner_hole_diameter=6 corner_hole_inset=10\nmotor: @nema17\nplate.top > motor.face\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate"
+  ]
+ },
+ {
+  "id": "p18",
+  "kind": "compose",
+  "pass": false,
+  "why": [
+   "did not build: The joint 'Bearing outer through angle': a seat 4 mm deep leaves no lip in angle, which is 4 mm thick there."
+  ],
+  "answers": [
+   "name Plate with bracket and spindle\nplate: plate petg length=80 width=50 thickness=bearing.width corner_holes=no\nangle: bracket petg base_length=40 upright_height=40 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nbearing: @bearing_625\nshaft: cylinder steel1018 diameter=bearing.bore_diameter height=60\nplate.top > angle.base_bottom dx=-21\nangle.upright_inner > bearing.side_b +1-bearing.width\nbearing.bore = shaft.axis -bearing.width/2-4\nbolt angle.base_hole_* M3 thru angle into plate\npass bearing.outer thru angle c=0 depth=bearing.width-1 opening=bearing.outer_diameter-2.6",
+   "name Plate with bracket and spindle\nplate: plate petg length=80 width=50 thickness=bearing.width corner_holes=no\nangle: bracket petg base_length=40 upright_height=40 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nbearing: @bearing_625\nshaft: cylinder steel1018 diameter=bearing.bore_diameter height=60\nplate.top > angle.base_bottom dx=-21\nangle.upright_inner > bearing.side_b +1-bearing.width\nbearing.bore = shaft.axis -bearing.width/2-4\nbolt angle.base_hole_* M3 thru angle into plate\npass bearing.outer thru angle c=0 depth=bearing.width-1 opening=bearing.outer_diameter-2.6",
+   "name Plate with bracket and spindle\nplate: plate petg length=80 width=50 thickness=bearing.width corner_holes=no\nangle: bracket petg base_length=40 upright_height=40 width=30 thickness=4 upright_holes=1 hole_diameter=3.4\nbearing: @bearing_625\nshaft: cylinder steel1018 diameter=bearing.bore_diameter height=60\nplate.top > angle.base_bottom dx=-21\nangle.upright_inner > bearing.side_b +1-bearing.width\nbearing.bore = shaft.axis -bearing.width/2-4\nbolt angle.base_hole_* M3 thru angle into plate\npass bearing.outer thru angle c=0 depth=bearing.width-1 opening=bearing.outer_diameter-2.6"
+  ]
+ },
+ {
+  "id": "p19",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor brackets and wheel\nplate: plate petg length=200 width=80 thickness=6 corner_holes=no\nbracket_*2: bracket petg base_length=50 upright_height=motor_1.flange+bracket_1.thickness+10 width=motor_1.flange+4 thickness=4 upright_holes=0 hole_diameter=3.4\nmotor_*2: @nema17\nwheel_*2: wheel petg diameter=50 width=15 bore_type=round bore_diameter=motor_*.shaft_diameter tire_groove=no\nplate.top > bracket_*.base_bottom at=-(plate.length/2-bracket_1.base_length/2),0,0;plate.length/2-bracket_1.base_length/2,0,180\nbracket_*.upright_inner > motor_*.face\nmotor_*.shaft > wheel_*.hub_back +bracket_*.thickness+4\npass motor_*.pilot thru bracket_* c=0.3\nbolt motor_*.mount_* thru bracket_*\nbolt bracket_*.base_hole_* M3 thru bracket_* into plate"
+  ]
+ },
+ {
+  "id": "p20",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Two plates with spindle and wheel\nlower: plate petg length=100 width=60 thickness=bearing_1.width corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=bearing_2.width corner_holes=no\npost_*4: cylinder petg diameter=10 height=40\nbearing_*2: @bearing_608\nshaft: cylinder steel1018 diameter=bearing_1.bore_diameter height=lower.thickness+post_1.height+upper.thickness+30\nwheel: wheel petg diameter=50 width=12 bore_type=round bore_diameter=shaft.diameter hub_diameter=shaft.diameter+12 tire_groove=no\nlower.top > post_*.bottom corners=upper.length/2-8,upper.width/2-8\nlower.top > upper.bottom +post_1.height\nlower.top > bearing_1.side_b +1-bearing_1.width\nupper.top > bearing_2.side_b +1-bearing_2.width\nbearing_1.bore = shaft.axis -bearing_1.width/2-4\nshaft.axis > wheel.hub_back +shaft.height/2-wheel.width/2\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\npass bearing_1.outer thru lower c=0 depth=bearing_1.width-1 opening=bearing_1.outer_diameter-2.6\npass bearing_2.outer thru upper c=0 depth=bearing_2.width-1 opening=bearing_2.outer_diameter-2.6\nsetscrew wheel.bore M3 onto shaft access"
+  ]
+ },
+ {
+  "id": "p21",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor and arm\nplate: plate petg length=80 width=80 thickness=6 corner_holes=no\nmotor: @nema17\narm: box petg length=100 width=12 height=10\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1"
+  ]
+ },
+ {
+  "id": "p22",
+  "kind": "compose",
+  "pass": false,
+  "why": [
+   "did not build: The joint 'Post 1 screw 1': middle has no material around the screw's axis: where this screw goes, nothing of middle is under its head (the hole is off the edge of middle, in an opening of it, or middle is on the other side of the joint).; The joint 'Post 2 screw 2': middle has no material around the screw's axis: where this screw goes, nothing of middle is under its head (the hole is off the edge of middle, in an opening of it, or middle is on the other side of the joint).; The joint 'Post 3 screw 3': middle has no material around the screw's axis: where this screw goes, nothing of middle is under its head (the hole is off the edge of middle, in an opening of it, or middle is on the other side of the joint)."
+  ],
+  "answers": [
+   "name Four plates\nlower: plate petg length=80 width=80 thickness=3 corner_holes=no\nmiddle: plate petg length=lower.length width=lower.width thickness=3 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=3 corner_holes=no\npost_*4: cylinder petg diameter=10 height=30\nlower.top > post_*.bottom corners=middle.length/2-8,middle.width/2-8\nlower.top > middle.bottom +post_1.height\nmiddle.top > post_*.bottom corners=upper.length/2-20,upper.width/2-8\nmiddle.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru middle into post_*\nbolt post_*.bottom M3 thru middle into post_*\nbolt post_*.top M3 thru upper into post_*",
+   "name Four plates\nlower: plate petg length=80 width=80 thickness=3 corner_holes=no\nmiddle: plate petg length=lower.length width=lower.width thickness=3 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=3 corner_holes=no\npost_*4: cylinder petg diameter=10 height=30\nlower.top > post_*.bottom corners=middle.length/2-8,middle.width/2-8\nlower.top > middle.bottom +post_1.height\nmiddle.top > post_*.bottom corners=upper.length/2-20,upper.width/2-8\nmiddle.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru middle into post_*\nbolt post_*.bottom M3 thru middle into post_*\nbolt post_*.top M3 thru upper into post_*",
+   "name Four plates\nlower: plate petg length=80 width=80 thickness=3 corner_holes=no\nmiddle: plate petg length=lower.length width=lower.width thickness=3 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=3 corner_holes=no\npost_*4: cylinder petg diameter=10 height=30\nlower.top > post_*.bottom corners=middle.length/2-8,middle.width/2-8\nlower.top > middle.bottom +post_1.height\nmiddle.top > post_*.bottom corners=upper.length/2-20,upper.width/2-8\nmiddle.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru middle into post_*\nbolt post_*.bottom M3 thru middle into post_*\nbolt post_*.top M3 thru upper into post_*"
+  ]
+ },
+ {
+  "id": "p23",
+  "kind": "compose",
+  "pass": false,
+  "why": [
+   "Line 3: 'plate' takes no features: only a box, a cylinder or a tube does."
+  ],
+  "answers": [
+   "name Plate with holes\nplate: plate petg length=100 width=60 thickness=4 corner_holes=no\nfeature plate circular_holes count=5 pcd=30 diameter=5\nplate.top > feature plate.bottom\nbolt feature plate.bottom M3 thru plate into feature plate at=feature plate.length/2-8,0;8-feature plate.length/2,0",
+   "name Plate with holes\nplate: plate petg length=100 width=60 thickness=4 corner_holes=no\nfeature plate circular_holes count=5 pcd=30 diameter=5\nplate.top > feature plate.bottom\nbolt feature plate.bottom M3 thru plate into feature plate at=feature plate.length/2-8,0;8-feature plate.length/2,0",
+   "name Plate with holes\nplate: plate petg length=100 width=60 thickness=4 corner_holes=no\nfeature plate circular_holes count=5 pcd=30 diameter=5\nplate.top > feature plate.bottom\nbolt feature plate.bottom M3 thru plate into feature plate at=feature plate.length/2-8,0;8-feature plate.length/2,0"
+  ]
+ },
+ {
+  "id": "p24",
+  "kind": "compose",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Plate with motor bracket and wheel\nplate: plate petg length=130 width=90 thickness=6 corner_holes=no\nbracket: bracket petg base_length=60 upright_height=motor.flange+bracket.thickness+10 width=motor.flange+4 thickness=4 upright_holes=0 hole_diameter=3.4\nmotor: @nema17\nwheel: wheel petg diameter=60 width=15 bore_type=round bore_diameter=motor.shaft_diameter tire_groove=no\nplate.top > bracket.base_bottom dx=-(plate.length/2-bracket.base_length/2)\nbracket.upright_inner > motor.face\nmotor.shaft > wheel.hub_back +bracket.thickness+4\npass motor.pilot thru bracket c=0.3\nbolt motor.mount_* thru bracket\nbolt bracket.base_hole_* M3 thru bracket into plate"
+  ]
+ },
+ {
+  "id": "p25",
+  "kind": "combine",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "name Two plates with motor and disc\nlower: plate petg length=130 width=130 thickness=6 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=6 corner_holes=no\npost_*4: cylinder petg diameter=10 height=60\nmotor: @nema17\ndisc: cylinder petg diameter=70 height=5\nlower.top > post_*.bottom corners=upper.length/2-8,upper.width/2-8\nlower.top > upper.bottom +post_1.height\nupper.top > motor.face\nmotor.shaft > disc.bottom +upper.thickness+4\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*\npass motor.pilot thru upper c=0.3\nbolt motor.mount_* thru upper\npass motor.shaft thru disc c=0.1"
+  ]
+ },
+ {
+  "id": "p26",
+  "kind": "combine",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from gear_reduction\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nshaft: height=back.height+spacer_1.height+front.height+21\nwheel: wheel petg diameter=60 width=12 bore_diameter=shaft.diameter flat_depth=gear.flat_depth tire_groove=no\nshaft.axis = wheel.bore +back.height+spacer_1.height+front.height+4+wheel.width/2\nduty load_torque_ncm=90"
+  ]
+ },
+ {
+  "id": "p27",
+  "kind": "combine",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from robot_base\ndeck: length=220 width=140\nwheel_l: diameter=90\ntop_deck: plate petg length=deck.length width=deck.width thickness=4 corner_holes=no\npost_*4: cylinder petg diameter=10 height=70\ndeck.top > post_*.bottom corners=deck.length/2-8,deck.width/2-8\ndeck.top > top_deck.bottom +post_1.height\nbolt post_*.bottom M3 thru deck into post_*\nbolt post_*.top M3 thru top_deck into post_*\npass motor_l.shaft thru deck c=0.1\npass motor_r.shaft thru deck c=0.1\npass motor_l.shaft thru top_deck c=0.1\npass motor_r.shaft thru top_deck c=0.1",
+   "from robot_base\ndeck: length=220 width=140\nwheel_l: diameter=90\ntop_deck: plate petg length=deck.length width=deck.width thickness=4 corner_holes=no\npost_*4: cylinder petg diameter=10 height=70\ndeck.top > post_*.bottom corners=deck.length/2-8,deck.width/2-8\ndeck.top > top_deck.bottom +post_1.height\nbolt post_*.bottom M3 thru deck into post_*\nbolt post_*.top M3 thru top_deck into post_*"
+  ]
+ },
+ {
+  "id": "p28",
+  "kind": "combine",
+  "pass": false,
+  "why": [
+   "round: 0 of 4 round parts 14 across, 70 long ({'shape': ['cylinder', 'tube']})"
+  ],
+  "answers": [
+   "name Two plates with motor and disc on legs\ntop_plate: plate petg length=120 width=120 thickness=6 corner_holes=no\nleg_*4: cylinder petg diameter=12 height=70\nmotor: @nema17\ndisc: cylinder petg diameter=80 height=6\ntop_plate.bottom > leg_*.top corners=top_plate.length/2-8,top_plate.width/2-8\ntop_plate.top > motor.face\nmotor.shaft > disc.bottom +top_plate.thickness+4\nbolt leg_*.top M3 thru top_plate into leg_*\npass motor.pilot thru top_plate c=0.3\nbolt motor.mount_* thru top_plate\npass motor.shaft thru disc c=0.1"
+  ]
+ },
+ {
+  "id": "p29",
+  "kind": "combine",
+  "pass": false,
+  "why": [
+   "a check failed: Mates: 1 of 8 mates don't hold: Wheel on Motor (the two interfaces are 1.000 mm apart and 0.000° out of line: the parts were placed by other mates and don't meet here.); Interference between parts: 1 pair of parts overlap: base and wheel by 1749.65 mm³"
+  ],
+  "answers": [
+   "from motor_stand\nwheel: diameter=70\nbase: length=120 width=80\nleg_*4: cylinder petg diameter=12 height=40\nmotor.shaft > wheel.hub_back +bracket.thickness+4\nbase.top > leg_*.bottom corners=base.length/2-8,base.width/2-8\nbolt leg_*.bottom M3 thru base into leg_*",
+   "from motor_stand\nwheel: diameter=70\nbase: length=120 width=80\nleg_*4: cylinder petg diameter=12 height=40\nmotor.shaft > wheel.hub_back +bracket.thickness+4\nbase.top > leg_*.bottom corners=base.length/2-8,base.width/2-8\nbolt leg_*.bottom M3 thru base into leg_*",
+   "from motor_stand\nwheel: diameter=70\nbase: length=120 width=80\nleg_*4: cylinder petg diameter=12 height=40\nmotor.shaft > wheel.hub_back +bracket.thickness+4\nbase.top > leg_*.bottom corners=base.length/2-8,base.width/2-8\nbolt leg_*.bottom M3 thru base into leg_*"
+  ]
+ },
+ {
+  "id": "p30",
+  "kind": "combine",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "from gear_reduction\npinion: module=1.5\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nshaft: height=back.height+spacer_1.height+front.height+16\narm: box petg length=100 width=14 height=10\nshaft.axis > arm.bottom +back.height+spacer_1.height+front.height+4\npass shaft.axis thru arm c=0.1\nduty load_torque_ncm=60"
+  ]
+ },
+ {
+  "id": "p31",
+  "kind": "combine",
+  "pass": false,
+  "why": [
+   "apart: axes are 80.0 mm apart, wanted 70"
+  ],
+  "answers": [
+   "name Plate with motors and arm\nplate: plate petg length=160 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\narm_*2: box petg length=80 width=20 height=10\nplate.bottom > motor_*.face at=-40,0;40,0\nmotor_*.shaft > arm_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru arm_* c=0.1"
+  ]
+ },
+ {
+  "id": "p32",
+  "kind": "combine",
+  "pass": false,
+  "why": [
+   "Line 2: plate: A Ø10 hole at (-70.0, -120.0) is outside the plate (150 × 90 mm). (set by a link: plate.grid_spacing_x = (plate.length-10)/2; plate.grid_spacing_y = plate.width-10)."
+  ],
+  "answers": [
+   "name Plate on legs\nplate: plate petg length=150 width=90 thickness=5 corner_holes=no pattern=grid grid_rows=4 grid_cols=3 grid_spacing_x=(plate.length-10)/2 grid_spacing_y=plate.width-10 pattern_hole_diameter=10\nleg_*4: cylinder petg diameter=12 height=60\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt leg_*.top M3 thru plate into leg_*",
+   "name Plate on legs\nplate: plate petg length=150 width=90 thickness=5 corner_holes=no pattern=grid grid_rows=4 grid_cols=3 grid_spacing_x=(plate.length-10)/2 grid_spacing_y=plate.width-10 pattern_hole_diameter=10\nleg_*4: cylinder petg diameter=12 height=60\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt leg_*.top M3 thru plate into leg_*",
+   "name Plate on legs\nplate: plate petg length=150 width=90 thickness=5 corner_holes=no pattern=grid grid_rows=4 grid_cols=3 grid_spacing_x=(plate.length-10)/2 grid_spacing_y=plate.width-10 pattern_hole_diameter=10\nleg_*4: cylinder petg diameter=12 height=60\nplate.bottom > leg_*.top corners=plate.length/2-8,plate.width/2-8\nbolt leg_*.top M3 thru plate into leg_*"
+  ]
+ },
+ {
+  "id": "p33",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no servo motors"
+  ]
+ },
+ {
+  "id": "p34",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no yellow gears"
+  ]
+ },
+ {
+  "id": "p35",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no NEMA 23 motors"
+  ]
+ },
+ {
+  "id": "p36",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no solenoids"
+  ]
+ },
+ {
+  "id": "p37",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no linear rails or linear bearings"
+  ]
+ },
+ {
+  "id": "p38",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no bevel gears"
+  ]
+ },
+ {
+  "id": "p39",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no worm gears"
+  ]
+ },
+ {
+  "id": "p40",
+  "kind": "decline",
+  "pass": true,
+  "why": [],
+  "answers": [
+   "cannot FORGE's parts include no rack and pinion gears"
+  ]
+ }
+]

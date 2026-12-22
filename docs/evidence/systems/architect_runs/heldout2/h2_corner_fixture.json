@@ -1,0 +1,262 @@
+{
+ "id": "h2_corner_fixture",
+ "kind": "far",
+ "request": "A corner locating jig for the bench: 132 × 116 × 9 mm base, two identical L brackets with 30 mm feet, 32 mm upright legs, 36 mm widths and 5 mm stock. Put them at right angles to make two adjacent sides of a square pocket, with both feet outside the pocket. The upright faces facing the pocket should each be 25 mm from the base center. Two M3 bolts per bracket.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 25891,
+ "seconds": 7.0,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: bracket_a and bracket_b by 311.42 mm³"
+   ],
+   "advice": [
+    "bracket_a and bracket_b overlap by 311.4 mm³: move bracket_a 9.0 mm toward −x: add -9.0 to `dx` of the mate base.top → bracket_a.base_bottom (now -25); or move bracket_a 9.0 mm toward +y: add +9.0 to `dy` of the mate base.top → bracket_a.base_bottom (now 0); or move bracket_a 59.0 mm toward +x: add +59.0 to `dx` of the mate base.top → bracket_a.base_bottom (now -25)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Base plate sized to 132 x 116 x 9 mm.",
+  "Two identical L brackets configured with 30 mm feet, 32 mm uprights, and 36 mm widths.",
+  "Brackets positioned at right angles forming two adjacent sides of a square pocket with upright faces 25 mm from the base center, shifted to prevent bracket interference."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (17 pairs checked). 4 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M3×12. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Corner locating jig",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base Plate",
+    "material": "petg",
+    "params": {
+     "length": 132.0,
+     "width": 116.0,
+     "thickness": 9.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket_a",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Bracket A",
+    "material": "petg",
+    "params": {
+     "base_length": 30.0,
+     "upright_height": 32.0,
+     "width": 36.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket_b",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Bracket B",
+    "material": "petg",
+    "params": {
+     "base_length": 30.0,
+     "upright_height": 32.0,
+     "width": 36.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket_a.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": -34.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bracket A on base"
+   },
+   {
+    "a": "base.top",
+    "b": "bracket_b.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": -25.0,
+    "angle": 90.0,
+    "title": "Bracket B on base"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "bracket_a.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_a"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket A screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_a.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_a"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket A screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_b.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_b"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket B screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_b.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_b"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket B screw 2"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

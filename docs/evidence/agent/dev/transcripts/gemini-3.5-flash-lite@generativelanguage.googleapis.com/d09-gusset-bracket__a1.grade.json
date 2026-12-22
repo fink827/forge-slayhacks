@@ -1,0 +1,205 @@
+{
+ "brief_id": "d09-gusset-bracket",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 35,
+  "params": {
+   "base_length": {
+    "equals": 60
+   },
+   "upright_height": {
+    "equals": 50
+   },
+   "width": {
+    "equals": 40
+   },
+   "gusset": {
+    "equals": true
+   }
+  },
+  "load": {
+   "load_kg": 15,
+   "min_safety_factor": 3
+  }
+ },
+ "numbers": {
+  "stated": 9,
+  "found_in_tool_results": 9,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Check * **Dimensions (exact bounding box):** 60.0 mm base length ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.0 mm",
+    "value": 50.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(exact bounding box):** 60.0 mm base length × 50.0 mm upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "60.0 mm base length × 50.0 mm upright height × 40.0 mm width (3.5 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.5 mm",
+    "value": 3.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "length × 50.0 mm upright height × 40.0 mm width (3.5 mm plate",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 40.0 mm width (3.5 mm plate thickness, with a 30 mm triangular",
+    "found": "tool_result"
+   },
+   {
+    "text": "21.04 g",
+    "value": 21.04,
+    "decimals": 2,
+    "unit": "g",
+    "context": "and M4 clearance mounting holes). * **Mass:** 21.04 g (well under",
+    "found": "tool_result"
+   },
+   {
+    "text": "35 g",
+    "value": 35.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "holes). * **Mass:** 21.04 g (well under the 35 g limit). *",
+    "found": "tool_result"
+   },
+   {
+    "text": "147.1 N",
+    "value": 147.1,
+    "decimals": 1,
+    "unit": "N",
+    "context": "28,716 quadratic tetrahedrons):**   * **Load:** 147.1 N ($\\approx",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.51 mm",
+    "value": 2.51,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "the required $\\ge 3$).   * **Max Deflection:** 2.51 mm. *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/Xv8J5tj3ZmKUEQhiOxhuug",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG L-Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 60.0,
+   "upright_height": 50.0,
+   "width": 40.0,
+   "thickness": 3.5,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 4.0,
+   "gusset_size": 30.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 35 g",
+    "measured": "21.04 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 21.03537754636214,
+    "limit": 35
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 3 under 147.1 N (≈ 15.00 kg)",
+    "measured": "3.58",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (28,716 10-node quadratic tetrahedrons, 2.41 mm): tensile strength of PETG (50 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 3.581490990329035,
+    "limit": 3
+   },
+   {
+    "requirement": "params.base_length",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   },
+   {
+    "requirement": "params.upright_height",
+    "wanted": "= 50 mm",
+    "measured": "50.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 50.0
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 40 mm",
+    "measured": "40.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 40.0
+   },
+   {
+    "requirement": "params.gusset",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   }
+  ]
+ },
+ "outcome": "passed"
+}

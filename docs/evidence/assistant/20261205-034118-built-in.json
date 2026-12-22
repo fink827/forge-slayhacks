@@ -1,0 +1,420 @@
+{
+  "stamp": "20261205-034118",
+  "set": "built-in",
+  "built": true,
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "effort": null,
+  "results": [
+    {
+      "engine": "rules",
+      "rows": [
+        {
+          "request": "Design a 65 mm diameter wheel, 15 mm wide, with a 4 mm D-shaped shaft hole and a recessed groove for a rubber tire.",
+          "pass": true,
+          "why": [],
+          "seconds": 1.49,
+          "attempts": 1
+        },
+        {
+          "request": "I need a wheel for a robot, 80mm across and 20 mm thick, 5mm hex shaft",
+          "pass": true,
+          "why": [],
+          "seconds": 0.98,
+          "attempts": 1
+        },
+        {
+          "request": "Make a 3 inch wheel with a 1/4 inch bore",
+          "pass": true,
+          "why": [],
+          "seconds": 1.02,
+          "attempts": 1
+        },
+        {
+          "request": "Create a 20 tooth gear, mod 2, 10 mm face width, 6 mm D shaft",
+          "pass": true,
+          "why": [],
+          "seconds": 1.96,
+          "attempts": 1
+        },
+        {
+          "request": "Make a helical gear with 30 teeth, module 1, 25\u00b0 helix, left-hand",
+          "pass": true,
+          "why": [],
+          "seconds": 6.04,
+          "attempts": 1
+        },
+        {
+          "request": "Make a 3:1 gear reduction with module 1.5, an 18-tooth pinion on a 5 mm D-shaft and an 8 mm gear bore, on a base plate.",
+          "pass": true,
+          "why": [],
+          "seconds": 5.37,
+          "attempts": 1
+        },
+        {
+          "request": "Make an L bracket 50 x 40 x 20 mm, 4mm thick, with M4 holes and a gusset",
+          "pass": true,
+          "why": [],
+          "seconds": 1.58,
+          "attempts": 1
+        },
+        {
+          "request": "Design an electronics enclosure 100 x 60 x 40 mm with a lid, 2 mm walls and vent slots",
+          "pass": true,
+          "why": [],
+          "seconds": 3.2,
+          "attempts": 1
+        },
+        {
+          "request": "Design a flexible coupling for a 6 mm motor shaft and an 8 mm lead screw",
+          "pass": true,
+          "why": [],
+          "seconds": 0.94,
+          "attempts": 1
+        },
+        {
+          "request": "Make a NEMA 17 motor mount plate, 5 mm thick",
+          "pass": true,
+          "why": [],
+          "seconds": 1.06,
+          "attempts": 1
+        },
+        {
+          "request": "Make a 20-tooth GT2 pulley for a 6 mm belt with a 5 mm D-shaft bore and two M3 set screws.",
+          "pass": true,
+          "why": [],
+          "seconds": 5.59,
+          "attempts": 1
+        },
+        {
+          "request": "Make a GT2 belt drive with a 20-tooth driver and a 60-tooth driven pulley about 80 mm apart.",
+          "pass": true,
+          "why": [],
+          "seconds": 8.51,
+          "attempts": 1
+        },
+        {
+          "request": "Design a pillow block for a 608 bearing with M5 mounting slots.",
+          "pass": true,
+          "why": [],
+          "seconds": 1.47,
+          "attempts": 1
+        },
+        {
+          "request": "Make an M8 x 30 hex bolt",
+          "pass": true,
+          "why": [],
+          "seconds": 16.21,
+          "attempts": 1
+        },
+        {
+          "request": "Make a spacer tube 12 mm OD, 6 mm ID, 15 mm long",
+          "pass": true,
+          "why": [],
+          "seconds": 0.39,
+          "attempts": 1
+        },
+        {
+          "request": "Make a duct transition from a 40 x 20 mm rectangle to a 25 mm circle over 50 mm",
+          "pass": true,
+          "why": [],
+          "seconds": 0.94,
+          "attempts": 1
+        },
+        {
+          "request": "Make a bent tube 8 mm OD, 6 mm ID with a 90\u00b0 bend, legs 40 and 50 mm, bend radius 15 mm",
+          "pass": true,
+          "why": [],
+          "seconds": 1.61,
+          "attempts": 1
+        },
+        {
+          "request": "Make me a phone stand shaped like a cat",
+          "pass": true,
+          "why": [],
+          "seconds": 0.02,
+          "attempts": 1
+        },
+        {
+          "request": "Make the wheel 20% wider and add traction grooves",
+          "pass": true,
+          "why": [],
+          "seconds": 3.36,
+          "attempts": 1
+        },
+        {
+          "request": "make the hub bigger",
+          "pass": true,
+          "why": [],
+          "seconds": 0.71,
+          "attempts": 1
+        },
+        {
+          "request": "double the width",
+          "pass": true,
+          "why": [],
+          "seconds": 0.72,
+          "attempts": 1
+        },
+        {
+          "request": "add 10 more teeth",
+          "pass": true,
+          "why": [],
+          "seconds": 2.8,
+          "attempts": 1
+        },
+        {
+          "request": "remove the vents and add a 6 mm cable hole",
+          "pass": true,
+          "why": [],
+          "seconds": 2.41,
+          "attempts": 1
+        },
+        {
+          "request": "use an HTD 3M belt",
+          "pass": true,
+          "why": [],
+          "seconds": 1.96,
+          "attempts": 1
+        },
+        {
+          "request": "Will it hold 5 kg on the shelf?",
+          "pass": true,
+          "why": [],
+          "seconds": 0.0,
+          "attempts": 1
+        },
+        {
+          "request": "Use a 20\u00b0 helix",
+          "pass": true,
+          "why": [],
+          "seconds": 11.27,
+          "attempts": 1
+        },
+        {
+          "request": "make it a nut",
+          "pass": true,
+          "why": [],
+          "seconds": 8.79,
+          "attempts": 1
+        }
+      ],
+      "passed": 27,
+      "total": 27,
+      "not_answered": 0
+    },
+    {
+      "engine": "gemini",
+      "rows": [
+        {
+          "request": "Design a 65 mm diameter wheel, 15 mm wide, with a 4 mm D-shaped shaft hole and a recessed groove for a rubber tire.",
+          "pass": true,
+          "why": [],
+          "seconds": 2.82,
+          "attempts": 1
+        },
+        {
+          "request": "I need a wheel for a robot, 80mm across and 20 mm thick, 5mm hex shaft",
+          "pass": true,
+          "why": [],
+          "seconds": 2.15,
+          "attempts": 1
+        },
+        {
+          "request": "Make a 3 inch wheel with a 1/4 inch bore",
+          "pass": true,
+          "why": [],
+          "seconds": 2.78,
+          "attempts": 1
+        },
+        {
+          "request": "Create a 20 tooth gear, mod 2, 10 mm face width, 6 mm D shaft",
+          "pass": false,
+          "why": [
+            "LLMError: Google Gemini had a server error (503); try again shortly."
+          ],
+          "seconds": 0.9,
+          "attempts": 0
+        },
+        {
+          "request": "Make a helical gear with 30 teeth, module 1, 25\u00b0 helix, left-hand",
+          "pass": true,
+          "why": [],
+          "seconds": 6.94,
+          "attempts": 1
+        },
+        {
+          "request": "Make a 3:1 gear reduction with module 1.5, an 18-tooth pinion on a 5 mm D-shaft and an 8 mm gear bore, on a base plate.",
+          "pass": true,
+          "why": [],
+          "seconds": 5.83,
+          "attempts": 1
+        },
+        {
+          "request": "Make an L bracket 50 x 40 x 20 mm, 4mm thick, with M4 holes and a gusset",
+          "pass": true,
+          "why": [],
+          "seconds": 3.81,
+          "attempts": 1
+        },
+        {
+          "request": "Design an electronics enclosure 100 x 60 x 40 mm with a lid, 2 mm walls and vent slots",
+          "pass": true,
+          "why": [],
+          "seconds": 3.16,
+          "attempts": 1
+        },
+        {
+          "request": "Design a flexible coupling for a 6 mm motor shaft and an 8 mm lead screw",
+          "pass": false,
+          "why": [
+            "LLMError: Google Gemini had a server error (503); try again shortly."
+          ],
+          "seconds": 2.46,
+          "attempts": 0
+        },
+        {
+          "request": "Make a NEMA 17 motor mount plate, 5 mm thick",
+          "pass": true,
+          "why": [],
+          "seconds": 2.56,
+          "attempts": 1
+        },
+        {
+          "request": "Make a 20-tooth GT2 pulley for a 6 mm belt with a 5 mm D-shaft bore and two M3 set screws.",
+          "pass": true,
+          "why": [],
+          "seconds": 7.02,
+          "attempts": 1
+        },
+        {
+          "request": "Make a GT2 belt drive with a 20-tooth driver and a 60-tooth driven pulley about 80 mm apart.",
+          "pass": true,
+          "why": [],
+          "seconds": 11.14,
+          "attempts": 1
+        },
+        {
+          "request": "Design a pillow block for a 608 bearing with M5 mounting slots.",
+          "pass": true,
+          "why": [],
+          "seconds": 3.1,
+          "attempts": 1
+        },
+        {
+          "request": "Make an M8 x 30 hex bolt",
+          "pass": true,
+          "why": [],
+          "seconds": 18.74,
+          "attempts": 1
+        },
+        {
+          "request": "Make a spacer tube 12 mm OD, 6 mm ID, 15 mm long",
+          "pass": true,
+          "why": [],
+          "seconds": 4.18,
+          "attempts": 1
+        },
+        {
+          "request": "Make a duct transition from a 40 x 20 mm rectangle to a 25 mm circle over 50 mm",
+          "pass": true,
+          "why": [],
+          "seconds": 4.49,
+          "attempts": 1
+        },
+        {
+          "request": "Make a bent tube 8 mm OD, 6 mm ID with a 90\u00b0 bend, legs 40 and 50 mm, bend radius 15 mm",
+          "pass": true,
+          "why": [],
+          "seconds": 5.29,
+          "attempts": 1
+        },
+        {
+          "request": "Make me a phone stand shaped like a cat",
+          "pass": true,
+          "why": [],
+          "seconds": 3.17,
+          "attempts": 1
+        },
+        {
+          "request": "Make the wheel 20% wider and add traction grooves",
+          "pass": true,
+          "why": [],
+          "seconds": 4.65,
+          "attempts": 1
+        },
+        {
+          "request": "make the hub bigger",
+          "pass": true,
+          "why": [],
+          "seconds": 2.41,
+          "attempts": 1
+        },
+        {
+          "request": "double the width",
+          "pass": false,
+          "why": [
+            "LLMError: Google Gemini had a server error (503); try again shortly."
+          ],
+          "seconds": 0.58,
+          "attempts": 0
+        },
+        {
+          "request": "add 10 more teeth",
+          "pass": true,
+          "why": [],
+          "seconds": 5.13,
+          "attempts": 1
+        },
+        {
+          "request": "remove the vents and add a 6 mm cable hole",
+          "pass": true,
+          "why": [],
+          "seconds": 1.8,
+          "attempts": 1
+        },
+        {
+          "request": "use an HTD 3M belt",
+          "pass": true,
+          "why": [],
+          "seconds": 2.41,
+          "attempts": 1
+        },
+        {
+          "request": "Will it hold 5 kg on the shelf?",
+          "pass": true,
+          "why": [],
+          "seconds": 2.38,
+          "attempts": 1
+        },
+        {
+          "request": "Use a 20\u00b0 helix",
+          "pass": false,
+          "why": [
+            "LLMError: Google Gemini had a server error (503); try again shortly."
+          ],
+          "seconds": 1.15,
+          "attempts": 0
+        },
+        {
+          "request": "make it a nut",
+          "pass": true,
+          "why": [],
+          "seconds": 3.46,
+          "attempts": 1
+        }
+      ],
+      "passed": 23,
+      "total": 27,
+      "not_answered": 0
+    }
+  ],
+  "usage": {
+    "input_tokens": 264637,
+    "output_tokens": 6355,
+    "calls": 23,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "cost_usd": null
+}

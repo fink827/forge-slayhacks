@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>t01-bracket-12kg · FORGE benchmark run</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#161513;color:#dedad4;
+font:14px/1.5 "Libre Franklin",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1360px;margin:0 auto;padding:28px 36px 36px}
+.tag{display:inline-block;font-size:12px;color:#f5a077;border:1px solid rgba(240,105,45,.4);border-radius:5px;padding:1px 8px}
+h1{font-size:22px;font-weight:600;color:#f6f4f0;margin:10px 0 4px;letter-spacing:-.01em}
+.sub{color:#979389;font-size:13px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:28px;margin-top:20px}
+h2{font-size:12px;font-weight:600;color:#aca8a0;text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+.brief{background:#1c1b19;border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:12px 14px;font-size:16px;color:#f6f4f0}
+ol{list-style:none;margin:18px 0 0;padding:0}
+li{display:grid;grid-template-columns:26px 168px minmax(0,1fr);gap:0 10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06)}
+.n{color:#8e8a83;font:12px/22px ui-monospace,SFMono-Regular,Menlo,monospace}
+.tool{font:13px/22px ui-monospace,SFMono-Regular,Menlo,monospace;color:#f5a077}
+.args{color:#aca8a0;font-size:13px;overflow-wrap:anywhere}
+.res{grid-column:3;font-size:13.5px;color:#edeae5}
+.res.bad{color:#f0a39a}.res i{font-style:normal;color:#8e8a83}
+.card{background:#1c1b19;border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:14px 16px;margin-bottom:16px}
+.verdict{font-size:20px;font-weight:600;margin:0 0 10px}.pass{color:#6ee7a8}.fail{color:#f0a39a}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td{padding:6px 0;border-top:1px solid rgba(255,255,255,.06);vertical-align:top}
+td.k{color:#aca8a0;padding-right:10px}td.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#f6f4f0;white-space:nowrap;text-align:right}
+.how{color:#8e8a83;font-size:12px}
+.answer{white-space:pre-wrap;font-size:13px;color:#c8c4bd}
+.foot{margin-top:18px;color:#8e8a83;font-size:12px}
+code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;color:#aca8a0}
+</style></head><body><div class="wrap">
+<span class="tag">Recorded run · 2026-12-05 · unedited transcript</span>
+<h1>An AI model designs a part with FORGE's tools</h1>
+<div class="sub">gemini-3.5-flash-lite (generativelanguage.googleapis.com) · brief <code>t01-bracket-12kg</code>, attempt 1 · 10 turns · 9 tool calls (1 refused) · 83,863 tokens · temperature 0</div>
+<div class="cols"><div>
+<h2>The brief the model was given</h2><div class="brief">A PETG shelf bracket that holds 12 kg with a safety factor of at least 2.5 and weighs no more than 16 g.</div>
+<ol><li><span class="n">1</span><span class="tool">list_part_types</span><span class="args">(no arguments)</span><span class="res "><i>FORGE → </i>17 part types, 12 materials</span></li><li><span class="n">2</span><span class="tool">describe_part_type</span><span class="args">part_type: bracket</span><span class="res "><i>FORGE → </i>L-Bracket: 15 parameters with their limits</span></li><li><span class="n">3</span><span class="tool">build_part</span><span class="args">material: petg · upright_height 30, base_length 30, bend_radius 3, gusset yes, hole_diameter 4.3, gusset_thickness 2, width 20, thickness 2, edge_fil…</span><span class="res bad"><i>FORGE → </i>Refused: Say which part type to build. Call list_part_types to see them.</span></li><li><span class="n">4</span><span class="tool">build_part</span><span class="args">part_type: bracket · material: petg · name: PETG Shelf Bracket · width 20, thickness 2, hole_diameter 4.3, upright_height 30, base_length 30, gusset…</span><span class="res "><i>FORGE → </i>3.12 g, 30 × 20 × 30 mm · checks: 7 pass, 0 warn, 0 fail</span></li><li><span class="n">5</span><span class="tool">check_strength</span><span class="args">force_n: 117.68 · quality: fine · ‹the design›</span><span class="res "><i>FORGE → </i>safety factor 1.34 (holds, but the margin is thin) · deflection 3.217 mm</span></li><li><span class="n">6</span><span class="tool">size_for_load</span><span class="args">target_safety_factor: 2.5 · force_n: 117.68 · ‹the design› · param: thickness</span><span class="res "><i>FORGE → </i>Thickness 2 → 3.8 mm · safety factor 2.54 on the fine mesh · 8 FEA runs</span></li><li><span class="n">7</span><span class="tool">check_strength</span><span class="args">‹the design› · force_n: 117.68 · quality: fine</span><span class="res "><i>FORGE → </i>safety factor 2.54 (holds with margin) · deflection 0.919 mm</span></li><li><span class="n">8</span><span class="tool">check_requirements</span><span class="args">‹the design› · requirements: {&quot;max_mass_g&quot;: 16, &quot;load&quot;: {&quot;min_safety_factor&quot;: 2.5, &quot;load_kg&quot;: 12}}</span><span class="res "><i>FORGE → </i>meets 2 of 2 requirements it asked about · 5.46 g, 30 × 20 × 30 mm</span></li><li><span class="n">9</span><span class="tool">save_design</span><span class="args">‹the design› · name: PETG Shelf Bracket</span><span class="res "><i>FORGE → </i>5.46 g, 30 × 20 × 30 mm · saved as a link with a 3D view and STEP/STL downloads</span></li></ol></div>
+<div><div class="card"><h2>FORGE's grade of the saved design</h2><p class="verdict pass">Passed: 4 of 4 requirements</p><table><tr><td class="k">bracket<div class="how">the spec&#x27;s part type</div></td><td class="m">bracket ✓</td></tr><tr><td class="k">petg (PETG)<div class="how">the spec&#x27;s material</div></td><td class="m">petg (PETG) ✓</td></tr><tr><td class="k">≤ 16 g<div class="how">volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)</div></td><td class="m">5.46 g ✓</td></tr><tr><td class="k">≥ 2.5 under 117.7 N (≈ 12.00 kg)<div class="how">linear-static FEA on the fine mesh (37,495 10-node quadratic tetrahedrons, 1.18 mm): tensile strength of PETG (50 MPa)…</div></td><td class="m">2.54 ✓</td></tr></table><p class="how" style="margin:10px 0 0">Graded by deterministic code from the brief's requirements, on the design the model saved; nothing the model wrote is used.</p></div>
+<div class="card"><h2>The model's final answer (start)</h2><div class="answer">I have designed and verified the PETG shelf bracket to meet your requirements. 
+
+Here is the design link:
+**[View PETG Shelf Bracket in 3D and download STEP/STL](http://127.0.0.1:8200/s/_0rQHK3UL7tBg8wuK_gOfg)**
+
+### Design Verification Numbers (from FORGE&#x27;s kernel &amp; FEA)
+* **Material**: PETG (1.27 g/cm³)
+* **Dimensions**: 30 mm base leng…</div></div>
+</div></div>
+<p class="foot">The model is the only AI here: the CAD kernel, the measurements, the finite-element analysis and the grader are engineering code.
+Each tool result is shown by its key numbers; the whole of it is in <code>docs/evidence/agent/test/transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/t01-bracket-12kg__a1.json</code>.</p>
+</div></body></html>

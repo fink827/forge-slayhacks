@@ -1,0 +1,4508 @@
+{
+ "runs": {
+  "enclosure_part_draft": {
+   "title": "Enclosure (2 mm walls), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    6.0,
+    8.5,
+    8.7
+   ],
+   "run": {
+    "voxels": 9594,
+    "h_mm": 1.5122,
+    "iterations": 88,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 52.591685108146294,
+     "max_displacement_mm": 1.2187910602377565,
+     "surface_median_mm": 0.00243584462441504,
+     "surface_p99_mm": 0.6259608864784241,
+     "size_mm": 3.603,
+     "vertices": 5154,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 42.29675797646724,
+     "target_g": 25.378054785880344,
+     "generated_g": 25.36315393132227,
+     "saved_pct": 40.035229306620536
+    },
+    "notes": [
+     "The voxels (1.51 mm) are coarse for this part's walls (about 2.0 mm): only 1.3 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "Minimum member raised to 2.27 mm (1.5 voxels) \u2014 the grid can't resolve less.",
+     "5.9 mm\u00b2 of the surface (0.03 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.59 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls."
+    ],
+    "timing_s": {
+     "voxelise": 0.23,
+     "optimise": 51.8,
+     "reconstruct": 11.17,
+     "verify": 96.21,
+     "total": 159.77
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 46,
+    "unsmoothed_vertices": 96,
+    "volume_error_pct": 0.210386939840701,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.6859375000000001,
+    "cell_mm": 0.756082144607379,
+    "triangles": 90288,
+    "sampled_min_wall_mm": 0.03812172494750232,
+    "wall_p05_mm": 0.8450907163550488,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 23483.777045627452,
+     "area_mm2": 561.3227114024608,
+     "min_mm": 0.0016954375289213058,
+     "triangles": 2169,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 268.72802491324614
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 427.6603837907728,
+     "min_mm": 0.0016954375289213058,
+     "triangles": 1661
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 25.4314388195476,
+    "mass_saved_pct": 39.87378693729444,
+    "reconstruct_s": 11.4,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 81.04472334543314,
+     "max_displacement_mm": 0.053200902598625255,
+     "surface_median_mm": 0.002871167380362749,
+     "surface_p99_mm": 0.038875456899404526,
+     "size_mm": 4.212,
+     "vertices": 4694,
+     "seconds": 85.3
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 12000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.11152330116585307,
+     "deviation_back_max_mm": 0.07678500412501733,
+     "deviation_limit_mm": 0.37804126739501953,
+     "volume_error_pct": 0.023136218910341313,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.6644367127475189,
+       "self_intersections": 4,
+       "vertices_kept": 0
+      },
+      {
+       "target_triangles": 12000,
+       "triangles": 12000,
+       "deviation_max_mm": 0.11152330116585307,
+       "self_intersections": 0,
+       "vertices_kept": 256
+      }
+     ],
+     "seconds": 12.9
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05868376118249863,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.7078125,
+    "cell_mm": 0.756082144607379,
+    "triangles": 87962,
+    "sampled_min_wall_mm": 0.8584809346078768,
+    "wall_p05_mm": 1.15623948223279,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 23092.572185522957,
+     "area_mm2": 5.857604514244051,
+     "min_mm": 0.5880559924248864,
+     "triangles": 33,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 19.042204795948745
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 2798,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 86,
+    "mass_g": 25.36315393132227,
+    "mass_saved_pct": 40.035229306620536,
+    "reconstruct_s": 11.7,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.22702071427105075,
+     "deviation_back_max_mm": 0.32375711125291506,
+     "deviation_limit_mm": 0.37804126739501953,
+     "volume_error_pct": 0.040874364913116495,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.32375711125291506,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 6.1
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "picture": "thin-walls-enclosure.png",
+   "seconds": 289.8,
+   "load_average_end": [
+    2.6,
+    5.0,
+    7.0
+   ],
+   "group": "judge"
+  },
+  "enclosure_part_fast": {
+   "title": "Enclosure (2 mm walls), Part domain, Fast",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "fast",
+    "domain": "part"
+   },
+   "load_average_start": [
+    2.6,
+    5.0,
+    7.0
+   ],
+   "run": {
+    "voxels": 32090,
+    "h_mm": 1.0147,
+    "iterations": 105,
+    "verification": {
+     "method": "voxel",
+     "safety_factor_p99": 185.70947115202154,
+     "max_displacement_mm": 0.010108801639836056,
+     "size_mm": 1.015,
+     "vertices": null,
+     "fallback_reason": "The generated surface could not be tet-meshed for verification (the coarse reconstruction failed its mesh checks)."
+    },
+    "mass": {
+     "original_g": 42.29675797646724,
+     "target_g": 25.378054785880344,
+     "generated_g": 25.36266291396485,
+     "saved_pct": 40.0363901931303
+    },
+    "notes": [
+     "The voxels (1.01 mm) are coarse for this part's walls (about 2.0 mm): only 2.0 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "0.2 mm\u00b2 of the surface (under 0.01 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.47 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls.",
+     "The first reconstruction cut through itself where a detail of the part is thinner than a cell of the mesh grid. It was built again with no sample of the field closer than 0.02 to the surface level, and that mesh was tested again: no self-intersections.",
+     "The optimiser ran its full 105 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.12 % and at most 65 of 32,090 voxels (0.20 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.082)."
+    ],
+    "timing_s": {
+     "voxelise": 0.33,
+     "optimise": 175.28,
+     "reconstruct": 85.31,
+     "verify": 75.7,
+     "total": 336.62
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.17489078291315074,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5109375,
+    "cell_mm": 0.5073684388780975,
+    "triangles": 192092,
+    "sampled_min_wall_mm": 0.05229905273425162,
+    "wall_p05_mm": 1.890985914956034,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 22596.16513848146,
+     "area_mm2": 1.0471489140572734,
+     "min_mm": 0.024486057283203046,
+     "triangles": 16,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 25.267978754803394
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.3581245130783047,
+     "min_mm": 0.024486057283203046,
+     "triangles": 6
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 25.4224077196849,
+    "mass_saved_pct": 39.8951386916481,
+    "reconstruct_s": 11.0,
+    "verification": {
+     "method": "voxel",
+     "reason": "The generated surface could not be tet-meshed for verification (the coarse reconstruction failed its mesh checks).",
+     "seconds": 63.1
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 24000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.07075930203681632,
+     "deviation_back_max_mm": 0.052309202731638284,
+     "deviation_limit_mm": 0.25368499755859375,
+     "volume_error_pct": 0.022587413717879527,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.9329717224682297,
+       "self_intersections": 5,
+       "vertices_kept": 0
+      },
+      {
+       "target_triangles": 12000,
+       "triangles": 12000,
+       "deviation_max_mm": 0.1812686503948358,
+       "self_intersections": 6,
+       "vertices_kept": 2510
+      },
+      {
+       "target_triangles": 24000,
+       "triangles": 24000,
+       "deviation_max_mm": 0.07075930203681632,
+       "self_intersections": 0,
+       "vertices_kept": 2750
+      }
+     ],
+     "seconds": 84.9
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.060528672782944604,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.5073684388780975,
+    "triangles": 191904,
+    "sampled_min_wall_mm": 1.1561139224349197,
+    "wall_p05_mm": 1.9443680723448027,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 22587.752278500197,
+     "area_mm2": 0.24532210672579763,
+     "min_mm": 0.4726095138815679,
+     "triangles": 8,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 21.789704667128436
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 926,
+    "level_guard": 0.02,
+    "sheet_vertices_unsmoothed": 52,
+    "mass_g": 25.36266291396485,
+    "mass_saved_pct": 40.0363901931303,
+    "reconstruct_s": 62.5,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 24000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.08372181856957014,
+     "deviation_back_max_mm": 0.08274115797662034,
+     "deviation_limit_mm": 0.25368499755859375,
+     "volume_error_pct": 0.026918573000521185,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.8914977605892104,
+       "self_intersections": 4,
+       "vertices_kept": 0
+      },
+      {
+       "target_triangles": 6000,
+       "triangles": 7764,
+       "deviation_max_mm": 8.279518173722977,
+       "self_intersections": 77,
+       "vertices_kept": 3495
+      },
+      {
+       "target_triangles": 12000,
+       "triangles": 12000,
+       "deviation_max_mm": 0.30176159049919943,
+       "self_intersections": 8,
+       "vertices_kept": 3495
+      },
+      {
+       "target_triangles": 24000,
+       "triangles": 24000,
+       "deviation_max_mm": 0.08372181856957014,
+       "self_intersections": 0,
+       "vertices_kept": 6439
+      }
+     ],
+     "seconds": 75.7
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 634.2,
+   "load_average_end": [
+    3.4,
+    4.2,
+    5.6
+   ],
+   "group": "judge"
+  },
+  "enclosure_box_draft": {
+   "title": "Enclosure (2 mm walls), Box domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "bbox"
+   },
+   "load_average_start": [
+    3.4,
+    4.2,
+    5.6
+   ],
+   "refused": "The mass target (25.4 g) is below what must stay: the shells around the supports, loaded faces and holes already weigh 21.3 g at this resolution. Raise the target above 69 % of the original, pick smaller load faces, or use a finer resolution (the shells are at least 1.5 voxels thick).",
+   "seconds": 0.2,
+   "group": "judge"
+  },
+  "enclosure_box_fast": {
+   "title": "Enclosure (2 mm walls), Box domain, Fast",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "fast",
+    "domain": "bbox"
+   },
+   "load_average_start": [
+    3.4,
+    4.2,
+    5.6
+   ],
+   "run": {
+    "voxels": 25668,
+    "h_mm": 1.9577,
+    "iterations": 93,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 101.03992490300097,
+     "max_displacement_mm": 0.02312228799867104,
+     "surface_median_mm": 0.004540858790278435,
+     "surface_p99_mm": 0.016167521476745605,
+     "size_mm": 3.63,
+     "vertices": 5516,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 42.29675797646724,
+     "target_g": 25.378054785880344,
+     "generated_g": 25.340125062529506,
+     "saved_pct": 40.08967524974831
+    },
+    "notes": [
+     "67 % of the target mass is locked in the shells around supports, loaded faces and holes, which leaves the optimiser little freedom. Smaller load faces help.",
+     "The voxels (1.96 mm) are coarse for this part's walls (about 2.0 mm): only 1.0 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "Minimum member raised to 2.94 mm (1.5 voxels) \u2014 the grid can't resolve less.",
+     "2 unconnected pieces of the optimised design (0.04 g) carried no load and were removed."
+    ],
+    "timing_s": {
+     "voxelise": 0.3,
+     "optimise": 130.26,
+     "reconstruct": 5.67,
+     "verify": 75.7,
+     "total": 211.93
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.21147029992689692,
+    "outside_part_mm": null,
+    "iso_level": 0.426171875,
+    "cell_mm": 0.9788648177373518,
+    "triangles": 44968,
+    "sampled_min_wall_mm": 0.7397958944955078,
+    "wall_p05_mm": 1.2874094760158448,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 19641.323496939323,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 44.34017879851433
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 25.393461546707467,
+    "mass_saved_pct": 39.96357460579911,
+    "reconstruct_s": 2.9,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 104.72583805150524,
+     "max_displacement_mm": 0.016885139174166446,
+     "surface_median_mm": 0.003944670781493187,
+     "surface_p99_mm": 0.014453542418777943,
+     "size_mm": 3.644,
+     "vertices": 5276,
+     "seconds": 74.6
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.11978496757746912,
+     "deviation_back_max_mm": 0.10224504977886029,
+     "deviation_limit_mm": 0.48943281173706055,
+     "volume_error_pct": 0.006561614387256325,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.11978496757746912,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.8
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.0009859006152579397,
+    "outside_part_mm": null,
+    "iso_level": 0.43164062499999994,
+    "cell_mm": 0.9788648177373518,
+    "triangles": 44900,
+    "sampled_min_wall_mm": 1.1567756639569309,
+    "wall_p05_mm": 1.3779840643095145,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 19729.76267690595,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 1.1187638398718345
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 157,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 25.340125062529506,
+    "mass_saved_pct": 40.08967524974831,
+    "reconstruct_s": 4.1,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.1192880318121221,
+     "deviation_back_max_mm": 0.10690735377580697,
+     "deviation_limit_mm": 0.48943281173706055,
+     "volume_error_pct": 0.006619642685826247,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.1192880318121221,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.4
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 305.2,
+   "load_average_end": [
+    3.7,
+    4.2,
+    5.2
+   ],
+   "group": "judge"
+  },
+  "gear_part_draft": {
+   "title": "Spur gear, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.7,
+    4.2,
+    5.2
+   ],
+   "run": {
+    "voxels": 7632,
+    "h_mm": 1.01,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 81.0021938238134,
+     "max_displacement_mm": 0.004560852178320264,
+     "surface_median_mm": 0.000962517224252224,
+     "surface_p99_mm": 0.004382455255836248,
+     "size_mm": 2.929,
+     "vertices": 3037,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 7.845817455638623,
+     "target_g": 4.7074904733831735,
+     "generated_g": 4.704963892904898,
+     "saved_pct": 40.032202896544064
+    },
+    "notes": [
+     "88 % of the target mass is locked in the shells around supports, loaded faces and holes, which leaves the optimiser little freedom. Smaller load faces help.",
+     "The voxels (1.01 mm) are coarse for this part's walls (about 2.0 mm): only 2.0 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "14 mm\u00b2 of the surface (0.26 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.45 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls.",
+     "The optimiser stopped at its iteration cap (105); the design was still changing slightly (largest density change 0.092)."
+    ],
+    "timing_s": {
+     "voxelise": 0.7,
+     "optimise": 52.36,
+     "reconstruct": 7.8,
+     "verify": 34.69,
+     "total": 95.55
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.09778302313527831,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.47265625,
+    "cell_mm": 0.5050245096585407,
+    "triangles": 47196,
+    "sampled_min_wall_mm": 0.05438313734251791,
+    "wall_p05_mm": 1.983933504335659,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5184.330405878568,
+     "area_mm2": 9.217204056258595,
+     "min_mm": 0.23033168328085815,
+     "triangles": 90,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 19.09044082870847
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 6.561307048794385,
+     "min_mm": 0.23033168328085815,
+     "triangles": 68
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 4.712093457704732,
+    "mass_saved_pct": 39.941331998257866,
+    "reconstruct_s": 6.8,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 83.81399874260777,
+     "max_displacement_mm": 0.004274923202019981,
+     "surface_median_mm": 0.000610221060924232,
+     "surface_p99_mm": 0.004081265069544315,
+     "size_mm": 1.01,
+     "vertices": 5946,
+     "seconds": 71.2
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.11564445368643375,
+     "deviation_back_max_mm": 0.10440990751156139,
+     "deviation_limit_mm": 0.25251245498657227,
+     "volume_error_pct": 0.06151877854713373,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.11564445368643375,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 6.2
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05366847857810608,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.478125,
+    "cell_mm": 0.5050245096585407,
+    "triangles": 47208,
+    "sampled_min_wall_mm": 0.105123627341104,
+    "wall_p05_mm": 1.9771784313341116,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5199.121551328317,
+     "area_mm2": 13.617319811477403,
+     "min_mm": 0.4496972731403591,
+     "triangles": 110,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 25.280047930916275
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 466,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 4.704963892904898,
+    "mass_saved_pct": 40.032202896544064,
+    "reconstruct_s": 9.1,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.17275441791654864,
+     "deviation_back_max_mm": 0.10917982085051482,
+     "deviation_limit_mm": 0.25251245498657227,
+     "volume_error_pct": 0.06504340488132518,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.17275441791654864,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 6.0
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 195.7,
+   "load_average_end": [
+    3.0,
+    4.3,
+    5.1
+   ],
+   "group": "judge"
+  },
+  "gear_part_fast": {
+   "title": "Spur gear, Part domain, Fast",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "fast",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.0,
+    4.3,
+    5.1
+   ],
+   "run": {
+    "voxels": 26640,
+    "h_mm": 0.6629,
+    "iterations": 102,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 84.61777332026726,
+     "max_displacement_mm": 0.004391447032759493,
+     "surface_median_mm": 0.0005692276172339916,
+     "surface_p99_mm": 0.004227988887578249,
+     "size_mm": 1.915,
+     "vertices": 5530,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 7.845817455638623,
+     "target_g": 4.7074904733831735,
+     "generated_g": 4.696039391796587,
+     "saved_pct": 40.145951414895045
+    },
+    "notes": [
+     "87 % of the target mass is locked in the shells around supports, loaded faces and holes, which leaves the optimiser little freedom. Smaller load faces help.",
+     "11 mm\u00b2 of the surface (0.21 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.36 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls.",
+     "The optimiser stopped at its iteration cap (102); the design was still changing slightly (largest density change 0.068)."
+    ],
+    "timing_s": {
+     "voxelise": 0.86,
+     "optimise": 107.69,
+     "reconstruct": 15.48,
+     "verify": 46.95,
+     "total": 170.99
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.07733457498509955,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5109375,
+    "cell_mm": 0.3314376700409306,
+    "triangles": 110912,
+    "sampled_min_wall_mm": 0.16923569864772295,
+    "wall_p05_mm": 1.9299721364590805,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5280.298937052231,
+     "area_mm2": 10.725915857322056,
+     "min_mm": 0.15273848085452715,
+     "triangles": 192,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 13.391545801382911
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 9.048317907159085,
+     "min_mm": 0.15273848085452715,
+     "triangles": 160
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 4.703741455968086,
+    "mass_saved_pct": 40.04778364314853,
+    "reconstruct_s": 10.6,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 82.5008124662875,
+     "max_displacement_mm": 0.004437474873221749,
+     "surface_median_mm": 0.0008003681432455778,
+     "surface_p99_mm": 0.004169839434325695,
+     "size_mm": 2.83,
+     "vertices": 5713,
+     "seconds": 46.7
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 12000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.07660126982731316,
+     "deviation_back_max_mm": 0.059953970696870876,
+     "deviation_limit_mm": 0.16571903228759766,
+     "volume_error_pct": 0.03244938575929923,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.1994558155884537,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      },
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.3476499130049985,
+       "self_intersections": 0,
+       "vertices_kept": 806
+      },
+      {
+       "target_triangles": 12000,
+       "triangles": 12000,
+       "deviation_max_mm": 0.07660126982731316,
+       "self_intersections": 0,
+       "vertices_kept": 806
+      }
+     ],
+     "seconds": 16.7
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.24095130190242564,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.3314376700409306,
+    "triangles": 110780,
+    "sampled_min_wall_mm": 0.5685104398078035,
+    "wall_p05_mm": 1.8459203516980414,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5297.773871344813,
+     "area_mm2": 11.329167841557954,
+     "min_mm": 0.3578252507736916,
+     "triangles": 204,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 12.555830223685446
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.15855566853399922,
+     "min_mm": 0.3578252507736916,
+     "triangles": 3
+    },
+    "sheet_samples": 2192,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 4.696039391796587,
+    "mass_saved_pct": 40.145951414895045,
+    "reconstruct_s": 14.4,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 24000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.030871233200986396,
+     "deviation_back_max_mm": 0.030101620986648318,
+     "deviation_limit_mm": 0.16571903228759766,
+     "volume_error_pct": 0.010231733323330017,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.30335875493684417,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      },
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.4834356754782891,
+       "self_intersections": 2,
+       "vertices_kept": 1390
+      },
+      {
+       "target_triangles": 12000,
+       "triangles": 12000,
+       "deviation_max_mm": 0.08883646181106068,
+       "self_intersections": 3,
+       "vertices_kept": 1390
+      },
+      {
+       "target_triangles": 24000,
+       "triangles": 24000,
+       "deviation_max_mm": 0.030871233200986396,
+       "self_intersections": 0,
+       "vertices_kept": 1571
+      }
+     ],
+     "seconds": 28.3
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 288.6,
+   "load_average_end": [
+    3.3,
+    3.7,
+    4.6
+   ],
+   "group": "judge"
+  },
+  "bracket_part_draft": {
+   "title": "L-bracket (control), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.3,
+    3.7,
+    4.6
+   ],
+   "run": {
+    "voxels": 9501,
+    "h_mm": 0.9752,
+    "iterations": 102,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 4.020612845235801,
+     "max_displacement_mm": 2.303108018004233,
+     "surface_median_mm": 0.5441411733627319,
+     "surface_p99_mm": 2.288057327270508,
+     "size_mm": 1.796,
+     "vertices": 2353,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 11.343456847814394,
+     "target_g": 6.8060741086886365,
+     "generated_g": 6.600451802058978,
+     "saved_pct": 41.812695277888565
+    },
+    "notes": [
+     "1 unconnected piece of the optimised design (0.20 g) carried no load and was removed.",
+     "1 of the part's 4 holes is no longer in the design: the optimiser left the material around it unconnected. Raise the mass target if that hole is needed.",
+     "The optimiser ran its full 102 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.04 % and at most 32 of 9,501 voxels (0.34 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.049)."
+    ],
+    "timing_s": {
+     "voxelise": 0.24,
+     "optimise": 13.9,
+     "reconstruct": 4.88,
+     "verify": 11.28,
+     "total": 30.3
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.06892262295495888,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5875,
+    "cell_mm": 0.4875828591547992,
+    "triangles": 33972,
+    "sampled_min_wall_mm": 1.5532536990020889,
+    "wall_p05_mm": 1.9528193745224198,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3671.065315804254,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.011468107550335694
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.599313648539752,
+    "mass_saved_pct": 41.82272884644262,
+    "reconstruct_s": 4.0,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 3.830366005722547,
+     "max_displacement_mm": 2.394358953198648,
+     "surface_median_mm": 0.8326941132545471,
+     "surface_p99_mm": 2.3839707374572754,
+     "size_mm": 1.556,
+     "vertices": 4107,
+     "seconds": 14.3
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.019492780455949564,
+     "deviation_back_max_mm": 0.021311301864283386,
+     "deviation_limit_mm": 0.2437915802001953,
+     "volume_error_pct": 0.004151446951208554,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.021311301864283386,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 3.7
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05168796592031066,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5875,
+    "cell_mm": 0.4875828591547992,
+    "triangles": 33972,
+    "sampled_min_wall_mm": 1.5534798441172801,
+    "wall_p05_mm": 1.9528758100294346,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3672.958994801438,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.06684577561952111
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 47,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.600451802058978,
+    "mass_saved_pct": 41.812695277888565,
+    "reconstruct_s": 4.9,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.019492780455949564,
+     "deviation_back_max_mm": 0.021311301864283386,
+     "deviation_limit_mm": 0.2437915802001953,
+     "volume_error_pct": 0.0032201611124870726,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.021311301864283386,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 3.8
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 61.2,
+   "load_average_end": [
+    2.9,
+    3.5,
+    4.4
+   ],
+   "group": "judge"
+  },
+  "bracket_part_fast": {
+   "title": "L-bracket (control), Part domain, Fast",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "fast",
+    "domain": "part"
+   },
+   "load_average_start": [
+    2.9,
+    3.5,
+    4.4
+   ],
+   "run": {
+    "voxels": 30015,
+    "h_mm": 0.6677,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 3.8967168016581866,
+     "max_displacement_mm": 2.3195523326553635,
+     "surface_median_mm": 0.6321826577186584,
+     "surface_p99_mm": 2.310929536819458,
+     "size_mm": 1.473,
+     "vertices": 4232,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 11.343456847814394,
+     "target_g": 6.8060741086886365,
+     "generated_g": 6.602178172519434,
+     "saved_pct": 41.7974761918232
+    },
+    "notes": [
+     "1 unconnected piece of the optimised design (0.20 g) carried no load and was removed.",
+     "1 of the part's 4 holes is no longer in the design: the optimiser left the material around it unconnected. Raise the mass target if that hole is needed.",
+     "2 sealed internal void(s) were filled (+0.00 g).",
+     "3.5 mm\u00b2 of the surface (0.10 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.66 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls.",
+     "The optimiser ran its full 105 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.03 % and at most 127 of 30,015 voxels (0.42 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.038)."
+    ],
+    "timing_s": {
+     "voxelise": 0.27,
+     "optimise": 51.99,
+     "reconstruct": 12.13,
+     "verify": 24.51,
+     "total": 88.91
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.042488565603793216,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.54375,
+    "cell_mm": 0.3338695564749082,
+    "triangles": 72580,
+    "sampled_min_wall_mm": 0.72605374052654,
+    "wall_p05_mm": 1.984134708161559,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3712.933035438158,
+     "area_mm2": 2.5877608203724525,
+     "min_mm": 0.6256115110567385,
+     "triangles": 50,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 3.809278923062713
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.599227793875721,
+    "mass_saved_pct": 41.823485711525144,
+    "reconstruct_s": 8.1,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 3.8500550434741854,
+     "max_displacement_mm": 2.3264108687375393,
+     "surface_median_mm": 0.518257737159729,
+     "surface_p99_mm": 2.317455768585205,
+     "size_mm": 1.212,
+     "vertices": 5575,
+     "seconds": 28.1
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.030232256836417882,
+     "deviation_back_max_mm": 0.03245563587047756,
+     "deviation_limit_mm": 0.16693496704101562,
+     "volume_error_pct": 0.004076768453891195,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.03245563587047756,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.9
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.002200376227934342,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.54375,
+    "cell_mm": 0.3338695564749082,
+    "triangles": 72572,
+    "sampled_min_wall_mm": 0.930276335140167,
+    "wall_p05_mm": 1.984156837754293,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3717.3099308631195,
+     "area_mm2": 3.5380532966769125,
+     "min_mm": 0.6637905778347736,
+     "triangles": 66,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 1.670270408733567
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 241,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.602178172519434,
+    "mass_saved_pct": 41.7974761918232,
+    "reconstruct_s": 12.2,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.03239567016227274,
+     "deviation_back_max_mm": 0.032455635870501647,
+     "deviation_limit_mm": 0.16693496704101562,
+     "volume_error_pct": 0.003455517641803242,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.032455635870501647,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.7
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 149.2,
+   "load_average_end": [
+    4.8,
+    4.1,
+    4.5
+   ],
+   "group": "judge"
+  },
+  "sweep_wheel": {
+   "title": "Motor Wheel, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    4.8,
+    4.1,
+    4.5
+   ],
+   "run": {
+    "voxels": 8491,
+    "h_mm": 1.3644,
+    "iterations": 62,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 313.0941390448766,
+     "max_displacement_mm": 0.0011864771685385362,
+     "surface_median_mm": 0.00014220726734492928,
+     "surface_p99_mm": 0.0010910606943070889,
+     "size_mm": 2.628,
+     "vertices": 4556,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 26.767856385622753,
+     "target_g": 16.06071383137365,
+     "generated_g": 15.251695468819964,
+     "saved_pct": 43.022350205779716
+    },
+    "notes": [
+     "The voxels (1.36 mm) are coarse for this part's walls (about 3.0 mm): only 2.2 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "Minimum member raised to 2.05 mm (1.5 voxels) \u2014 the grid can't resolve less.",
+     "1 unconnected piece of the optimised design (0.80 g) carried no load and was removed.",
+     "1 of the part's 1 holes is no longer in the design: the optimiser left the material around it unconnected. Raise the mass target if that hole is needed."
+    ],
+    "timing_s": {
+     "voxelise": 0.21,
+     "optimise": 8.38,
+     "reconstruct": 6.87,
+     "verify": 33.62,
+     "total": 49.09
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.018101596696307176,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.54375,
+    "cell_mm": 0.682176446574323,
+    "triangles": 45632,
+    "sampled_min_wall_mm": 2.4465209942838384,
+    "wall_p05_mm": 2.99747036374815,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 8594.357903690756,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.0
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 15.248303757592055,
+    "mass_saved_pct": 43.03502104194623,
+    "reconstruct_s": 11.7,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 339.30981210968645,
+     "max_displacement_mm": 0.0012034154051616026,
+     "surface_median_mm": 0.0001275240065297112,
+     "surface_p99_mm": 0.0010820962488651276,
+     "size_mm": 2.845,
+     "vertices": 2853,
+     "seconds": 53.5
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.12066200085175031,
+     "deviation_back_max_mm": 0.11097748620509265,
+     "deviation_limit_mm": 0.34108829498291016,
+     "volume_error_pct": 0.04504792010564247,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.12066200085175031,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 10.8
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.0041375803815579815,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.54375,
+    "cell_mm": 0.682176446574323,
+    "triangles": 45632,
+    "sampled_min_wall_mm": 2.6068416104959975,
+    "wall_p05_mm": 2.9967467263476006,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 8599.683963549707,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.0
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 23,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 15.251695468819964,
+    "mass_saved_pct": 43.022350205779716,
+    "reconstruct_s": 13.3,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.11821908102521296,
+     "deviation_back_max_mm": 0.11611340230027,
+     "deviation_limit_mm": 0.34108829498291016,
+     "volume_error_pct": 0.039824262765504846,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.11821908102521296,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 8.3
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": true,
+    "vertices_moved": 1886,
+    "largest_move_mm": 0.25161649311404316
+   },
+   "seconds": 147.3,
+   "load_average_end": [
+    4.3,
+    4.2,
+    4.5
+   ],
+   "group": "sweep"
+  },
+  "sweep_bracket": {
+   "title": "L-Bracket, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    4.3,
+    4.2,
+    4.5
+   ],
+   "run": {
+    "voxels": 9501,
+    "h_mm": 0.9752,
+    "iterations": 102,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 4.020612845235801,
+     "max_displacement_mm": 2.303108018004233,
+     "surface_median_mm": 0.5441411733627319,
+     "surface_p99_mm": 2.288057327270508,
+     "size_mm": 1.796,
+     "vertices": 2353,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 11.343456847814394,
+     "target_g": 6.8060741086886365,
+     "generated_g": 6.600451802058978,
+     "saved_pct": 41.812695277888565
+    },
+    "notes": [
+     "1 unconnected piece of the optimised design (0.20 g) carried no load and was removed.",
+     "1 of the part's 4 holes is no longer in the design: the optimiser left the material around it unconnected. Raise the mass target if that hole is needed.",
+     "The optimiser ran its full 102 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.04 % and at most 32 of 9,501 voxels (0.34 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.049)."
+    ],
+    "timing_s": {
+     "voxelise": 0.7,
+     "optimise": 51.64,
+     "reconstruct": 17.1,
+     "verify": 40.67,
+     "total": 110.11
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.06892262295495888,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5875,
+    "cell_mm": 0.4875828591547992,
+    "triangles": 33972,
+    "sampled_min_wall_mm": 1.5532536990020889,
+    "wall_p05_mm": 1.9528193745224198,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3671.065315804254,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.011468107550335694
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.599313648539752,
+    "mass_saved_pct": 41.82272884644262,
+    "reconstruct_s": 13.0,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 3.830366005722547,
+     "max_displacement_mm": 2.394358953198648,
+     "surface_median_mm": 0.8326941132545471,
+     "surface_p99_mm": 2.3839707374572754,
+     "size_mm": 1.556,
+     "vertices": 4107,
+     "seconds": 52.4
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.019492780455949564,
+     "deviation_back_max_mm": 0.021311301864283386,
+     "deviation_limit_mm": 0.2437915802001953,
+     "volume_error_pct": 0.004151446951208554,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.021311301864283386,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 8.1
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05168796592031066,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5875,
+    "cell_mm": 0.4875828591547992,
+    "triangles": 33972,
+    "sampled_min_wall_mm": 1.5534798441172801,
+    "wall_p05_mm": 1.9528758100294346,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3672.958994801438,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.06684577561952111
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 47,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.600451802058978,
+    "mass_saved_pct": 41.812695277888565,
+    "reconstruct_s": 17.2,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.019492780455949564,
+     "deviation_back_max_mm": 0.021311301864283386,
+     "deviation_limit_mm": 0.2437915802001953,
+     "volume_error_pct": 0.0032201611124870726,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.021311301864283386,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 8.6
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 209.9,
+   "load_average_end": [
+    4.4,
+    4.3,
+    4.5
+   ],
+   "group": "sweep"
+  },
+  "sweep_enclosure": {
+   "title": "Electronics Enclosure, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    4.4,
+    4.3,
+    4.5
+   ],
+   "run": {
+    "voxels": 9594,
+    "h_mm": 1.5122,
+    "iterations": 88,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 52.591685108146294,
+     "max_displacement_mm": 1.2187910602377565,
+     "surface_median_mm": 0.00243584462441504,
+     "surface_p99_mm": 0.6259608864784241,
+     "size_mm": 3.603,
+     "vertices": 5154,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 42.29675797646724,
+     "target_g": 25.378054785880344,
+     "generated_g": 25.36315393132227,
+     "saved_pct": 40.035229306620536
+    },
+    "notes": [
+     "The voxels (1.51 mm) are coarse for this part's walls (about 2.0 mm): only 1.3 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "Minimum member raised to 2.27 mm (1.5 voxels) \u2014 the grid can't resolve less.",
+     "5.9 mm\u00b2 of the surface (0.03 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.59 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls."
+    ],
+    "timing_s": {
+     "voxelise": 0.41,
+     "optimise": 101.77,
+     "reconstruct": 14.09,
+     "verify": 132.1,
+     "total": 248.37
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 46,
+    "unsmoothed_vertices": 96,
+    "volume_error_pct": 0.210386939840701,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.6859375000000001,
+    "cell_mm": 0.756082144607379,
+    "triangles": 90288,
+    "sampled_min_wall_mm": 0.03812172494750232,
+    "wall_p05_mm": 0.8450907163550488,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 23483.777045627452,
+     "area_mm2": 561.3227114024608,
+     "min_mm": 0.0016954375289213058,
+     "triangles": 2169,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 268.72802491324614
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 427.6603837907728,
+     "min_mm": 0.0016954375289213058,
+     "triangles": 1661
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 25.4314388195476,
+    "mass_saved_pct": 39.87378693729444,
+    "reconstruct_s": 15.0,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 81.04472334543314,
+     "max_displacement_mm": 0.053200902598625255,
+     "surface_median_mm": 0.002871167380362749,
+     "surface_p99_mm": 0.038875456899404526,
+     "size_mm": 4.212,
+     "vertices": 4694,
+     "seconds": 106.0
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 12000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.11152330116585307,
+     "deviation_back_max_mm": 0.07678500412501733,
+     "deviation_limit_mm": 0.37804126739501953,
+     "volume_error_pct": 0.023136218910341313,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.6644367127475189,
+       "self_intersections": 4,
+       "vertices_kept": 0
+      },
+      {
+       "target_triangles": 12000,
+       "triangles": 12000,
+       "deviation_max_mm": 0.11152330116585307,
+       "self_intersections": 0,
+       "vertices_kept": 256
+      }
+     ],
+     "seconds": 17.4
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05868376118249863,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.7078125,
+    "cell_mm": 0.756082144607379,
+    "triangles": 87962,
+    "sampled_min_wall_mm": 0.8584809346078768,
+    "wall_p05_mm": 1.15623948223279,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 23092.572185522957,
+     "area_mm2": 5.857604514244051,
+     "min_mm": 0.5880559924248864,
+     "triangles": 33,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 19.042204795948745
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 2798,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 86,
+    "mass_g": 25.36315393132227,
+    "mass_saved_pct": 40.035229306620536,
+    "reconstruct_s": 12.8,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.22702071427105075,
+     "deviation_back_max_mm": 0.32375711125291506,
+     "deviation_limit_mm": 0.37804126739501953,
+     "volume_error_pct": 0.040874364913116495,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.32375711125291506,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 8.2
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 408.1,
+   "load_average_end": [
+    2.9,
+    3.6,
+    4.1
+   ],
+   "group": "sweep"
+  },
+  "sweep_spur_gear": {
+   "title": "Spur / Helical Gear, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    2.9,
+    3.6,
+    4.1
+   ],
+   "run": {
+    "voxels": 7632,
+    "h_mm": 1.01,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 81.0021938238134,
+     "max_displacement_mm": 0.004560852178320264,
+     "surface_median_mm": 0.000962517224252224,
+     "surface_p99_mm": 0.004382455255836248,
+     "size_mm": 2.929,
+     "vertices": 3037,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 7.845817455638623,
+     "target_g": 4.7074904733831735,
+     "generated_g": 4.704963892904898,
+     "saved_pct": 40.032202896544064
+    },
+    "notes": [
+     "88 % of the target mass is locked in the shells around supports, loaded faces and holes, which leaves the optimiser little freedom. Smaller load faces help.",
+     "The voxels (1.01 mm) are coarse for this part's walls (about 2.0 mm): only 2.0 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "14 mm\u00b2 of the surface (0.26 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.45 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls.",
+     "The optimiser stopped at its iteration cap (105); the design was still changing slightly (largest density change 0.092)."
+    ],
+    "timing_s": {
+     "voxelise": 0.74,
+     "optimise": 40.07,
+     "reconstruct": 7.17,
+     "verify": 28.65,
+     "total": 76.63
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.09778302313527831,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.47265625,
+    "cell_mm": 0.5050245096585407,
+    "triangles": 47196,
+    "sampled_min_wall_mm": 0.05438313734251791,
+    "wall_p05_mm": 1.983933504335659,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5184.330405878568,
+     "area_mm2": 9.217204056258595,
+     "min_mm": 0.23033168328085815,
+     "triangles": 90,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 19.09044082870847
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 6.561307048794385,
+     "min_mm": 0.23033168328085815,
+     "triangles": 68
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 4.712093457704732,
+    "mass_saved_pct": 39.941331998257866,
+    "reconstruct_s": 4.2,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 83.81399874260777,
+     "max_displacement_mm": 0.004274923202019981,
+     "surface_median_mm": 0.000610221060924232,
+     "surface_p99_mm": 0.004081265069544315,
+     "size_mm": 1.01,
+     "vertices": 5946,
+     "seconds": 47.9
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.11564445368643375,
+     "deviation_back_max_mm": 0.10440990751156139,
+     "deviation_limit_mm": 0.25251245498657227,
+     "volume_error_pct": 0.06151877854713373,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.11564445368643375,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.9
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05366847857810608,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.478125,
+    "cell_mm": 0.5050245096585407,
+    "triangles": 47208,
+    "sampled_min_wall_mm": 0.105123627341104,
+    "wall_p05_mm": 1.9771784313341116,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5199.121551328317,
+     "area_mm2": 13.617319811477403,
+     "min_mm": 0.4496972731403591,
+     "triangles": 110,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 25.280047930916275
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 466,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 4.704963892904898,
+    "mass_saved_pct": 40.032202896544064,
+    "reconstruct_s": 5.3,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.17275441791654864,
+     "deviation_back_max_mm": 0.10917982085051482,
+     "deviation_limit_mm": 0.25251245498657227,
+     "volume_error_pct": 0.06504340488132518,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.17275441791654864,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.2
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 144.6,
+   "load_average_end": [
+    3.6,
+    3.8,
+    4.1
+   ],
+   "group": "sweep"
+  },
+  "sweep_shaft_coupler": {
+   "title": "Shaft Coupler, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.6,
+    3.8,
+    4.1
+   ],
+   "run": {
+    "voxels": 8026,
+    "h_mm": 0.9159,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 92.40480632189869,
+     "max_displacement_mm": 0.0057082987978956876,
+     "surface_median_mm": 0.0020705359056591988,
+     "surface_p99_mm": 0.005430168006569147,
+     "size_mm": 2.54,
+     "vertices": 2994,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 7.806601507849045,
+     "target_g": 4.683960904709427,
+     "generated_g": 4.6835293075964435,
+     "saved_pct": 40.00552861719085
+    },
+    "notes": [
+     "The optimiser stopped at its iteration cap (105); the design was still changing slightly (largest density change 0.053)."
+    ],
+    "timing_s": {
+     "voxelise": 0.24,
+     "optimise": 14.43,
+     "reconstruct": 4.02,
+     "verify": 18.08,
+     "total": 36.76
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.07308956131710787,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.54921875,
+    "cell_mm": 0.45795848016384316,
+    "triangles": 31776,
+    "sampled_min_wall_mm": 1.3759582128235806,
+    "wall_p05_mm": 1.8425746860431735,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 2603.1914136720998,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.18929611216937436
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 4.6873783281741686,
+    "mass_saved_pct": 39.95622392841103,
+    "reconstruct_s": 2.9,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 93.43598110465162,
+     "max_displacement_mm": 0.005753822499242379,
+     "surface_median_mm": 0.002548560732975602,
+     "surface_p99_mm": 0.005454006604850292,
+     "size_mm": 1.716,
+     "vertices": 2768,
+     "seconds": 13.0
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.05133405754198308,
+     "deviation_back_max_mm": 0.04140853403110945,
+     "deviation_limit_mm": 0.22897934913635254,
+     "volume_error_pct": 0.006125726036365939,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.05133405754198308,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.4
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.00908502627334773,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5546875,
+    "cell_mm": 0.45795848016384316,
+    "triangles": 31784,
+    "sampled_min_wall_mm": 1.1601046218507731,
+    "wall_p05_mm": 1.8628421817722638,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 2612.8130515485955,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 1.0316384624885615
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 274,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 4.6835293075964435,
+    "mass_saved_pct": 40.00552861719085,
+    "reconstruct_s": 3.5,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.07909582318167653,
+     "deviation_back_max_mm": 0.046073846899194096,
+     "deviation_limit_mm": 0.22897934913635254,
+     "volume_error_pct": 0.00525405537937575,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.07909582318167653,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.4
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 65.1,
+   "load_average_end": [
+    4.3,
+    3.9,
+    4.1
+   ],
+   "group": "sweep"
+  },
+  "sweep_mounting_plate": {
+   "title": "Mounting Plate, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    4.3,
+    3.9,
+    4.1
+   ],
+   "refused": "The mass target (17.7 g) is below what must stay: the shells around the supports, loaded faces and holes already weigh 20.3 g at this resolution. Raise the target above 71 % of the original, pick smaller load faces, or use a finer resolution (the shells are at least 1.5 voxels thick).",
+   "seconds": 0.3,
+   "group": "sweep"
+  },
+  "sweep_gear_pair": {
+   "title": "Gear Pair (assembly), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    4.3,
+    3.9,
+    4.1
+   ],
+   "run": {
+    "voxels": 8470,
+    "h_mm": 0.7941,
+    "iterations": 78,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 27.74471537285588,
+     "max_displacement_mm": 0.0540800057095685,
+     "surface_median_mm": 0.0007309832144528627,
+     "surface_p99_mm": 0.04531075805425644,
+     "size_mm": 2.155,
+     "vertices": 4109,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 4.2986346778213536,
+     "target_g": 2.579180806692812,
+     "generated_g": 2.580563252144866,
+     "saved_pct": 39.96783989439283
+    },
+    "notes": [
+     "90 % of the target mass is locked in the shells around supports, loaded faces and holes, which leaves the optimiser little freedom. Smaller load faces help.",
+     "The voxels (0.79 mm) are coarse for this part's walls (about 1.8 mm): only 2.3 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "The optimiser stopped at its iteration cap (78); the design was still changing slightly (largest density change 0.051)."
+    ],
+    "timing_s": {
+     "voxelise": 0.47,
+     "optimise": 18.11,
+     "reconstruct": 3.94,
+     "verify": 38.28,
+     "total": 60.79
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.03926965525289372,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5,
+    "cell_mm": 0.39704141114065067,
+    "triangles": 41496,
+    "sampled_min_wall_mm": 1.648303838972326,
+    "wall_p05_mm": 1.666326334995105,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 2807.9199927654918,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.004372933513146328
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 2.5801830955920844,
+    "mass_saved_pct": 39.97668355246741,
+    "reconstruct_s": 5.8,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 27.601067133810613,
+     "max_displacement_mm": 0.053645071242833436,
+     "surface_median_mm": 0.001993513200432062,
+     "surface_p99_mm": 0.044948164373636246,
+     "size_mm": 1.753,
+     "vertices": 2791,
+     "seconds": 70.6
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.06137410124542411,
+     "deviation_back_max_mm": 0.06308598812730756,
+     "deviation_limit_mm": 0.1985207498073578,
+     "volume_error_pct": 0.06331338073680487,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.06308598812730756,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 12.9
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.05400914562467829,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5,
+    "cell_mm": 0.39704141114065067,
+    "triangles": 41496,
+    "sampled_min_wall_mm": 1.6204079691854711,
+    "wall_p05_mm": 1.666102875641417,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 2808.043826537713,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.004372933513146328
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 633,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 2.580563252144866,
+    "mass_saved_pct": 39.96783989439283,
+    "reconstruct_s": 8.3,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.06139756213863109,
+     "deviation_back_max_mm": 0.059386046907839614,
+     "deviation_limit_mm": 0.1985207498073578,
+     "volume_error_pct": 0.063509261215393,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.06139756213863109,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 13.0
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 172.1,
+   "load_average_end": [
+    13.9,
+    6.6,
+    5.1
+   ],
+   "group": "sweep"
+  },
+  "sweep_timing_pulley": {
+   "title": "Timing Belt Pulley, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    13.9,
+    6.6,
+    5.1
+   ],
+   "refused": "The mass target (1.7 g) is below what must stay: the shells around the supports, loaded faces and holes already weigh 1.7 g at this resolution. Raise the target above 62 % of the original, pick smaller load faces, or use a finer resolution (the shells are at least 1.5 voxels thick).",
+   "seconds": 3.0,
+   "group": "sweep"
+  },
+  "sweep_belt_drive": {
+   "title": "Belt Drive (assembly), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    13.4,
+    6.6,
+    5.1
+   ],
+   "refused": "The mass target (1.2 g) is below what must stay: the shells around the supports, loaded faces and holes already weigh 1.3 g at this resolution. Raise the target above 66 % of the original, pick smaller load faces, or use a finer resolution (the shells are at least 1.5 voxels thick).",
+   "seconds": 2.3,
+   "group": "sweep"
+  },
+  "sweep_bearing_housing": {
+   "title": "Bearing Housing, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    13.4,
+    6.6,
+    5.1
+   ],
+   "run": {
+    "voxels": 7985,
+    "h_mm": 1.075,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 134.41728490888178,
+     "max_displacement_mm": 0.0023130658672023668,
+     "surface_median_mm": 0.0009638032061047852,
+     "surface_p99_mm": 0.002246809657663107,
+     "size_mm": 2.077,
+     "vertices": 2651,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 12.62001233698899,
+     "target_g": 7.572007402193394,
+     "generated_g": 7.590875077134604,
+     "saved_pct": 39.850494005573125
+    },
+    "notes": [
+     "The voxels (1.07 mm) are coarse for this part's walls (about 1.5 mm): only 1.4 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "The optimiser ran its full 105 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.03 % and at most 21 of 7,985 voxels (0.26 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.037)."
+    ],
+    "timing_s": {
+     "voxelise": 0.47,
+     "optimise": 42.79,
+     "reconstruct": 8.31,
+     "verify": 25.39,
+     "total": 76.96
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.2279047301439796,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.5374755277875587,
+    "triangles": 30844,
+    "sampled_min_wall_mm": 1.4725943984729986,
+    "wall_p05_mm": 1.4999,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3678.357295792422,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.44305824042050107
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 7.589257844702665,
+    "mass_saved_pct": 39.863308830065805,
+    "reconstruct_s": 5.6,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 134.4899132136298,
+     "max_displacement_mm": 0.002421158837690083,
+     "surface_median_mm": 0.0009380067931488156,
+     "surface_p99_mm": 0.002352489624172449,
+     "size_mm": 2.039,
+     "vertices": 2679,
+     "seconds": 17.6
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.04589109835228378,
+     "deviation_back_max_mm": 0.04298111671545848,
+     "deviation_limit_mm": 0.26873779296875,
+     "volume_error_pct": 0.004972209307956597,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.04589109835228378,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.5
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.2492627893154742,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.5374755277875587,
+    "triangles": 30844,
+    "sampled_min_wall_mm": 1.4323861118223165,
+    "wall_p05_mm": 1.4999,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3680.3972615778557,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.44305824042050107
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 63,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 7.590875077134604,
+    "mass_saved_pct": 39.850494005573125,
+    "reconstruct_s": 4.9,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.044690879613657745,
+     "deviation_back_max_mm": 0.04116343911221911,
+     "deviation_limit_mm": 0.26873779296875,
+     "volume_error_pct": 0.005237107741760551,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.044690879613657745,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 7.0
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 117.0,
+   "load_average_end": [
+    5.6,
+    5.9,
+    5.0
+   ],
+   "group": "sweep"
+  },
+  "sweep_threaded_fastener": {
+   "group": "sweep",
+   "title": "Threaded Fastener (bolt / rod / nut)",
+   "refused": "FEA isn't available for parts with real threads: resolving the thread teeth would need around a million elements. Analyse an unthreaded variant."
+  },
+  "sweep_motor_mount": {
+   "title": "Motor Mount (assembly), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    5.4,
+    5.9,
+    5.0
+   ],
+   "run": {
+    "voxels": 6799,
+    "h_mm": 1.5754,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 7.89211171713863,
+     "max_displacement_mm": 0.8252100024375888,
+     "surface_median_mm": 0.449266254901886,
+     "surface_p99_mm": 0.7962151169776917,
+     "size_mm": 4.194,
+     "vertices": 2947,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 33.35157876600542,
+     "target_g": 20.01094725960325,
+     "generated_g": 20.12135261248935,
+     "saved_pct": 39.66896513757053
+    },
+    "notes": [
+     "Minimum member raised to 2.36 mm (1.5 voxels) \u2014 the grid can't resolve less.",
+     "3 sealed internal void(s) were filled (+0.09 g).",
+     "0.1 mm\u00b2 of the surface (under 0.01 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.00 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls.",
+     "The optimiser ran its full 105 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.02 % and at most 9 of 6,799 voxels (0.13 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.024)."
+    ],
+    "timing_s": {
+     "voxelise": 0.83,
+     "optimise": 44.72,
+     "reconstruct": 11.01,
+     "verify": 30.81,
+     "total": 87.39
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.010106432199974424,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.40703124999999996,
+    "cell_mm": 0.7876805093692337,
+    "triangles": 44072,
+    "sampled_min_wall_mm": 0.6950741404450639,
+    "wall_p05_mm": 1.6550099334156376,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 11692.552122143046,
+     "area_mm2": 3.256483961054451,
+     "min_mm": 0.00337337284628727,
+     "triangles": 15,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 41.10089565004502
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.09246621518672733,
+     "min_mm": 0.00337337284628727,
+     "triangles": 4
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 20.10322584787474,
+    "mass_saved_pct": 39.72331568193843,
+    "reconstruct_s": 8.1,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 8.953985799474173,
+     "max_displacement_mm": 0.7193728073790595,
+     "surface_median_mm": 0.25805795192718506,
+     "surface_p99_mm": 0.6806465983390808,
+     "size_mm": 1.575,
+     "vertices": 5582,
+     "seconds": 44.9
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.1804323812889347,
+     "deviation_back_max_mm": 0.11947818184478358,
+     "deviation_limit_mm": 0.3938407897949219,
+     "volume_error_pct": 0.04189530010608103,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.1804323812889347,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.0
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.08005289239096935,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.40703124999999996,
+    "cell_mm": 0.7876805093692337,
+    "triangles": 44076,
+    "sampled_min_wall_mm": 0.9550231399742529,
+    "wall_p05_mm": 1.8647525603496935,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 11717.393475875646,
+     "area_mm2": 0.09246621518672733,
+     "min_mm": 0.00337337284628727,
+     "triangles": 4,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 26.676621819728904
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.09246621518672733,
+     "min_mm": 0.00337337284628727,
+     "triangles": 4
+    },
+    "sheet_samples": 117,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 34,
+    "mass_g": 20.12135261248935,
+    "mass_saved_pct": 39.66896513757053,
+    "reconstruct_s": 10.7,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.1804323812889347,
+     "deviation_back_max_mm": 0.13121728536230395,
+     "deviation_limit_mm": 0.3938407897949219,
+     "volume_error_pct": 0.04111938922957083,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.1804323812889347,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 5.4
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 162.0,
+   "load_average_end": [
+    3.6,
+    5.2,
+    4.9
+   ],
+   "group": "sweep"
+  },
+  "sweep_sheet_metal_bracket": {
+   "title": "Sheet-Metal Bracket, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.6,
+    5.2,
+    4.9
+   ],
+   "run": {
+    "voxels": 6526,
+    "h_mm": 1.01,
+    "iterations": 105,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 8.845984262597657,
+     "max_displacement_mm": 0.2806924061741959,
+     "surface_median_mm": 0.1024552434682846,
+     "surface_p99_mm": 0.26598888635635376,
+     "size_mm": 2.128,
+     "vertices": 2923,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 17.668811868033828,
+     "target_g": 10.601287120820297,
+     "generated_g": 10.607935229117684,
+     "saved_pct": 39.96237376713816
+    },
+    "notes": [
+     "The voxels (1.01 mm) are coarse for this part's walls (about 2.0 mm): only 2.0 voxels fit across them. Use a higher resolution for a meaningful result.",
+     "Finishing the surface would have pushed it through itself in 2 places (features only a few voxels across): 7 of 19,928 vertices were left unsmoothed there, and the delivered mesh was tested again: no self-intersections.",
+     "The optimiser stopped at its iteration cap (105); the design was still changing slightly (largest density change 0.154)."
+    ],
+    "timing_s": {
+     "voxelise": 0.31,
+     "optimise": 55.37,
+     "reconstruct": 10.54,
+     "verify": 20.53,
+     "total": 86.76
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.27129355002417643,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.4671875,
+    "cell_mm": 0.505023543676348,
+    "triangles": 39976,
+    "sampled_min_wall_mm": 1.0029776677595303,
+    "wall_p05_mm": 1.4486747774299933,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 4670.465177336997,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 2.552328598966375
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 10.629932860836943,
+    "mass_saved_pct": 39.83787398818552,
+    "reconstruct_s": 6.0,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 8.840971284089445,
+     "max_displacement_mm": 0.27753490684302623,
+     "surface_median_mm": 0.07986732572317123,
+     "surface_p99_mm": 0.2628076672554016,
+     "size_mm": 2.104,
+     "vertices": 2763,
+     "seconds": 18.0
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.03744314311020432,
+     "deviation_back_max_mm": 0.04368880824456517,
+     "deviation_limit_mm": 0.25251197814941406,
+     "volume_error_pct": 0.0033553348428950196,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.04368880824456517,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.9
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 2,
+    "unsmoothed_vertices": 7,
+    "volume_error_pct": 0.06379167617382997,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.478125,
+    "cell_mm": 0.505023543676348,
+    "triangles": 39888,
+    "sampled_min_wall_mm": 0.8835326370439649,
+    "wall_p05_mm": 1.4319592081895292,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 4665.6781177988505,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 2.5512635559073447
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 177,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 10.607935229117684,
+    "mass_saved_pct": 39.96237376713816,
+    "reconstruct_s": 9.8,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.038670900277712646,
+     "deviation_back_max_mm": 0.04689253910384832,
+     "deviation_limit_mm": 0.25251197814941406,
+     "volume_error_pct": 0.004468000497330437,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.04689253910384832,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.9
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 130.5,
+   "load_average_end": [
+    3.1,
+    4.6,
+    4.7
+   ],
+   "group": "sweep"
+  },
+  "sweep_snap_fit": {
+   "title": "Snap-Fit Clip, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.1,
+    4.6,
+    4.7
+   ],
+   "run": {
+    "voxels": 7264,
+    "h_mm": 0.5,
+    "iterations": 72,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 0.35054485951783376,
+     "max_displacement_mm": 20.703292295809465,
+     "surface_median_mm": 0.44244062900543213,
+     "surface_p99_mm": 20.269428253173828,
+     "size_mm": 0.835,
+     "vertices": 2623,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 1.1549269586649757,
+     "target_g": 0.6929561751989854,
+     "generated_g": 0.6922730797857943,
+     "saved_pct": 40.05914620037796
+    },
+    "notes": [
+     "Predicted to fail: the verified safety factor is 0.35, so the 99th-percentile stress is above the material's 50 MPa under this load. Turn on \"Limit stress\", raise the mass target or raise the minimum member size (try about 3 mm instead of 2 mm) and generate again: without the limit the optimiser maximises stiffness and does not constrain stress.",
+     "9.4 mm\u00b2 of the surface (1.2 %) is wall thinner than 0.8 mm (two 0.4 mm nozzle lines); the thinnest is 0.53 mm, measured on every triangle of the mesh. A finer resolution or a larger minimum member size usually removes such walls."
+    ],
+    "timing_s": {
+     "voxelise": 0.06,
+     "optimise": 15.42,
+     "reconstruct": 3.67,
+     "verify": 14.34,
+     "total": 33.48
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.05971964748391345,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.478125,
+    "cell_mm": 0.25,
+    "triangles": 26660,
+    "sampled_min_wall_mm": 0.4986181248152289,
+    "wall_p05_mm": 1.0262392599270018,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 758.1968953059263,
+     "area_mm2": 9.198017427485272,
+     "min_mm": 0.4341684851398547,
+     "triangles": 309,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 5.492509769826119
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 0.6923913389667342,
+    "mass_saved_pct": 40.048906662712604,
+    "reconstruct_s": 2.0,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 0.36580773931697647,
+     "max_displacement_mm": 19.972352409197207,
+     "surface_median_mm": 0.73826003074646,
+     "surface_p99_mm": 19.436767578125,
+     "size_mm": 0.813,
+     "vertices": 2448,
+     "seconds": 14.0
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.004155422931918764,
+     "deviation_back_max_mm": 0.004414633909763155,
+     "deviation_limit_mm": 0.125,
+     "volume_error_pct": 0.001166030902979373,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.004414633909763155,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.4
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.07678926553404963,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.4890625,
+    "cell_mm": 0.25,
+    "triangles": 26656,
+    "sampled_min_wall_mm": 0.5658230219051573,
+    "wall_p05_mm": 1.1051512901683351,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 760.8017997472099,
+     "area_mm2": 9.37962287060805,
+     "min_mm": 0.5304575376597421,
+     "triangles": 310,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 5.619433049695074
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 869,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 0.6922730797857943,
+    "mass_saved_pct": 40.05914620037796,
+    "reconstruct_s": 4.0,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.006113709158216612,
+     "deviation_back_max_mm": 0.003958772639769025,
+     "deviation_limit_mm": 0.125,
+     "volume_error_pct": 0.0017625338695063343,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.006113709158216612,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.5
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 62.6,
+   "load_average_end": [
+    3.1,
+    4.3,
+    4.6
+   ],
+   "group": "sweep"
+  },
+  "sweep_hinge": {
+   "title": "Butt Hinge (assembly), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.1,
+    4.3,
+    4.6
+   ],
+   "refused": "Nothing is left to optimise: the keep and keep-out regions cover the whole part.",
+   "seconds": 0.3,
+   "group": "sweep"
+  },
+  "sweep_standoff": {
+   "title": "Standoff / Spacer, Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.1,
+    4.3,
+    4.6
+   ],
+   "run": {
+    "voxels": 2163,
+    "h_mm": 0.47,
+    "iterations": 75,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 5.244921394508944,
+     "max_displacement_mm": 0.04109376996806373,
+     "surface_median_mm": 0.01869135908782482,
+     "surface_p99_mm": 0.03931507468223572,
+     "size_mm": 0.514,
+     "vertices": 2500,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 0.28283252612314874,
+     "target_g": 0.16969951567388925,
+     "generated_g": 0.16956290737530724,
+     "saved_pct": 40.04830006663467
+    },
+    "notes": [
+     "62 % of the target mass is locked in the shells around supports, loaded faces and holes, which leaves the optimiser little freedom. Smaller load faces help."
+    ],
+    "timing_s": {
+     "voxelise": 0.09,
+     "optimise": 4.38,
+     "reconstruct": 1.51,
+     "verify": 8.71,
+     "total": 14.69
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.03605564966251418,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.4890625,
+    "cell_mm": 0.235,
+    "triangles": 12340,
+    "sampled_min_wall_mm": 0.4353159853499204,
+    "wall_p05_mm": 1.501792000443812,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 259.4880510714281,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.577223141450101
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 0.16954407915500838,
+    "mass_saved_pct": 40.05495708750739,
+    "reconstruct_s": 1.3,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 5.308984737425768,
+     "max_displacement_mm": 0.03845199345964263,
+     "surface_median_mm": 0.019915694370865822,
+     "surface_p99_mm": 0.037492845207452774,
+     "size_mm": 0.618,
+     "vertices": 2760,
+     "seconds": 10.4
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.0002830666138754179,
+     "deviation_back_max_mm": 0.00042588483869448053,
+     "deviation_limit_mm": 0.11750006675720215,
+     "volume_error_pct": 1.452502476829182e-05,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.00042588483869448053,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.4
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.024954447098834986,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.235,
+    "triangles": 12200,
+    "sampled_min_wall_mm": 0.7468995458157552,
+    "wall_p05_mm": 1.4888891367358568,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 260.51841059406274,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.8318471962819773
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 1015,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 0.16956290737530724,
+    "mass_saved_pct": 40.04830006663467,
+    "reconstruct_s": 1.6,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 7.281039133753494e-05,
+     "deviation_back_max_mm": 0.00022214653619313107,
+     "deviation_limit_mm": 0.11750006675720215,
+     "volume_error_pct": 1.554010791831778e-06,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.00022214653619313107,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 3.9
+    }
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 36.4,
+   "load_average_end": [
+    3.1,
+    4.2,
+    4.5
+   ],
+   "group": "sweep"
+  },
+  "sweep_custom": {
+   "title": "Custom Part (feature-based), Part domain, Draft",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "draft",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.1,
+    4.2,
+    4.5
+   ],
+   "run": {
+    "voxels": 8019,
+    "h_mm": 1.842,
+    "iterations": 97,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 1051.2546463225294,
+     "max_displacement_mm": 0.00041335393672571965,
+     "surface_median_mm": 9.643008525017649e-05,
+     "surface_p99_mm": 0.00036372040631249547,
+     "size_mm": 2.989,
+     "vertices": 2342,
+     "fallback_reason": null
+    },
+    "mass": {
+     "original_g": 61.99999999999998,
+     "target_g": 37.19999999999999,
+     "generated_g": 50.0881461123029,
+     "saved_pct": 19.212667560801744
+    },
+    "notes": [
+     "Minimum member raised to 2.76 mm (1.5 voxels) \u2014 the grid can't resolve less.",
+     "2 sealed internal void(s) were filled (+12.88 g)."
+    ],
+    "timing_s": {
+     "voxelise": 0.06,
+     "optimise": 16.23,
+     "reconstruct": 2.33,
+     "verify": 9.16,
+     "total": 27.78
+    }
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.01701293625724354,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.45625,
+    "cell_mm": 0.9210078746600965,
+    "triangles": 24068,
+    "sampled_min_wall_mm": 1.82779317662658,
+    "wall_p05_mm": 1.9988625397555024,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 9307.655921246547,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.0
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 50.0881461123029,
+    "mass_saved_pct": 19.212667560801744,
+    "reconstruct_s": 1.9,
+    "verification": {
+     "method": "p2-tet",
+     "safety_factor_p99": 1051.2546463225294,
+     "max_displacement_mm": 0.00041335393672571965,
+     "surface_median_mm": 9.643008525017649e-05,
+     "surface_p99_mm": 0.00036372040631249547,
+     "size_mm": 2.989,
+     "vertices": 2342,
+     "seconds": 8.8
+    },
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.004912978554006855,
+     "deviation_back_max_mm": 0.004378956726258533,
+     "deviation_limit_mm": 0.46050453186035156,
+     "volume_error_pct": 0.00020421998101849225,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.004912978554006855,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.8
+    }
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.01701293625724354,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.45625,
+    "cell_mm": 0.9210078746600965,
+    "triangles": 24068,
+    "sampled_min_wall_mm": 1.82779317662658,
+    "wall_p05_mm": 1.9988625397555024,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 9307.655921246547,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.0
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 0,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 50.0881461123029,
+    "mass_saved_pct": 19.212667560801744,
+    "reconstruct_s": 2.3,
+    "repeatable": true,
+    "step": {
+     "ok": true,
+     "failed": [],
+     "triangles": 6000,
+     "self_intersections": 0,
+     "deviation_max_mm": 0.004912978554006855,
+     "deviation_back_max_mm": 0.004378956726258533,
+     "deviation_limit_mm": 0.46050453186035156,
+     "volume_error_pct": 0.00020421998101849225,
+     "attempts": [
+      {
+       "target_triangles": 6000,
+       "triangles": 6000,
+       "deviation_max_mm": 0.004912978554006855,
+       "self_intersections": 0,
+       "vertices_kept": 0
+      }
+     ],
+     "seconds": 4.7
+    }
+   },
+   "change": {
+    "identical": true,
+    "same_triangles": true,
+    "vertices_moved": 0,
+    "largest_move_mm": 0.0
+   },
+   "seconds": 50.4,
+   "load_average_end": [
+    3.2,
+    4.0,
+    4.5
+   ],
+   "group": "sweep"
+  },
+  "bracket_part_stress": {
+   "title": "L-bracket, material removed from the part only, with the stress limit (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.3,
+    4.0,
+    4.5
+   ],
+   "run": {
+    "voxels": 71680,
+    "h_mm": 0.5,
+    "iterations": 102
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.35304447158257535,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5,
+    "cell_mm": 0.25,
+    "triangles": 147796,
+    "sampled_min_wall_mm": 0.9523098139172207,
+    "wall_p05_mm": 2.039028125156122,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 4179.272485452322,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 3.968413493368061
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.468018297125887,
+    "mass_saved_pct": 41.60067165026147,
+    "reconstruct_s": 49.5
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.19039251319690198,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5109375,
+    "cell_mm": 0.25,
+    "triangles": 147832,
+    "sampled_min_wall_mm": 1.206497202686867,
+    "wall_p05_mm": 2.03170675187136,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 4186.491646173569,
+     "area_mm2": 0.04650172210232001,
+     "min_mm": 0.6173618688453104,
+     "triangles": 2,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 7.8819143306070245
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 650,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.45753494957583,
+    "mass_saved_pct": 41.695325132619764,
+    "reconstruct_s": 105.3,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 673.0,
+   "load_average_end": [
+    12.7,
+    12.1,
+    8.7
+   ],
+   "group": "demos"
+  },
+  "bracket_box": {
+   "title": "L-bracket, free to grow in its bounding box (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "bbox"
+   },
+   "load_average_start": [
+    12.7,
+    12.1,
+    8.7
+   ],
+   "run": {
+    "voxels": 98838,
+    "h_mm": 0.7958,
+    "iterations": 105
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.05101394618569621,
+    "outside_part_mm": null,
+    "iso_level": 0.48085937500000003,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 82244,
+    "sampled_min_wall_mm": 1.2893870686404223,
+    "wall_p05_mm": 1.6660351601174108,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5126.871297504527,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.648284490834134,
+    "mass_saved_pct": 39.9730595822184,
+    "reconstruct_s": 5.2
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.031240820007849557,
+    "outside_part_mm": null,
+    "iso_level": 0.48359375000000004,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 82224,
+    "sampled_min_wall_mm": 1.0439271641647576,
+    "wall_p05_mm": 1.660194250571391,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5144.11763359225,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 282,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.646970587427075,
+    "mass_saved_pct": 39.98492273302655,
+    "reconstruct_s": 11.9,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 399.8,
+   "load_average_end": [
+    3.1,
+    6.3,
+    7.2
+   ],
+   "group": "demos"
+  },
+  "bracket_part": {
+   "title": "L-bracket, material removed from the part only (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "part"
+   },
+   "load_average_start": [
+    3.1,
+    6.3,
+    7.2
+   ],
+   "run": {
+    "voxels": 71680,
+    "h_mm": 0.5,
+    "iterations": 102
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.15052018691612545,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5,
+    "cell_mm": 0.25,
+    "triangles": 130140,
+    "sampled_min_wall_mm": 0.8011873261951359,
+    "wall_p05_mm": 2.0392198621030175,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3723.628440704823,
+     "area_mm2": 2.3717545916527834,
+     "min_mm": 0.5319744620141398,
+     "triangles": 91,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 6.340520617245369
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.425113966978546,
+    "mass_saved_pct": 41.98805213510233,
+    "reconstruct_s": 12.5
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.11279035934324,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.5,
+    "cell_mm": 0.25,
+    "triangles": 130120,
+    "sampled_min_wall_mm": 0.6903474633619452,
+    "wall_p05_mm": 2.0393523549355312,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 3727.710846605779,
+     "area_mm2": 2.9894538013466283,
+     "min_mm": 0.550254980723063,
+     "triangles": 119,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 5.841573604311344
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 496,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 135,
+    "mass_g": 6.427541805787161,
+    "mass_saved_pct": 41.96613133196737,
+    "reconstruct_s": 19.5,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 205.8,
+   "load_average_end": [
+    5.0,
+    5.1,
+    6.5
+   ],
+   "group": "demos"
+  },
+  "bracket_tip": {
+   "title": "L-bracket, load on the tip, bounding box (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "bbox"
+   },
+   "load_average_start": [
+    5.0,
+    5.1,
+    6.5
+   ],
+   "run": {
+    "voxels": 98838,
+    "h_mm": 0.7958,
+    "iterations": 105
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.13191313142690841,
+    "outside_part_mm": null,
+    "iso_level": 0.48085937500000003,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 83156,
+    "sampled_min_wall_mm": 1.1033849119195214,
+    "wall_p05_mm": 1.6300818322868655,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 4960.088141280379,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.653609633405783,
+    "mass_saved_pct": 39.92497920655076,
+    "reconstruct_s": 5.6
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.11932598322257348,
+    "outside_part_mm": null,
+    "iso_level": 0.48359375000000004,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 83176,
+    "sampled_min_wall_mm": 1.1993372842702892,
+    "wall_p05_mm": 1.598569706808534,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 4975.1399125813605,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.007709070311775312
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 303,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.652773237016955,
+    "mass_saved_pct": 39.93253097667539,
+    "reconstruct_s": 14.1,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 599.7,
+   "load_average_end": [
+    11.0,
+    11.3,
+    9.3
+   ],
+   "group": "demos"
+  },
+  "plate": {
+   "title": "NEMA 17 motor-mount plate (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.5
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "part"
+   },
+   "load_average_start": [
+    11.0,
+    11.3,
+    9.3
+   ],
+   "run": {
+    "voxels": 127764,
+    "h_mm": 0.553,
+    "iterations": 105
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.03554742792913901,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.27648789062877216,
+    "triangles": 245916,
+    "sampled_min_wall_mm": 0.8185634732291398,
+    "wall_p05_mm": 1.274871339514586,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 7988.747698800521,
+     "area_mm2": 42.95125999113955,
+     "min_mm": 0.34702653478805784,
+     "triangles": 1304,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 12.753561009472334
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 1.5392974972725835,
+     "min_mm": 0.34702653478805784,
+     "triangles": 70
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 13.3603023983179,
+    "mass_saved_pct": 50.022646894391,
+    "reconstruct_s": 30.8
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.11692212186249495,
+    "outside_part_mm": 0.0,
+    "iso_level": 0.521875,
+    "cell_mm": 0.27648789062877216,
+    "triangles": 245892,
+    "sampled_min_wall_mm": 0.6388679617173036,
+    "wall_p05_mm": 1.1819392396832415,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 8015.548229788333,
+     "area_mm2": 44.65057579036659,
+     "min_mm": 0.5977205267720317,
+     "triangles": 1371,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 14.08429991719374
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 2796,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 888,
+    "mass_g": 13.380680034961118,
+    "mass_saved_pct": 49.94641955225357,
+    "reconstruct_s": 40.7,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 587.1,
+   "load_average_end": [
+    3.3,
+    5.6,
+    7.2
+   ],
+   "group": "demos"
+  },
+  "print_free": {
+   "title": "L-bracket in its bounding box, no print rule (overhangs measured along +x) (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "bbox"
+   },
+   "load_average_start": [
+    3.3,
+    5.6,
+    7.2
+   ],
+   "run": {
+    "voxels": 98838,
+    "h_mm": 0.7958,
+    "iterations": 105
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.05101394618569621,
+    "outside_part_mm": null,
+    "iso_level": 0.48085937500000003,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 82244,
+    "sampled_min_wall_mm": 1.2893870686404223,
+    "wall_p05_mm": 1.6660351601174108,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5126.871297504527,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.648284490834134,
+    "mass_saved_pct": 39.9730595822184,
+    "reconstruct_s": 6.1
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.031240820007849557,
+    "outside_part_mm": null,
+    "iso_level": 0.48359375000000004,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 82224,
+    "sampled_min_wall_mm": 1.0439271641647576,
+    "wall_p05_mm": 1.660194250571391,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5144.11763359225,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 282,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.646970587427075,
+    "mass_saved_pct": 39.98492273302655,
+    "reconstruct_s": 13.1,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 328.1,
+   "load_average_end": [
+    5.0,
+    4.6,
+    6.2
+   ],
+   "group": "demos"
+  },
+  "print_ready": {
+   "title": "L-bracket in its bounding box, designed to print along +x without supports (high)",
+   "options": {
+    "target": {
+     "mass_fraction": 0.6
+    },
+    "min_member_mm": 2.0,
+    "resolution": "high",
+    "domain": "bbox"
+   },
+   "load_average_start": [
+    5.0,
+    4.6,
+    6.2
+   ],
+   "run": {
+    "voxels": 98838,
+    "h_mm": 0.7958,
+    "iterations": 105
+   },
+   "before": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": -0.0038077750848852787,
+    "outside_part_mm": null,
+    "iso_level": 0.48359375000000004,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 82948,
+    "sampled_min_wall_mm": 1.2433443474264998,
+    "wall_p05_mm": 1.6552147432476834,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5146.684892966978,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": null,
+    "level_guard": null,
+    "sheet_vertices_unsmoothed": null,
+    "mass_g": 6.635762467306592,
+    "mass_saved_pct": 40.08612014110905,
+    "reconstruct_s": 4.0
+   },
+   "after": {
+    "ok": true,
+    "watertight": true,
+    "shells": 1,
+    "self_intersections": 0,
+    "self_intersections_before": 0,
+    "unsmoothed_vertices": 0,
+    "volume_error_pct": 0.22959613685746838,
+    "outside_part_mm": null,
+    "iso_level": 0.48359375000000004,
+    "cell_mm": 0.3978754018531618,
+    "triangles": 82960,
+    "sampled_min_wall_mm": 1.0457137886952301,
+    "wall_p05_mm": 1.6207483598930326,
+    "thin_walls": {
+     "limit_mm": 0.8,
+     "surface_mm2": 5165.2906945942295,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0,
+     "own_area_mm2": 0.0,
+     "own_min_mm": null,
+     "edge_area_mm2": 0.00155652797636407
+    },
+    "under_half_limit": {
+     "limit_mm": 0.4,
+     "area_mm2": 0.0,
+     "min_mm": null,
+     "triangles": 0
+    },
+    "sheet_samples": 250,
+    "level_guard": 0.0,
+    "sheet_vertices_unsmoothed": 0,
+    "mass_g": 6.65125118626807,
+    "mass_saved_pct": 39.94627347667552,
+    "reconstruct_s": 8.1,
+    "repeatable": true
+   },
+   "change": {
+    "identical": false,
+    "same_triangles": false,
+    "vertices_moved": null,
+    "largest_move_mm": null
+   },
+   "seconds": 330.3,
+   "load_average_end": [
+    3.2,
+    4.0,
+    5.4
+   ],
+   "group": "demos"
+  }
+ },
+ "base": "[revision omitted]",
+ "limit_mm": 0.8,
+ "machine": {
+  "date": "2026-12-01",
+  "machine": "Darwin arm64, 8 cores",
+  "python": "Python 3.14.3, NumPy 2.5.4",
+  "commit": "[revision omitted]",
+  "dirty": false
+ }
+}

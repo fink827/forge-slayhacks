@@ -1,0 +1,900 @@
+{
+ "model": "Qwen3.5 0.8B, trained by FORGE, round 2",
+ "date": "2026-12-20",
+ "machines": [
+  {
+   "id": "p04",
+   "request": "gripper w/ two fingers, each 90mm long and 14mm wide, run by one StepperOnline NEMA17. It must pick up something 35 mm wide that weighs 80 grams",
+   "name": "Two-finger gripper",
+   "parts": 30,
+   "size_mm": [
+    126.0,
+    127.0,
+    85.0
+   ],
+   "checks": {
+    "pass": 13,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Torque through the flats"
+   ],
+   "moves": "grips",
+   "from": "practice exam",
+   "look": {
+    "az": -58,
+    "el": 42,
+    "fill": 1.2937,
+    "glass": [
+     "front"
+    ],
+    "shown": 100,
+    "at": [
+     0.0288,
+     0.0332
+    ]
+   }
+  },
+  {
+   "id": "p06",
+   "request": "Two wheel robot, the deck is 8 inches long by 5 inches wide, wheels are 4 inch, and two StepperOnline NEMA 17 motors.",
+   "name": "Two-wheel robot base",
+   "parts": 25,
+   "size_mm": [
+    203.2,
+    167.0,
+    101.6
+   ],
+   "checks": {
+    "pass": 9,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Torque through the flats"
+   ],
+   "moves": "drives",
+   "from": "practice exam",
+   "look": {
+    "az": -32,
+    "el": 30,
+    "fill": 1.448,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0164,
+     -0.0766
+    ]
+   }
+  },
+  {
+   "id": "p26",
+   "request": "A geared wheel: a StepperOnline NEMA 17 into a 3:1 spur gear reduction, and a 60 mm wheel, 12 mm wide, on the output shaft. 90 N·cm at the output.",
+   "name": "Single-stage gear reduction",
+   "parts": 26,
+   "size_mm": [
+    141.0,
+    90.0,
+    99.0
+   ],
+   "checks": {
+    "pass": 7,
+    "warn": 3,
+    "fail": 0,
+    "unknown": 3
+   },
+   "warnings": [
+    "Output torque",
+    "Held along the axis",
+    "Torque through the flats"
+   ],
+   "moves": "turns",
+   "from": "practice exam",
+   "look": {
+    "az": -58,
+    "el": 30,
+    "fill": 1.4652,
+    "glass": [
+     "front"
+    ],
+    "shown": 100,
+    "at": [
+     0.0005,
+     0.0405
+    ]
+   }
+  },
+  {
+   "id": "m2103394",
+   "request": "need base plate; shaft in two ball bearings, each bearing in a bracket, hub on each end; two meshing gears with 20 and 60 teeth, each on an upright shaft in a ball bearing, bearings in base plate",
+   "name": "Plate with shaft in bearings, pulley and gears",
+   "parts": 18,
+   "size_mm": [
+    246.5,
+    92.9,
+    83.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.5225,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0036,
+     -0.0312
+    ]
+   }
+  },
+  {
+   "id": "m2104728",
+   "request": "Need a robot base with plate 190 by 140 and an upper deck 90 above the first on 4 spacers. NEMA17 with a 65 body hangs on L-bracket screwed to upper deck. It turns 90 disc",
+   "name": "Two-wheel robot base",
+   "parts": 47,
+   "size_mm": [
+    210.0,
+    180.0,
+    185.0
+   ],
+   "checks": {
+    "pass": 5,
+    "warn": 2,
+    "fail": 0,
+    "unknown": 3
+   },
+   "warnings": [
+    "Fasteners",
+    "Torque through the flats"
+   ],
+   "moves": "drives",
+   "from": "requests set aside",
+   "look": {
+    "az": -32,
+    "el": 20,
+    "fill": 1.1807,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0224,
+     -0.037
+    ]
+   }
+  },
+  {
+   "id": "p19",
+   "request": "two NEMA 17 motors, one at each end of a 20 x 8 cm plate, each on its own L-bracket facing outward, with a 50 mm wheel, 15 mm wide, on each shaft",
+   "name": "Plate with motor brackets and wheel",
+   "parts": 19,
+   "size_mm": [
+    240.0,
+    80.0,
+    62.3
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": "turns",
+   "from": "practice exam",
+   "look": {
+    "az": -125,
+    "el": 30,
+    "fill": 1.4935,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0212,
+     -0.0455
+    ]
+   }
+  },
+  {
+   "id": "m2102886",
+   "request": "a stack of six shelves 120mm long, held by four standoffs in each gap.",
+   "name": "Six plates above each other",
+   "parts": 66,
+   "size_mm": [
+    120.0,
+    80.0,
+    186.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 0.9451,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0002,
+     -0.015
+    ]
+   }
+  },
+  {
+   "id": "m2103816",
+   "request": "Basically I want four stepper motors each with a body 25 mm long below a 180x140 mm plate, with the shafts sticking out on top, each with a 50 mm bar on its shaft. I'll add the electronics myself.",
+   "name": "Plate with motors and arm",
+   "parts": 25,
+   "size_mm": [
+    180.0,
+    140.0,
+    49.0
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.3397,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0056,
+     -0.0368
+    ]
+   }
+  },
+  {
+   "id": "m2101670",
+   "request": "design base plate 160 mm long, 115 mm wide\nstainless steel upper plate above base plate on eight brass spacers\non upper plate: rod (140 mm long) in two 626 beairngs, each held in an upright suport",
+   "name": "Two plates with shaft in bearings",
+   "parts": 33,
+   "size_mm": [
+    160.0,
+    115.0,
+    99.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -32,
+    "el": 20,
+    "fill": 1.3037,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0167,
+     -0.0772
+    ]
+   }
+  },
+  {
+   "id": "m2102139",
+   "request": "bottom plate with upright plate (3.5 inches wide) standing on edge at one end, held by two corner brackets. nema 17 motor sits on upright plate, its shaft going through it, and turns 5 inch wheel.",
+   "name": "Upright plate on a base with a motor",
+   "parts": 18,
+   "size_mm": [
+    159.0,
+    127.0,
+    127.0
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -125,
+    "el": 30,
+    "fill": 1.5078,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0116,
+     -0.1367
+    ]
+   }
+  },
+  {
+   "id": "p03",
+   "request": "Gearbox for the StepperOnline 17HS19-2004S1 stepper: a pair of spur gears, 3 to 1, module 1.5, and it has to deliver 80 N·cm at the output.",
+   "name": "Single-stage gear reduction",
+   "parts": 25,
+   "size_mm": [
+    141.0,
+    90.0,
+    93.0
+   ],
+   "checks": {
+    "pass": 8,
+    "warn": 4,
+    "fail": 0,
+    "unknown": 1
+   },
+   "warnings": [
+    "Output torque",
+    "Held along the axis",
+    "Shaft stress",
+    "Torque through the flats"
+   ],
+   "moves": "turns",
+   "from": "practice exam",
+   "look": {
+    "az": 122,
+    "el": 42,
+    "fill": 1.202,
+    "glass": [
+     "front"
+    ],
+    "shown": 100,
+    "at": [
+     0.0004,
+     0.0096
+    ]
+   }
+  },
+  {
+   "id": "m2100438",
+   "request": "plate 11 × 6 cm. 1.2 cm axle 20 cm long in a pair of 6001 bearings, each in its own upright support, disc (8 cm in diameter, 1.4 cm thick) on each end",
+   "name": "Plate with shaft in bearings and disc",
+   "parts": 10,
+   "size_mm": [
+    200.0,
+    80.0,
+    98.0
+   ],
+   "checks": {
+    "pass": 2,
+    "warn": 2,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Fasteners",
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.4335,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0101,
+     -0.0194
+    ]
+   }
+  },
+  {
+   "id": "m2104822",
+   "request": "a rack with 3 plates 5mm thick, 4cm of space between them, five standoffs per gap. 5 round legs 5cm high under the bottom one. all printed parts nylon",
+   "name": "Three plates on legs",
+   "parts": 37,
+   "size_mm": [
+    100.0,
+    100.0,
+    159.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -148,
+    "el": 20,
+    "fill": 0.9983,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0045,
+     -0.0074
+    ]
+   }
+  },
+  {
+   "id": "m2102777",
+   "request": "I'm looking for a steel base plate with two meshing spur gears (20 and 50 teeth), each on an upright rod in a ball bearing, both bearings set into the plate.",
+   "name": "Plate with gears",
+   "parts": 9,
+   "size_mm": [
+    115.2,
+    80.0,
+    45.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -125,
+    "el": 20,
+    "fill": 1.525,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0404,
+     -0.1012
+    ]
+   }
+  },
+  {
+   "id": "m2100679",
+   "request": "base plate 120x90x4; upper plate 120 long, 90 wide above base plate on seven spacers; on upper plate: nema 17 stepper motor on angle bracket, 90 platter on the shaft",
+   "name": "Two plates with motor bracket and disc",
+   "parts": 32,
+   "size_mm": [
+    140.0,
+    90.0,
+    118.2
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -125,
+    "el": 20,
+    "fill": 1.3585,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0075,
+     -0.099
+    ]
+   }
+  },
+  {
+   "id": "m2104548",
+   "request": "design lower plate; second plate 160 x 130 above lower plate on six aluminum columns; six nema17 motors on top of second plate, shafts down, all screws m3",
+   "name": "Two plates with motors",
+   "parts": 50,
+   "size_mm": [
+    160.0,
+    130.0,
+    85.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.374,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0062,
+     -0.0521
+    ]
+   }
+  },
+  {
+   "id": "m2101244",
+   "request": "design panel 6.5 by 2.5 inch; NEMA17 on L-shaped bracket 5 mm thick, spur gear on the shaft; vertical 10 mm rod (5.5 inches long) in bearing in panel, five discs 10 mm thick on top",
+   "name": "Plate with motor bracket, gear, spindle and disc",
+   "parts": 17,
+   "size_mm": [
+    184.1,
+    63.5,
+    161.7
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -125,
+    "el": 20,
+    "fill": 1.1369,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0028,
+     -0.02
+    ]
+   }
+  },
+  {
+   "id": "m2103453",
+   "request": "i'm looking for a gearbox on a stepperonline nema 17 stepper. put a wheel 10 mm wide on the output shaft. it must turn a load of 30 n·cm. it stands on three 110 mm high legs 11 mm diameter.",
+   "name": "Single-stage gear reduction",
+   "parts": 32,
+   "size_mm": [
+    120.0,
+    84.0,
+    161.0
+   ],
+   "checks": {
+    "pass": 8,
+    "warn": 2,
+    "fail": 0,
+    "unknown": 3
+   },
+   "warnings": [
+    "Held along the axis",
+    "Torque through the flats"
+   ],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 30,
+    "fill": 1.037,
+    "glass": [
+     "front"
+    ],
+    "shown": 100,
+    "at": [
+     0.0012,
+     -0.0396
+    ]
+   }
+  },
+  {
+   "id": "p12",
+   "request": "I want to swing a flat arm. NEMA 17 on an L-bracket on a 100 x 70 base plate, and instead of a wheel the arm sits on the shaft: 120 long, 14 wide, 6 thick.",
+   "name": "Plate with motor bracket and arm",
+   "parts": 10,
+   "size_mm": [
+    120.0,
+    120.0,
+    62.3
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [],
+   "moves": "turns",
+   "from": "practice exam",
+   "look": {
+    "az": -125,
+    "el": 30,
+    "fill": 1.3729,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.021,
+     -0.0848
+    ]
+   }
+  },
+  {
+   "id": "m2103781",
+   "request": "Design a plate (80 x 70 mm) with a vertical alu rod in a bearing set into it, with a disc 140 mm in diameter with eight 3 mm holes on a 110 mm circle at its top end. No motor needed.",
+   "name": "Plate with spindle and disc",
+   "parts": 4,
+   "size_mm": [
+    140.0,
+    140.0,
+    60.0
+   ],
+   "checks": {
+    "pass": 2,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.8685,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0001,
+     0.0155
+    ]
+   }
+  },
+  {
+   "id": "m2103023",
+   "request": "design abs plate (190 mm long, 100 mm wide). two nema 17 steppers on l-shaped bracket, one at each end, one with lever 10 mm thick, the other with module 1.5 spur gear. three 40 mm feet",
+   "name": "Plate with motor brackets, arm and gear on legs",
+   "parts": 25,
+   "size_mm": [
+    230.0,
+    100.0,
+    102.3
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.4877,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0065,
+     -0.0451
+    ]
+   }
+  },
+  {
+   "id": "m2101436",
+   "request": "design plate; vertical 12 rod in ball bearing in plate, platter on top; NEMA 17 stepper on L bracket, flat arm on the shaft",
+   "name": "Plate with spindle, disc, motor bracket and arm",
+   "parts": 13,
+   "size_mm": [
+    170.0,
+    80.0,
+    67.3
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": -125,
+    "el": 30,
+    "fill": 1.4471,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0069,
+     -0.0637
+    ]
+   }
+  },
+  {
+   "id": "m2100666",
+   "request": "Please make a gearbox on a NEMA 17 stepper, its output shaft carrying a flat arm. It must turn a load of 40 Ncm. It stands on six legs.",
+   "name": "Single-stage gear reduction",
+   "parts": 38,
+   "size_mm": [
+    120.0,
+    84.0,
+    106.0
+   ],
+   "checks": {
+    "pass": 8,
+    "warn": 2,
+    "fail": 0,
+    "unknown": 3
+   },
+   "warnings": [
+    "Held along the axis",
+    "Torque through the flats"
+   ],
+   "moves": "turns",
+   "from": "requests set aside",
+   "look": {
+    "az": 58,
+    "el": 30,
+    "fill": 1.1597,
+    "glass": [
+     "front"
+    ],
+    "shown": 100,
+    "at": [
+     -0.0019,
+     -0.0626
+    ]
+   }
+  },
+  {
+   "id": "m2102671",
+   "request": "Hi, I need two plates held apart by four columns. A shaft runs upright through both plates in two bearings, one in each plate, carrying a wheel at the top.",
+   "name": "Two plates with spindle and wheel",
+   "parts": 19,
+   "size_mm": [
+    100.0,
+    100.0,
+    74.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 20,
+    "fill": 1.3098,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     0.0099,
+     -0.0713
+    ]
+   }
+  },
+  {
+   "id": "m2100579",
+   "request": "Could you design a 70 mm long rod mounted vertically in a ball bearing set into a brass mounting plate (100 by 50 mm), with a flat bar at its top end?",
+   "name": "Plate with spindle and arm",
+   "parts": 4,
+   "size_mm": [
+    100.0,
+    50.0,
+    70.0
+   ],
+   "checks": {
+    "pass": 2,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -58,
+    "el": 30,
+    "fill": 1.1562,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.004,
+     -0.0417
+    ]
+   }
+  },
+  {
+   "id": "p13",
+   "request": "NEMA 17 on an L-bracket on a base plate, but on the shaft I want a spur gear instead of a wheel: 24 teeth, module 2.",
+   "name": "Plate with motor bracket and gear",
+   "parts": 10,
+   "size_mm": [
+    120.0,
+    80.0,
+    62.3
+   ],
+   "checks": {
+    "pass": 4,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": "turns",
+   "from": "practice exam",
+   "look": {
+    "az": -125,
+    "el": 30,
+    "fill": 1.5048,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0315,
+     -0.1215
+    ]
+   }
+  },
+  {
+   "id": "m2103717",
+   "request": "plate 14×4.5×1cm; 5mm axle 18.5cm long in a pair of 625 ball bearings set 9cm apart, each held in an L-bracket, 7cm wheel on one end",
+   "name": "Plate with shaft in bearings and wheel",
+   "parts": 10,
+   "size_mm": [
+    185.0,
+    70.0,
+    95.0
+   ],
+   "checks": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   },
+   "warnings": [
+    "Held along the axis"
+   ],
+   "moves": null,
+   "from": "requests set aside",
+   "look": {
+    "az": -125,
+    "el": 20,
+    "fill": 1.524,
+    "glass": [],
+    "shown": 100,
+    "at": [
+     -0.0235,
+     -0.04
+    ]
+   }
+  }
+ ]
+}

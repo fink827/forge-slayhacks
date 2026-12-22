@@ -1,0 +1,221 @@
+{
+ "brief_id": "t12-gear-helical",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "spur_gear",
+  "params": {
+   "helix_angle": {
+    "equals": 20
+   },
+   "teeth": {
+    "equals": 30
+   }
+  },
+  "derived": {
+   "Outside diameter": {
+    "max": 52
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 15,
+  "found_in_tool_results": 15,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.01 g",
+    "value": 1.01,
+    "decimals": 2,
+    "unit": "g",
+    "context": "involute profile) * **Material:** Nylon PA12 (1.01 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "20.0 °",
+    "value": 20.0,
+    "decimals": 1,
+    "unit": "°",
+    "context": "(1.01 g/cm³) * **Teeth:** 30 * **Helix Angle:** 20.0°",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.5 mm",
+    "value": 1.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Angle:** 20.0° (Right-hand) * **Normal Module:** 1.5 mm (Transverse",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.5963 mm",
+    "value": 1.5963,
+    "decimals": 4,
+    "unit": "mm",
+    "context": "**Normal Module:** 1.5 mm (Transverse module: 1.5963 mm) * **Face",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(Transverse module: 1.5963 mm) * **Face Width:** 8.0 mm * **Bore:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.888 mm",
+    "value": 50.888,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "Ø5.0 mm round * **Outside Diameter (OD):** **50.888 mm** (satisfies",
+    "found": "tool_result"
+   },
+   {
+    "text": "52 mm",
+    "value": 52.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Diameter (OD):** **50.888 mm** (satisfies the < 52 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "47.888 mm",
+    "value": 47.888,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "the < 52 mm requirement) * **Pitch Diameter:** 47.888 mm * **Root",
+    "found": "tool_result"
+   },
+   {
+    "text": "44.138 mm",
+    "value": 44.138,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "Diameter:** 47.888 mm * **Root Diameter:** 44.138 mm * **Bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.89 mm",
+    "value": 50.89,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Diameter:** 44.138 mm * **Bounding Box Size:** 50.89 × 50.89 × 8.00 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.89 mm",
+    "value": 50.89,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Diameter:** 44.138 mm * **Bounding Box Size:** 50.89 × 50.89 × 8.00 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.00 mm",
+    "value": 8.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Diameter:** 44.138 mm * **Bounding Box Size:** 50.89 × 50.89 × 8.00 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "14.15 g",
+    "value": 14.15,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Box Size:** 50.89 × 50.89 × 8.00 mm * **Mass:** 14.15 g * **Volume:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "14.006 cm³",
+    "value": 14.006,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "× 8.00 mm * **Mass:** 14.15 g * **Volume:** 14.006 cm³ *",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 °",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "at the following link: [Helical Gear (30 teeth, 20° helix) 3D",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/fIwd13qGaWaeaaWMSntCBg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "spur_gear",
+  "name": "Helical Gear (30 teeth, 20° helix)",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 1.5,
+   "teeth": 30,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 20.0,
+   "helix_hand": "right",
+   "face_width": 8.0,
+   "bore_type": "round",
+   "bore_diameter": 5.0,
+   "flat_depth": 0.5,
+   "hub_diameter": 0.0,
+   "hub_length": 5.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 6.0,
+   "chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "spur_gear",
+    "measured": "spur_gear",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 11 checks of this part"
+   },
+   {
+    "requirement": "params.helix_angle",
+    "wanted": "= 20 °",
+    "measured": "20.0 °",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 20.0
+   },
+   {
+    "requirement": "params.teeth",
+    "wanted": "= 30",
+    "measured": "30",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 30
+   },
+   {
+    "requirement": "derived.Outside diameter",
+    "wanted": "≤ 52",
+    "measured": "50.888 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 50.888
+   }
+  ]
+ },
+ "outcome": "passed"
+}

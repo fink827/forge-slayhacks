@@ -1,0 +1,129 @@
+{
+ "brief_id": "t17-bearing-flange",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bearing_housing",
+  "params": {
+   "bearing": {
+    "equals": "6202"
+   },
+   "style": {
+    "equals": "flange_square"
+   },
+   "bolt_count": {
+    "equals": 4
+   },
+   "bolt_diameter": {
+    "min": 4.3,
+    "max": 4.8
+   },
+   "wall": {
+    "min": 5
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://127.0.0.1:8200/s/Sp_M3lOZUYJgmedlvUIP8A",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bearing_housing",
+  "name": "Square-flange housing for 6202 bearing",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "bearing": "6202",
+   "fit_allowance": 0.15,
+   "lip_thickness": 1.5,
+   "lip_diameter": 0.0,
+   "style": "flange_square",
+   "wall": 5.0,
+   "flange_size": 0.0,
+   "bolt_count": 3,
+   "bolt_diameter": 4.5,
+   "base_thickness": 6.0,
+   "bolt_spacing": 0.0,
+   "slotted": true,
+   "slot_length": 4.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 7,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bearing_housing",
+    "measured": "bearing_housing",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "params.bearing",
+    "wanted": "= 6202",
+    "measured": "6202",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "6202"
+   },
+   {
+    "requirement": "params.style",
+    "wanted": "= flange_square",
+    "measured": "flange_square",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "flange_square"
+   },
+   {
+    "requirement": "params.bolt_count",
+    "wanted": "= 4",
+    "measured": "3",
+    "passed": false,
+    "how": "the spec's parameter, exact",
+    "value": 3
+   },
+   {
+    "requirement": "params.bolt_diameter",
+    "wanted": "4.3 ≤ x ≤ 4.8 mm",
+    "measured": "4.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 4.5
+   },
+   {
+    "requirement": "params.wall",
+    "wanted": "≥ 5 mm",
+    "measured": "5.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 5.0
+   }
+  ]
+ },
+ "outcome": "failed",
+ "unmet": [
+  {
+   "requirement": "params.bolt_count",
+   "wanted": "= 4",
+   "measured": "3",
+   "passed": false,
+   "how": "the spec's parameter, exact",
+   "value": 3
+  }
+ ]
+}

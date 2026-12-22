@@ -1,0 +1,344 @@
+{
+ "id": "h2_dual_face",
+ "kind": "combination",
+ "request": "Use a single 166 × 82 × 9 mm plate as a two-sided motor fit-up. Fit two StepperOnline 17HS19-2004S1 motors flush on opposite faces, at 39 mm each side of center along the long axis. Each shaft must come out the far side of its own mounting face. Use all four mounting screws on each motor. No wheels or gears.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 14286,
+ "seconds": 12.6,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "The central plate serves as a rigid ground for mounting both NEMA 17 motors on opposite faces.",
+  "Motors are positioned 39 mm on either side of the plate's center along its long axis.",
+  "All four mounting screws and pilot bosses are passed through the plate for a flush and secure fit."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (78 pairs checked)."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 8 × ISO 4762 M3×12. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Two-sided motor mount",
+  "units": "mm",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Mounting plate",
+    "material": "al6061",
+    "params": {
+     "length": 166.0,
+     "width": 82.0,
+     "thickness": 9.0,
+     "corner_radius": 8.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor_a",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor A",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "motor_b",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor B",
+    "material": null,
+    "params": {},
+    "features": []
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "plate.top",
+    "b": "motor_a.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": -39.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor A on top of the plate"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "motor_b.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 39.0,
+    "dy": 0.0,
+    "angle": 180.0,
+    "title": "Motor B against the bottom of the plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor_a.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor A pilot boss and shaft through the plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_a.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor A screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_a.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor A screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_a.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor A screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_a.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor A screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_b.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor B pilot boss and shaft through the plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_b.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor B screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_b.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor B screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_b.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor B screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_b.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor B screw 4"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

@@ -1,0 +1,267 @@
+{
+ "brief_id": "d03-enclosure",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "enclosure",
+  "material": "petg",
+  "min_size_mm": [
+   100,
+   70,
+   30
+  ],
+  "max_size_mm": [
+   110,
+   80,
+   40
+  ],
+  "max_mass_g": 120,
+  "params": {
+   "wall": {
+    "equals": 2.5
+   },
+   "vent_slots": {
+    "equals": 4
+   },
+   "lid": {
+    "equals": true
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "100.0 mm",
+    "value": 100.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Size:** Exact measured bounding box of **100.0 × 70.0 × 33.0 mm** (meeting",
+    "found": "tool_result"
+   },
+   {
+    "text": "70.0 mm",
+    "value": 70.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Size:** Exact measured bounding box of **100.0 × 70.0 × 33.0 mm** (meeting",
+    "found": "tool_result"
+   },
+   {
+    "text": "33.0 mm",
+    "value": 33.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Size:** Exact measured bounding box of **100.0 × 70.0 × 33.0 mm** (meeting",
+    "found": "tool_result"
+   },
+   {
+    "text": "100 mm",
+    "value": 100.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box of **100.0 × 70.0 × 33.0 mm** (meeting the 100 × 70 × 30 mm minimum and",
+    "found": "tool_result"
+   },
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box of **100.0 × 70.0 × 33.0 mm** (meeting the 100 × 70 × 30 mm minimum and",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box of **100.0 × 70.0 × 33.0 mm** (meeting the 100 × 70 × 30 mm minimum and",
+    "found": "tool_result"
+   },
+   {
+    "text": "110 mm",
+    "value": 110.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm** (meeting the 100 × 70 × 30 mm minimum and 110 × 80 × 40 mm maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm** (meeting the 100 × 70 × 30 mm minimum and 110 × 80 × 40 mm maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "40 mm",
+    "value": 40.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm** (meeting the 100 × 70 × 30 mm minimum and 110 × 80 × 40 mm maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "68.08 g",
+    "value": 68.08,
+    "decimals": 2,
+    "unit": "g",
+    "context": "envelope). * **Mass:** Exact measured mass of **68.08 g** (well under",
+    "found": "tool_result"
+   },
+   {
+    "text": "120 g",
+    "value": 120.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "measured mass of **68.08 g** (well under the 120 g maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.5 mm",
+    "value": 2.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "the 120 g maximum requirement). * **Walls:** 2.5 mm uniform side",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.00 mm",
+    "value": 2.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "mm uniform side walls (ray-cast measured minimum 2.00 mm). *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/mjQy-WDxUTtsmxDc8Uyztg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "enclosure",
+  "name": "PETG Electronics Box",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 100.0,
+   "width": 70.0,
+   "height": 30.0,
+   "wall": 2.5,
+   "floor": 2.0,
+   "corner_radius": 4.0,
+   "bosses": true,
+   "boss_diameter": 6.5,
+   "screw_hole_diameter": 2.5,
+   "lid": true,
+   "lid_thickness": 2.0,
+   "lid_lip": 2.0,
+   "fit_clearance": 0.2,
+   "vent_slots": 4,
+   "vent_slot_width": 2.0,
+   "cable_hole_diameter": 0.0,
+   "edge_fillet": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 9,
+  "total": 9,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "enclosure",
+    "measured": "enclosure",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 120 g",
+    "measured": "68.08 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise) (sum of the parts of the assembly, each × its quantity)",
+    "value": 68.07644998185052,
+    "limit": 120
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 110 × 80 × 40 mm (largest first)",
+    "measured": "100.00 × 70.00 × 33.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     100.0,
+     70.0,
+     33.0
+    ],
+    "limit": [
+     110.0,
+     80.0,
+     40.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 100 × 70 × 30 mm (largest first)",
+    "measured": "100.00 × 70.00 × 33.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     100.0,
+     70.0,
+     33.0
+    ],
+    "limit": [
+     100.0,
+     70.0,
+     30.0
+    ]
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 10 checks of this part"
+   },
+   {
+    "requirement": "params.wall",
+    "wanted": "= 2.5 mm",
+    "measured": "2.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 2.5
+   },
+   {
+    "requirement": "params.vent_slots",
+    "wanted": "= 4",
+    "measured": "4",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 4
+   },
+   {
+    "requirement": "params.lid",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   }
+  ]
+ },
+ "outcome": "passed"
+}

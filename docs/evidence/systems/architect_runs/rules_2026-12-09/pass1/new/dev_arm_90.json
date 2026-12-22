@@ -1,0 +1,332 @@
+{
+ "id": "dev_arm_90",
+ "kind": "far",
+ "request": "A NEMA 17 motor under a 100 × 100 mm plate with its shaft pointing up through the plate, turning a flat arm 90 mm long that sits on the shaft above the plate.",
+ "date": "2026-12-09",
+ "pass": false,
+ "missed": [
+  "0 of 1 arms 90 mm long"
+ ],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 45166,
+ "seconds": 13.4,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Arm set screw': a set screw goes through the wall of a bore, and arm.bottom is a face."
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Arm set screw': a set screw goes through the wall of a bore, and arm.bottom is a face."
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Mates: 1 of 2 mates don't hold: Arm on the motor shaft above the plate (the shaft is larger than the hole it goes into. Ø4.100 in Ø5.000: 0.900 mm diametral clearance, axes 0.0000 mm apart, 0.0000° out of parallel)",
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 74.85 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 74.8 mm³: they share an axis (motor.shaft Ø5, arm.bore Ø4.1). Either the bore is smaller than the shaft, a flat in the bore has no flat on the shaft there (flat_depth, bore_type), or a collar or another feature of one reaches into the other along the axis."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Motor mounted under plate with shaft pointing up.",
+  "Arm bore diameter explicitly set to 5 mm to match motor shaft diameter."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (35 pairs checked). 1 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "Arm set screw: 2.8 mm of thread is 0.93 × d; the rule of thumb is 1.5 × d. Screws: 1 × ISO 4026 M3×6, 4 × ISO 4762 M3×10. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762 (set screws: ISO 4026, the longest that does not stand out of the hub). Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "arm is free away from motor (+z); arm is free toward motor (−z) (the first stop is motor, after 3.0 mm). Only friction in the fit holds a free part. "
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Motor arm base",
+  "units": "mm",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "length": 100.0,
+     "width": 100.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "arm",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Arm",
+    "material": "petg",
+    "params": {
+     "diameter": 90.0,
+     "width": 12.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 16.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.0,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "arm.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "D-bore matches the motor shaft flat"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor under the plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "arm.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - arm.width / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Arm on the motor shaft above the plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor pilot through plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount screw 4"
+   },
+   {
+    "kind": "set_screw",
+    "at": "arm.bore",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [],
+    "into": "arm",
+    "onto": "motor",
+    "along": 6.0,
+    "angle": 0.0,
+    "access": true,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Arm set screw"
+   }
+  ],
+  "duty": null
+ },
+ "rules": "new"
+}

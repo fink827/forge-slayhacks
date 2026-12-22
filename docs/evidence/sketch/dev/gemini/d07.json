@@ -1,0 +1,64 @@
+{
+ "picture": "d07",
+ "commit": {
+  "commit": "[revision omitted]",
+  "commit_dirty": false,
+  "commit_is": "the git commit of the checkout the harness ran from; the FORGE server is assumed to run it"
+ },
+ "read_by": {
+  "provider": "gemini",
+  "label": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "usage": {
+   "input_tokens": 2063,
+   "output_tokens": 325,
+   "calls": 1
+  }
+ },
+ "reading": {
+  "kind": "flange",
+  "reason": "The drawing shows a flat round disc with a center hole and a ring of bolt holes.",
+  "unit_written": "mm",
+  "dimensions": [
+   {
+    "name": "diameter",
+    "value": 90.0,
+    "written": "Ø90",
+    "source": "read"
+   },
+   {
+    "name": "thickness",
+    "value": 8.0,
+    "written": "8",
+    "source": "read"
+   },
+   {
+    "name": "center_hole_diameter",
+    "value": 25.0,
+    "written": "Ø25",
+    "source": "read"
+   },
+   {
+    "name": "bolt_holes",
+    "value": 6.0,
+    "written": "6x",
+    "source": "read"
+   },
+   {
+    "name": "bolt_circle_diameter",
+    "value": 66.0,
+    "written": "PCD 66",
+    "source": "read"
+   },
+   {
+    "name": "bolt_hole_diameter",
+    "value": 7.0,
+    "written": "Ø7",
+    "source": "read"
+   }
+  ],
+  "unreadable": [],
+  "not_included": []
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "brief_id": "t07-wheel-tire",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "wheel",
+  "params": {
+   "diameter": {
+    "equals": 70
+   },
+   "bore_type": {
+    "equals": "d_shaft"
+   },
+   "bore_diameter": {
+    "equals": 5
+   },
+   "include_tire": {
+    "equals": true
+   }
+  },
+  "checks_pass": [
+   "orientation"
+  ]
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "The 70 mm wheel for a 5",
+    "found": "tool_result"
+   },
+   {
+    "text": "5 mm",
+    "value": 5.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "The 70 mm wheel for a 5 mm D-shaft has",
+    "found": "tool_result"
+   },
+   {
+    "text": "76.0 mm",
+    "value": 76.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "& Specifications * **Bounding box (size):** 76.0 mm × 76.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "76.0 mm",
+    "value": 76.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Bounding box (size):** 76.0 mm × 76.0 mm × 15.0 mm (70",
+    "found": "tool_result"
+   },
+   {
+    "text": "15.0 mm",
+    "value": 15.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Bounding box (size):** 76.0 mm × 76.0 mm × 15.0 mm (70 mm rim",
+    "found": "tool_result"
+   },
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box (size):** 76.0 mm × 76.0 mm × 15.0 mm (70 mm rim diameter",
+    "found": "tool_result"
+   },
+   {
+    "text": "3 mm",
+    "value": 3.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm × 76.0 mm × 15.0 mm (70 mm rim diameter + 3 mm tire",
+    "found": "tool_result"
+   },
+   {
+    "text": "42.03 g",
+    "value": 42.03,
+    "decimals": 2,
+    "unit": "g",
+    "context": "3 mm tire thickness per side) * **Total mass:** 42.03 g (Wheel: 29.99",
+    "found": "tool_result"
+   },
+   {
+    "text": "29.99 g",
+    "value": 29.99,
+    "decimals": 2,
+    "unit": "g",
+    "context": "per side) * **Total mass:** 42.03 g (Wheel: 29.99 g PLA, Tire:",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.05 g",
+    "value": 12.05,
+    "decimals": 2,
+    "unit": "g",
+    "context": "mass:** 42.03 g (Wheel: 29.99 g PLA, Tire: 12.05 g TPU 95A) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "5 mm",
+    "value": 5.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "29.99 g PLA, Tire: 12.05 g TPU 95A) * **Bore:** 5 mm D-shaft with",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.1 mm",
+    "value": 0.1,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "12.05 g TPU 95A) * **Bore:** 5 mm D-shaft with 0.1 mm diametral",
+    "found": "tool_result"
+   },
+   {
+    "text": "3,827 mm²",
+    "value": 3827.0,
+    "decimals": 0,
+    "unit": "mm²",
+    "context": "orientation, passing the orientation check with 3,827 mm² bed",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/QRqLUExaKZZGJj-085Y7nQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "wheel",
+  "name": "70mm Wheel for 5mm D-shaft with Tire",
+  "material": "pla",
+  "units": "mm",
+  "params": {
+   "diameter": 70.0,
+   "width": 15.0,
+   "rim_thickness": 5.0,
+   "web_thickness": 4.0,
+   "web_position": "flush",
+   "hub_diameter": 14.0,
+   "hub_extension": 0.0,
+   "bore_type": "d_shaft",
+   "bore_diameter": 5.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.1,
+   "tire_groove": true,
+   "tire_groove_width": 9.0,
+   "tire_groove_depth": 2.0,
+   "traction_grooves": 0,
+   "traction_groove_width": 1.5,
+   "traction_groove_depth": 1.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 10.0,
+   "mounting_holes": 0,
+   "mounting_hole_diameter": 3.2,
+   "mounting_hole_pcd": 22.0,
+   "edge_fillet": 0.0,
+   "edge_chamfer": 0.0,
+   "include_tire": true,
+   "tire_thickness": 3.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "wheel",
+    "measured": "wheel",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "checks_pass.orientation",
+    "wanted": "pass",
+    "measured": "pass",
+    "passed": true,
+    "how": "Print orientation: Best: +Z up (as modelled) — 427 mm² of >45° overhang, 3827 mm² bed contact."
+   },
+   {
+    "requirement": "params.diameter",
+    "wanted": "= 70 mm",
+    "measured": "70.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 70.0
+   },
+   {
+    "requirement": "params.bore_type",
+    "wanted": "= d_shaft",
+    "measured": "d_shaft",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "d_shaft"
+   },
+   {
+    "requirement": "params.bore_diameter",
+    "wanted": "= 5 mm",
+    "measured": "5.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 5.0
+   },
+   {
+    "requirement": "params.include_tire",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   }
+  ]
+ },
+ "outcome": "passed"
+}

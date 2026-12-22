@@ -1,0 +1,60 @@
+{
+ "picture": "t04",
+ "commit": {
+  "commit": "[revision omitted]",
+  "commit_dirty": true,
+  "commit_is": "the git commit of the checkout the harness ran from; the FORGE server is assumed to run it"
+ },
+ "read_by": {
+  "provider": "gemini",
+  "label": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "usage": {
+   "input_tokens": 2091,
+   "output_tokens": 266,
+   "calls": 1
+  }
+ },
+ "reading": {
+  "kind": "plate",
+  "reason": "The drawing shows a flat rectangular plate with length and width dimensions.",
+  "unit_written": "",
+  "dimensions": [
+   {
+    "name": "length",
+    "value": 66.0,
+    "written": "66",
+    "source": "read"
+   },
+   {
+    "name": "width",
+    "value": 41.0,
+    "written": "41",
+    "source": "read"
+   },
+   {
+    "name": "corner_radius",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   },
+   {
+    "name": "corner_holes",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   },
+   {
+    "name": "center_hole_diameter",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   }
+  ],
+  "unreadable": [],
+  "not_included": [
+   "side"
+  ]
+ }
+}

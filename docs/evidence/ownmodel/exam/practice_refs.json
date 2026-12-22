@@ -1,0 +1,9239 @@
+{
+ "p01": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 110,
+     "width": 75,
+     "thickness": 7,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 34
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 70,
+     "width": 18,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "title": "Wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   }
+  ]
+ },
+ "p02": {
+  "kind": "system",
+  "name": "Two-wheel robot base",
+  "ground": "deck",
+  "parts": [
+   {
+    "id": "deck",
+    "template": "mounting_plate",
+    "name": "Deck",
+    "material": "petg",
+    "params": {
+     "length": 190,
+     "width": 135,
+     "thickness": 6,
+     "corner_radius": 8,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "skid_front",
+    "template": "custom",
+    "name": "Front skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 16
+    }
+   },
+   {
+    "id": "skid_rear",
+    "template": "custom",
+    "name": "Rear skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 16
+    }
+   },
+   {
+    "id": "bracket_l",
+    "template": "bracket",
+    "name": "Left motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "gusset": false,
+     "bend_radius": 2,
+     "edge_fillet": 2
+    }
+   },
+   {
+    "id": "motor_l",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Left motor"
+   },
+   {
+    "id": "wheel_l",
+    "template": "wheel",
+    "name": "Left wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 100,
+     "width": 15,
+     "bore_type": "d_shaft",
+     "hub_diameter": 16,
+     "tire_groove": false,
+     "web_position": "flush",
+     "bore_clearance": 0.3,
+     "bore_lead_in": 0.5
+    }
+   },
+   {
+    "id": "bracket_r",
+    "template": "bracket",
+    "name": "Right motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "gusset": false,
+     "bend_radius": 2,
+     "edge_fillet": 2
+    }
+   },
+   {
+    "id": "motor_r",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Right motor"
+   },
+   {
+    "id": "wheel_r",
+    "template": "wheel",
+    "name": "Right wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 90,
+     "width": 15,
+     "bore_type": "d_shaft",
+     "hub_diameter": 16,
+     "tire_groove": false,
+     "web_position": "flush",
+     "bore_clearance": 0.3,
+     "bore_lead_in": 0.5
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "skid_front.height",
+    "why": "the skids reach 0.5 mm short of the ground the wheels stand on",
+    "to": "wheel_l.diameter / 2 - (bracket_l.upright_height + bracket_l.thickness) / 2 - deck.thickness - 0.5"
+   },
+   {
+    "set": "skid_rear.height",
+    "to": "skid_front.height"
+   },
+   {
+    "set": "bracket_l.width",
+    "to": "motor_l.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_l.upright_height",
+    "to": "motor_l.flange + bracket_l.thickness + 10",
+    "why": "5 mm under the motor: room for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_l.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_l.bore_diameter",
+    "to": "motor_l.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_l.flat_depth",
+    "to": "motor_l.shaft_diameter - motor_l.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "bracket_r.width",
+    "to": "motor_r.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_r.upright_height",
+    "to": "motor_r.flange + bracket_r.thickness + 10",
+    "why": "5 mm under the motor: room for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_r.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_r.bore_diameter",
+    "to": "motor_r.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_r.flat_depth",
+    "to": "motor_r.shaft_diameter - motor_r.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "wheel_r.diameter",
+    "to": "wheel_l.diameter",
+    "why": "both wheels are the same size"
+   },
+   {
+    "set": "wheel_r.width",
+    "to": "wheel_l.width"
+   },
+   {
+    "set": "wheel_r.web_thickness",
+    "to": "wheel_l.web_thickness"
+   },
+   {
+    "set": "wheel_r.hub_diameter",
+    "to": "wheel_l.hub_diameter",
+    "why": "both take the same set screw"
+   },
+   {
+    "set": "bracket_r.thickness",
+    "to": "bracket_l.thickness",
+    "why": "both motors sit at one height, so both wheels stand on the ground"
+   }
+  ],
+  "mates": [
+   {
+    "a": "deck.bottom",
+    "b": "skid_front.top",
+    "kind": "against",
+    "dx": "deck.length / 2 - 14",
+    "title": "Front skid under the deck"
+   },
+   {
+    "a": "deck.bottom",
+    "b": "skid_rear.top",
+    "kind": "against",
+    "dx": "14 - deck.length / 2",
+    "title": "Rear skid under the deck"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_l.base_bottom",
+    "kind": "against",
+    "angle": -90.0,
+    "dy": "1 * (deck.width / 2 - bracket_l.base_length / 2)",
+    "title": "Left bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_l.upright_inner",
+    "b": "motor_l.face",
+    "kind": "against",
+    "title": "Left motor against its bracket"
+   },
+   {
+    "a": "motor_l.shaft",
+    "b": "wheel_l.bore",
+    "kind": "align",
+    "offset": "motor_l.shaft_length - wheel_l.width / 2",
+    "title": "Left wheel on the motor shaft"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_r.base_bottom",
+    "kind": "against",
+    "angle": 90.0,
+    "dy": "-1 * (deck.width / 2 - bracket_r.base_length / 2)",
+    "title": "Right bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_r.upright_inner",
+    "b": "motor_r.face",
+    "kind": "against",
+    "title": "Right motor against its bracket"
+   },
+   {
+    "a": "motor_r.shaft",
+    "b": "wheel_r.bore",
+    "kind": "align",
+    "offset": "motor_r.shaft_length - wheel_r.width / 2",
+    "title": "Right wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "skid_front.top",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "skid_front",
+    "title": "Front skid screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "skid_rear.top",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "skid_rear",
+    "title": "Rear skid screw"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_l.pilot",
+    "through": [
+     "bracket_l"
+    ],
+    "clearance": 0.3,
+    "title": "Left motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_1",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_2",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_3",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_4",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "title": "Left bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "title": "Left bracket screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_r.pilot",
+    "through": [
+     "bracket_r"
+    ],
+    "clearance": 0.3,
+    "title": "Right motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_1",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_2",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_3",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_4",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "title": "Right bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "title": "Right bracket screw 2"
+   },
+   {
+    "kind": "set_screw",
+    "at": "wheel_l.bore",
+    "size": "M3",
+    "into": "wheel_l",
+    "onto": "motor_l",
+    "along": "wheel_l.web_thickness / 2",
+    "access": true,
+    "title": "Left wheel set screw"
+   },
+   {
+    "kind": "set_screw",
+    "at": "wheel_r.bore",
+    "size": "M3",
+    "into": "wheel_r",
+    "onto": "motor_r",
+    "along": "wheel_r.web_thickness / 2",
+    "access": true,
+    "title": "Right wheel set screw"
+   }
+  ],
+  "duty": {
+   "kind": "wheeled_base",
+   "drives": [
+    {
+     "motor": "motor_l",
+     "wheel": "wheel_l"
+    },
+    {
+     "motor": "motor_r",
+     "wheel": "wheel_r"
+    }
+   ],
+   "supports": [
+    "skid_front",
+    "skid_rear"
+   ],
+   "up": "deck.top",
+   "payload_kg": 2.0,
+   "payload_on": "deck.top",
+   "payload_height": 40.0,
+   "slope_deg": 4.0,
+   "speed_m_s": 0.3,
+   "accel_m_s2": 0.5
+  }
+ },
+ "p03": {
+  "kind": "system",
+  "name": "Single-stage gear reduction",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor"
+   },
+   {
+    "id": "pinion",
+    "template": "spur_gear",
+    "name": "Pinion",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 20,
+     "face_width": 10,
+     "hub_diameter": 8,
+     "bore_type": "d_shaft"
+    }
+   },
+   {
+    "id": "gear",
+    "template": "spur_gear",
+    "name": "Output gear",
+    "material": "petg",
+    "params": {
+     "teeth": 60,
+     "bore_type": "d_shaft",
+     "flat_depth": 1.0
+    }
+   },
+   {
+    "id": "bearing_back",
+    "hardware": "bearing_625",
+    "name": "Back bearing"
+   },
+   {
+    "id": "bearing_front",
+    "hardware": "bearing_625",
+    "name": "Front bearing"
+   },
+   {
+    "id": "sleeve",
+    "template": "custom",
+    "name": "Spacer sleeve",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 8
+    }
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Output shaft",
+    "material": "steel100cr6",
+    "bought_from": "kb3d_d_shaft_5x45",
+    "params": {
+     "base_shape": "cylinder"
+    },
+    "features": [
+     {
+      "op": "pocket",
+      "y": "=shaft.diameter / 2",
+      "length": "=shaft.diameter + 1",
+      "width": "=2 * gear.flat_depth",
+      "depth": "=shaft.height - (back.height + (spacer_1.height - gear.face_width) / 2)"
+     }
+    ]
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "a seat with a 1 mm lip outside; the bearing stands 1 mm proud inside"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "the same seat, facing the other way"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "sleeve.height",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1",
+    "why": "from the back bearing's inner ring to the gear: the stop a turned collar used to be"
+   },
+   {
+    "set": "sleeve.diameter",
+    "to": "shaft.diameter + 3",
+    "why": "like the hub, it touches only the bearing's inner ring"
+   },
+   {
+    "set": "pinion.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the pinion sits on the motor shaft"
+   },
+   {
+    "set": "gear.module",
+    "to": "pinion.module",
+    "why": "meshing gears share a module"
+   },
+   {
+    "set": "gear.pressure_angle",
+    "to": "pinion.pressure_angle",
+    "why": "and a pressure angle"
+   },
+   {
+    "set": "gear.face_width",
+    "to": "pinion.face_width - 2",
+    "why": "the pinion is 1 mm wider each side"
+   },
+   {
+    "set": "gear.bore_diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the gear sits on the output shaft"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the shaft runs in the bearings"
+   },
+   {
+    "set": "spacer_1.height",
+    "to": "motor.shaft_length - back.height + 1",
+    "why": "the motor shaft ends 1 mm short of the front plate"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + spacer_1.height + front.height + 15",
+    "why": "through both bearings, 15 mm out of the front"
+   },
+   {
+    "set": "gear.hub_diameter",
+    "to": "shaft.diameter + 3",
+    "why": "the hub touches only the bearing's inner ring"
+   },
+   {
+    "set": "gear.hub_length",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1 - 0.2",
+    "why": "the hub reaches to 0.2 mm from the front bearing"
+   },
+   {
+    "set": "pinion.hub_length",
+    "to": "(spacer_1.height - pinion.face_width) / 2 - 0.5",
+    "why": "the hub reaches to 0.5 mm from the front plate, so the pinion can't leave the motor shaft"
+   },
+   {
+    "set": "pinion.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "back.width",
+    "to": "max(84, pinion.module * (gear.teeth + 2) + 26)"
+   },
+   {
+    "set": "back.length",
+    "to": "max(120, pinion.module * (pinion.teeth + gear.teeth) / 2 + pinion.module * (gear.teeth + 2) + 30)"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": "-(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "title": "Motor behind the back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "pinion.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - pinion.face_width) / 2",
+    "title": "Pinion on the motor shaft, midway between the plates"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "1 - back.height",
+    "title": "Back bearing pressed into the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "title": "Front plate over the back plate, on the spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "-1 - bearing_front.width",
+    "title": "Front bearing pressed into the front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-bearing_back.width / 2 - 1",
+    "angle": "(1 - mod(gear.teeth, 2)) * 180 / gear.teeth",
+    "title": "Output shaft through the bearings"
+   },
+   {
+    "a": "back.top",
+    "b": "sleeve.bottom",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": 1,
+    "title": "Spacer sleeve on the shaft, from the back bearing to the gear"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - gear.face_width) / 2",
+    "title": "Gear on the output shaft, in mesh with the pinion"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 1 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 2 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 3 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 4 on the back plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.3,
+    "title": "Motor's pilot boss and shaft through the back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "bearing_back.outer_diameter - 2.6",
+    "title": "Seat of the back bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "bearing_front.outer_diameter - 2.6",
+    "title": "Seat of the front bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "shaft.axis",
+    "through": [
+     "sleeve"
+    ],
+    "clearance": 0.2,
+    "title": "Output shaft through the spacer sleeve"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the front"
+   }
+  ],
+  "duty": {
+   "kind": "gear_drive",
+   "motor": "motor",
+   "pinion": "pinion",
+   "gear": "gear",
+   "output": "shaft",
+   "load_torque_ncm": 80,
+   "efficiency": 0.9
+  }
+ },
+ "p04": {
+  "kind": "system",
+  "name": "Two-finger gripper",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "width": 90
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor"
+   },
+   {
+    "id": "gear_a",
+    "template": "spur_gear",
+    "name": "Drive gear",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 31,
+     "face_width": 10,
+     "hub_diameter": 8,
+     "bore_type": "d_shaft"
+    }
+   },
+   {
+    "id": "gear_b",
+    "template": "spur_gear",
+    "name": "Driven gear",
+    "material": "petg",
+    "params": {
+     "bore_type": "round"
+    }
+   },
+   {
+    "id": "bearing_back",
+    "hardware": "bearing_625",
+    "name": "Back bearing"
+   },
+   {
+    "id": "bearing_front",
+    "hardware": "bearing_625",
+    "name": "Front bearing"
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Pivot shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder"
+    },
+    "features": [
+     {
+      "op": "revolve",
+      "mode": "add",
+      "profile": [
+       [
+        "=shaft.diameter / 2 - 1",
+        "=back.height + 1"
+       ],
+       [
+        "=shaft.diameter / 2 + 1.5",
+        "=back.height + 1"
+       ],
+       [
+        "=shaft.diameter / 2 + 1.5",
+        "=back.height + 4"
+       ],
+       [
+        "=shaft.diameter / 2 - 1",
+        "=back.height + 4"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "finger_a",
+    "template": "custom",
+    "name": "Finger A",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 90,
+     "width": 14,
+     "height": 6
+    },
+    "features": [
+     {
+      "op": "sweep",
+      "mode": "cut",
+      "profile": "rect",
+      "width": 16.492423,
+      "height": 200,
+      "path": [
+       [
+        "=finger_a.length / 2 + 2",
+        "=-(finger_a.width / 2 + 9)",
+        0
+       ],
+       [
+        "=finger_a.length / 2 - 22",
+        "=-(finger_a.width / 2 + 3)",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "finger_b",
+    "template": "custom",
+    "name": "Finger B",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    },
+    "features": [
+     {
+      "op": "sweep",
+      "mode": "cut",
+      "profile": "rect",
+      "width": 16.492423,
+      "height": 200,
+      "path": [
+       [
+        "=finger_b.length / 2 + 2",
+        "=-(finger_b.width / 2 + 9)",
+        0
+       ],
+       [
+        "=finger_b.length / 2 - 22",
+        "=-(finger_b.width / 2 + 3)",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "a seat with a 1 mm lip outside; the bearing stands 1 mm proud inside"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "the same seat, facing the other way"
+   },
+   {
+    "set": "back.length",
+    "to": "gear_a.module * (gear_a.teeth + gear_b.teeth + 2) + 30",
+    "why": "both gears side by side, and a spacer clear of the teeth at each end"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "gear_a.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the drive gear sits on the motor shaft"
+   },
+   {
+    "set": "gear_b.module",
+    "to": "gear_a.module",
+    "why": "meshing gears share a module"
+   },
+   {
+    "set": "gear_b.pressure_angle",
+    "to": "gear_a.pressure_angle",
+    "why": "and a pressure angle"
+   },
+   {
+    "set": "gear_b.teeth",
+    "to": "gear_a.teeth",
+    "why": "equal gears: the fingers turn through equal angles"
+   },
+   {
+    "set": "gear_b.face_width",
+    "to": "gear_a.face_width"
+   },
+   {
+    "set": "gear_b.bore_diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the driven gear turns on the pivot shaft"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the shaft sits in the bearings"
+   },
+   {
+    "set": "spacer_1.height",
+    "to": "4 + gear_a.face_width + finger_a.height + 3 + 1",
+    "why": "4 mm under the gears for the heads of the motor screws, the gear, the finger, the 3 mm heads of the finger screws, 1 mm to the front plate"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + spacer_1.height + front.height",
+    "why": "from the back of one plate to the front of the other"
+   },
+   {
+    "set": "finger_b.length",
+    "to": "finger_a.length",
+    "why": "the fingers are the same"
+   },
+   {
+    "set": "finger_b.width",
+    "to": "finger_a.width"
+   },
+   {
+    "set": "finger_b.height",
+    "to": "finger_a.height"
+   },
+   {
+    "set": "gear_a.hub_length",
+    "to": "spacer_1.height - 4 - gear_a.face_width - 0.5",
+    "why": "the hub reaches to 0.5 mm from the front plate, so the gear can't leave the motor shaft"
+   },
+   {
+    "set": "gear_b.hub_diameter",
+    "to": "shaft.diameter + 3",
+    "why": "the hub touches only the bearing's inner ring"
+   },
+   {
+    "set": "gear_b.hub_length",
+    "to": "spacer_1.height - 4 - gear_b.face_width - 1 - 0.2",
+    "why": "the hub reaches to 0.2 mm from the front bearing"
+   },
+   {
+    "set": "gear_a.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": "-(gear_a.module * (gear_a.teeth + gear_b.teeth) / 4)",
+    "title": "Motor behind the back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "gear_a.bore",
+    "kind": "align",
+    "offset": "back.height + 4",
+    "title": "Drive gear on the motor shaft"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "dx": "gear_a.module * (gear_a.teeth + gear_b.teeth) / 4",
+    "offset": "1 - back.height",
+    "title": "Back bearing pressed into the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "title": "Front plate over the back plate, on the spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "dx": "gear_a.module * (gear_a.teeth + gear_b.teeth) / 4",
+    "offset": "-1 - bearing_front.width",
+    "title": "Front bearing pressed into the front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-bearing_back.width / 2 - 1",
+    "title": "Pivot shaft through the bearings"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear_b.bore",
+    "kind": "align",
+    "offset": "back.height + 4",
+    "angle": "(1 - mod(gear_b.teeth, 2)) * 180 / gear_b.teeth",
+    "title": "Driven gear on the pivot shaft, in mesh with the drive gear"
+   },
+   {
+    "a": "finger_a.bottom",
+    "b": "gear_a.front",
+    "kind": "against",
+    "angle": "90 - (0)",
+    "dx": "8 - finger_a.length / 2",
+    "dy": "-1 * (gear_a.module * (gear_a.teeth + gear_b.teeth) / 4 - 2 - finger_a.width / 2)",
+    "title": "Finger A on the face of its gear"
+   },
+   {
+    "a": "finger_b.top",
+    "b": "gear_b.front",
+    "kind": "against",
+    "angle": "90 - ((1 - mod(gear_b.teeth, 2)) * 180 / gear_b.teeth)",
+    "dx": "8 - finger_b.length / 2",
+    "dy": "1 * (gear_a.module * (gear_a.teeth + gear_b.teeth) / 4 - 2 - finger_b.width / 2)",
+    "title": "Finger B on the face of its gear"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 1 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 2 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 3 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 4 on the back plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.3,
+    "title": "Motor's pilot boss and shaft through the back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "bearing_back.outer_diameter - 2.6",
+    "title": "Seat of the back bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "bearing_front.outer_diameter - 2.6",
+    "title": "Seat of the front bearing, open on the inside"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_a.bottom",
+    "reverse": true,
+    "dx": "5 - finger_a.length / 2",
+    "size": "M3",
+    "through": [
+     "finger_a"
+    ],
+    "into": "gear_a",
+    "title": "Finger A, screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_a.bottom",
+    "reverse": true,
+    "dx": "16 - finger_a.length / 2",
+    "size": "M3",
+    "through": [
+     "finger_a"
+    ],
+    "into": "gear_a",
+    "title": "Finger A, screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_b.top",
+    "reverse": true,
+    "dx": "5 - finger_b.length / 2",
+    "size": "M3",
+    "through": [
+     "finger_b"
+    ],
+    "into": "gear_b",
+    "title": "Finger B, screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_b.top",
+    "reverse": true,
+    "dx": "16 - finger_b.length / 2",
+    "size": "M3",
+    "through": [
+     "finger_b"
+    ],
+    "into": "gear_b",
+    "title": "Finger B, screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the front"
+   }
+  ],
+  "duty": {
+   "kind": "gripper",
+   "motor": "motor",
+   "drive_gear": "gear_a",
+   "driven_gear": "gear_b",
+   "finger_a": "finger_a",
+   "finger_b": "finger_b",
+   "open_deg": 30.0,
+   "contact_from_tip": 10.0,
+   "object_width": 35,
+   "payload_kg": 0.08,
+   "friction": 0.3,
+   "efficiency": 0.9
+  }
+ },
+ "p05": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 100,
+     "width": 80,
+     "thickness": 5,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 60,
+     "shaft_length": 30
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 50,
+     "width": 15,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "title": "Wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   }
+  ]
+ },
+ "p06": {
+  "kind": "system",
+  "name": "Two-wheel robot base",
+  "ground": "deck",
+  "parts": [
+   {
+    "id": "deck",
+    "template": "mounting_plate",
+    "name": "Deck",
+    "material": "petg",
+    "params": {
+     "length": 203.2,
+     "width": 127,
+     "thickness": 6,
+     "corner_radius": 8,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "skid_front",
+    "template": "custom",
+    "name": "Front skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 16
+    }
+   },
+   {
+    "id": "skid_rear",
+    "template": "custom",
+    "name": "Rear skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 16
+    }
+   },
+   {
+    "id": "bracket_l",
+    "template": "bracket",
+    "name": "Left motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "gusset": false,
+     "bend_radius": 2,
+     "edge_fillet": 2
+    }
+   },
+   {
+    "id": "motor_l",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Left motor"
+   },
+   {
+    "id": "wheel_l",
+    "template": "wheel",
+    "name": "Left wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 101.6,
+     "width": 15,
+     "bore_type": "d_shaft",
+     "hub_diameter": 16,
+     "tire_groove": false,
+     "web_position": "flush",
+     "bore_clearance": 0.3,
+     "bore_lead_in": 0.5
+    }
+   },
+   {
+    "id": "bracket_r",
+    "template": "bracket",
+    "name": "Right motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "gusset": false,
+     "bend_radius": 2,
+     "edge_fillet": 2
+    }
+   },
+   {
+    "id": "motor_r",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Right motor"
+   },
+   {
+    "id": "wheel_r",
+    "template": "wheel",
+    "name": "Right wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 90,
+     "width": 15,
+     "bore_type": "d_shaft",
+     "hub_diameter": 16,
+     "tire_groove": false,
+     "web_position": "flush",
+     "bore_clearance": 0.3,
+     "bore_lead_in": 0.5
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "skid_front.height",
+    "why": "the skids reach 0.5 mm short of the ground the wheels stand on",
+    "to": "wheel_l.diameter / 2 - (bracket_l.upright_height + bracket_l.thickness) / 2 - deck.thickness - 0.5"
+   },
+   {
+    "set": "skid_rear.height",
+    "to": "skid_front.height"
+   },
+   {
+    "set": "bracket_l.width",
+    "to": "motor_l.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_l.upright_height",
+    "to": "motor_l.flange + bracket_l.thickness + 10",
+    "why": "5 mm under the motor: room for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_l.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_l.bore_diameter",
+    "to": "motor_l.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_l.flat_depth",
+    "to": "motor_l.shaft_diameter - motor_l.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "bracket_r.width",
+    "to": "motor_r.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_r.upright_height",
+    "to": "motor_r.flange + bracket_r.thickness + 10",
+    "why": "5 mm under the motor: room for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_r.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_r.bore_diameter",
+    "to": "motor_r.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_r.flat_depth",
+    "to": "motor_r.shaft_diameter - motor_r.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "wheel_r.diameter",
+    "to": "wheel_l.diameter",
+    "why": "both wheels are the same size"
+   },
+   {
+    "set": "wheel_r.width",
+    "to": "wheel_l.width"
+   },
+   {
+    "set": "wheel_r.web_thickness",
+    "to": "wheel_l.web_thickness"
+   },
+   {
+    "set": "wheel_r.hub_diameter",
+    "to": "wheel_l.hub_diameter",
+    "why": "both take the same set screw"
+   },
+   {
+    "set": "bracket_r.thickness",
+    "to": "bracket_l.thickness",
+    "why": "both motors sit at one height, so both wheels stand on the ground"
+   }
+  ],
+  "mates": [
+   {
+    "a": "deck.bottom",
+    "b": "skid_front.top",
+    "kind": "against",
+    "dx": "deck.length / 2 - 14",
+    "title": "Front skid under the deck"
+   },
+   {
+    "a": "deck.bottom",
+    "b": "skid_rear.top",
+    "kind": "against",
+    "dx": "14 - deck.length / 2",
+    "title": "Rear skid under the deck"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_l.base_bottom",
+    "kind": "against",
+    "angle": -90.0,
+    "dy": "1 * (deck.width / 2 - bracket_l.base_length / 2)",
+    "title": "Left bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_l.upright_inner",
+    "b": "motor_l.face",
+    "kind": "against",
+    "title": "Left motor against its bracket"
+   },
+   {
+    "a": "motor_l.shaft",
+    "b": "wheel_l.bore",
+    "kind": "align",
+    "offset": "motor_l.shaft_length - wheel_l.width / 2",
+    "title": "Left wheel on the motor shaft"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_r.base_bottom",
+    "kind": "against",
+    "angle": 90.0,
+    "dy": "-1 * (deck.width / 2 - bracket_r.base_length / 2)",
+    "title": "Right bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_r.upright_inner",
+    "b": "motor_r.face",
+    "kind": "against",
+    "title": "Right motor against its bracket"
+   },
+   {
+    "a": "motor_r.shaft",
+    "b": "wheel_r.bore",
+    "kind": "align",
+    "offset": "motor_r.shaft_length - wheel_r.width / 2",
+    "title": "Right wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "skid_front.top",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "skid_front",
+    "title": "Front skid screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "skid_rear.top",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "skid_rear",
+    "title": "Rear skid screw"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_l.pilot",
+    "through": [
+     "bracket_l"
+    ],
+    "clearance": 0.3,
+    "title": "Left motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_1",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_2",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_3",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_4",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "title": "Left bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "title": "Left bracket screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_r.pilot",
+    "through": [
+     "bracket_r"
+    ],
+    "clearance": 0.3,
+    "title": "Right motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_1",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_2",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_3",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_4",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "title": "Right bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "title": "Right bracket screw 2"
+   },
+   {
+    "kind": "set_screw",
+    "at": "wheel_l.bore",
+    "size": "M3",
+    "into": "wheel_l",
+    "onto": "motor_l",
+    "along": "wheel_l.web_thickness / 2",
+    "access": true,
+    "title": "Left wheel set screw"
+   },
+   {
+    "kind": "set_screw",
+    "at": "wheel_r.bore",
+    "size": "M3",
+    "into": "wheel_r",
+    "onto": "motor_r",
+    "along": "wheel_r.web_thickness / 2",
+    "access": true,
+    "title": "Right wheel set screw"
+   }
+  ],
+  "duty": {
+   "kind": "wheeled_base",
+   "drives": [
+    {
+     "motor": "motor_l",
+     "wheel": "wheel_l"
+    },
+    {
+     "motor": "motor_r",
+     "wheel": "wheel_r"
+    }
+   ],
+   "supports": [
+    "skid_front",
+    "skid_rear"
+   ],
+   "up": "deck.top",
+   "payload_kg": 1.0,
+   "payload_on": "deck.top",
+   "payload_height": 40.0,
+   "slope_deg": 5.0,
+   "speed_m_s": 0.3,
+   "accel_m_s2": 0.5
+  }
+ },
+ "p07": {
+  "kind": "system",
+  "name": "Single-stage gear reduction",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor"
+   },
+   {
+    "id": "pinion",
+    "template": "spur_gear",
+    "name": "Pinion",
+    "material": "petg",
+    "params": {
+     "module": 1.25,
+     "teeth": 24,
+     "face_width": 10,
+     "hub_diameter": 8,
+     "bore_type": "d_shaft"
+    }
+   },
+   {
+    "id": "gear",
+    "template": "spur_gear",
+    "name": "Output gear",
+    "material": "petg",
+    "params": {
+     "teeth": 48,
+     "bore_type": "d_shaft",
+     "flat_depth": 1.0
+    }
+   },
+   {
+    "id": "bearing_back",
+    "hardware": "bearing_625",
+    "name": "Back bearing"
+   },
+   {
+    "id": "bearing_front",
+    "hardware": "bearing_625",
+    "name": "Front bearing"
+   },
+   {
+    "id": "sleeve",
+    "template": "custom",
+    "name": "Spacer sleeve",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 8
+    }
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Output shaft",
+    "material": "steel100cr6",
+    "bought_from": "kb3d_d_shaft_5x45",
+    "params": {
+     "base_shape": "cylinder"
+    },
+    "features": [
+     {
+      "op": "pocket",
+      "y": "=shaft.diameter / 2",
+      "length": "=shaft.diameter + 1",
+      "width": "=2 * gear.flat_depth",
+      "depth": "=shaft.height - (back.height + (spacer_1.height - gear.face_width) / 2)"
+     }
+    ]
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "a seat with a 1 mm lip outside; the bearing stands 1 mm proud inside"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "the same seat, facing the other way"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "sleeve.height",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1",
+    "why": "from the back bearing's inner ring to the gear: the stop a turned collar used to be"
+   },
+   {
+    "set": "sleeve.diameter",
+    "to": "shaft.diameter + 3",
+    "why": "like the hub, it touches only the bearing's inner ring"
+   },
+   {
+    "set": "pinion.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the pinion sits on the motor shaft"
+   },
+   {
+    "set": "gear.module",
+    "to": "pinion.module",
+    "why": "meshing gears share a module"
+   },
+   {
+    "set": "gear.pressure_angle",
+    "to": "pinion.pressure_angle",
+    "why": "and a pressure angle"
+   },
+   {
+    "set": "gear.face_width",
+    "to": "pinion.face_width - 2",
+    "why": "the pinion is 1 mm wider each side"
+   },
+   {
+    "set": "gear.bore_diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the gear sits on the output shaft"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the shaft runs in the bearings"
+   },
+   {
+    "set": "spacer_1.height",
+    "to": "motor.shaft_length - back.height + 1",
+    "why": "the motor shaft ends 1 mm short of the front plate"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + spacer_1.height + front.height + 15",
+    "why": "through both bearings, 15 mm out of the front"
+   },
+   {
+    "set": "gear.hub_diameter",
+    "to": "shaft.diameter + 3",
+    "why": "the hub touches only the bearing's inner ring"
+   },
+   {
+    "set": "gear.hub_length",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1 - 0.2",
+    "why": "the hub reaches to 0.2 mm from the front bearing"
+   },
+   {
+    "set": "pinion.hub_length",
+    "to": "(spacer_1.height - pinion.face_width) / 2 - 0.5",
+    "why": "the hub reaches to 0.5 mm from the front plate, so the pinion can't leave the motor shaft"
+   },
+   {
+    "set": "pinion.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "back.width",
+    "to": "max(84, pinion.module * (gear.teeth + 2) + 26)"
+   },
+   {
+    "set": "back.length",
+    "to": "max(120, pinion.module * (pinion.teeth + gear.teeth) / 2 + pinion.module * (gear.teeth + 2) + 30)"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": "-(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "title": "Motor behind the back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "pinion.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - pinion.face_width) / 2",
+    "title": "Pinion on the motor shaft, midway between the plates"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "1 - back.height",
+    "title": "Back bearing pressed into the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "title": "Front plate over the back plate, on the spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "-1 - bearing_front.width",
+    "title": "Front bearing pressed into the front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-bearing_back.width / 2 - 1",
+    "angle": "(1 - mod(gear.teeth, 2)) * 180 / gear.teeth",
+    "title": "Output shaft through the bearings"
+   },
+   {
+    "a": "back.top",
+    "b": "sleeve.bottom",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": 1,
+    "title": "Spacer sleeve on the shaft, from the back bearing to the gear"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - gear.face_width) / 2",
+    "title": "Gear on the output shaft, in mesh with the pinion"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 1 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 2 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 3 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 4 on the back plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.3,
+    "title": "Motor's pilot boss and shaft through the back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "bearing_back.outer_diameter - 2.6",
+    "title": "Seat of the back bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "bearing_front.outer_diameter - 2.6",
+    "title": "Seat of the front bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "shaft.axis",
+    "through": [
+     "sleeve"
+    ],
+    "clearance": 0.2,
+    "title": "Output shaft through the spacer sleeve"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the front"
+   }
+  ],
+  "duty": {
+   "kind": "gear_drive",
+   "motor": "motor",
+   "pinion": "pinion",
+   "gear": "gear",
+   "output": "shaft",
+   "load_torque_ncm": 100,
+   "efficiency": 0.9
+  }
+ },
+ "p08": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 90,
+     "width": 90,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 48
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 60,
+     "width": 20,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "title": "Wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   }
+  ]
+ },
+ "p09": {
+  "kind": "system",
+  "name": "2-plate stack",
+  "ground": "p1",
+  "parts": [
+   {
+    "id": "p1",
+    "template": "mounting_plate",
+    "name": "P1",
+    "material": "petg",
+    "params": {
+     "length": 140,
+     "width": 60,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p2",
+    "template": "mounting_plate",
+    "name": "P2",
+    "material": "petg",
+    "params": {
+     "length": 140,
+     "width": 60,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "standoff1_1",
+    "template": "custom",
+    "name": "Standoff standoff1 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 28
+    }
+   },
+   {
+    "id": "standoff1_2",
+    "template": "custom",
+    "name": "Standoff standoff1 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 28
+    }
+   },
+   {
+    "id": "standoff1_3",
+    "template": "custom",
+    "name": "Standoff standoff1 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 28
+    }
+   },
+   {
+    "id": "standoff1_4",
+    "template": "custom",
+    "name": "Standoff standoff1 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 28
+    }
+   },
+   {
+    "id": "standoff1_5",
+    "template": "custom",
+    "name": "Standoff standoff1 5",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 28
+    }
+   },
+   {
+    "id": "standoff1_6",
+    "template": "custom",
+    "name": "Standoff standoff1 6",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 28
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "p2.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p2.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "standoff1_2.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_3.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_4.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_5.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_6.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   }
+  ],
+  "mates": [
+   {
+    "a": "p1.top",
+    "b": "standoff1_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_5.bottom",
+    "kind": "against",
+    "dx": 0,
+    "dy": "1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_6.bottom",
+    "kind": "against",
+    "dx": 0,
+    "dy": "-1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p1.top",
+    "b": "p2.bottom",
+    "kind": "against",
+    "offset": "standoff1_1.height"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_5.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_5"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_5.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_5"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_6.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_6"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_6.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_6"
+   }
+  ]
+ },
+ "p10": {
+  "kind": "system",
+  "name": "Table",
+  "ground": "top",
+  "parts": [
+   {
+    "id": "top",
+    "template": "mounting_plate",
+    "name": "Top",
+    "material": "petg",
+    "params": {
+     "length": 150,
+     "width": 100,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "leg_1",
+    "template": "custom",
+    "name": "Leg 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 80
+    }
+   },
+   {
+    "id": "leg_2",
+    "template": "custom",
+    "name": "Leg 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 80
+    }
+   },
+   {
+    "id": "leg_3",
+    "template": "custom",
+    "name": "Leg 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 80
+    }
+   },
+   {
+    "id": "leg_4",
+    "template": "custom",
+    "name": "Leg 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 80
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "leg_2.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_3.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_4.height",
+    "to": "leg_1.height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "top.bottom",
+    "b": "leg_1.top",
+    "kind": "against",
+    "dx": "1 * (top.length / 2 - 12) * 1",
+    "dy": "1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "leg_2.top",
+    "kind": "against",
+    "dx": "-1 * (top.length / 2 - 12) * 1",
+    "dy": "1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "leg_3.top",
+    "kind": "against",
+    "dx": "-1 * (top.length / 2 - 12) * 1",
+    "dy": "-1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "leg_4.top",
+    "kind": "against",
+    "dx": "1 * (top.length / 2 - 12) * 1",
+    "dy": "-1 * (top.width / 2 - 12) * 1"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "leg_1.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_2.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_3.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_4.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_4"
+   }
+  ]
+ },
+ "p11": {
+  "kind": "system",
+  "name": "Motor under a plate",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "length": 90,
+     "width": 90,
+     "thickness": 5,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor motor",
+    "params": {
+     "shaft_length": 40
+    }
+   },
+   {
+    "id": "drum",
+    "template": "custom",
+    "name": "Drum",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 25,
+     "height": 30
+    }
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "a": "motor.shaft",
+    "b": "drum.bottom",
+    "kind": "against",
+    "offset": "plate.thickness + 4"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "through": [
+     "drum"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p12": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 100,
+     "width": 70,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 40
+    }
+   },
+   {
+    "id": "arm",
+    "template": "custom",
+    "name": "Arm",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 120,
+     "width": 14,
+     "height": 6
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "arm.bottom",
+    "kind": "against",
+    "offset": "bracket.thickness + 4",
+    "dx": "1 * (arm.length / 2 - 12)"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "through": [
+     "arm"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p13": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 90,
+     "width": 70,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 40
+    }
+   },
+   {
+    "id": "gear",
+    "template": "spur_gear",
+    "name": "Gear",
+    "material": "petg",
+    "params": {
+     "module": 2,
+     "teeth": 24,
+     "face_width": 8,
+     "bore_type": "round",
+     "hub_diameter": 0
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "gear.bore_diameter",
+    "to": "motor.shaft_diameter"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "gear.bore",
+    "kind": "align",
+    "offset": "bracket.thickness + 4"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   }
+  ]
+ },
+ "p14": {
+  "kind": "system",
+  "name": "Shaft in two plates",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 60,
+     "height": 7
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 60,
+     "height": 7
+    }
+   },
+   {
+    "id": "b1",
+    "hardware": "bearing_6000",
+    "name": "Back bearing"
+   },
+   {
+    "id": "b2",
+    "hardware": "bearing_6000",
+    "name": "Front bearing"
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 8,
+     "height": 10
+    }
+   },
+   {
+    "id": "standoff_1",
+    "template": "custom",
+    "name": "Standoff 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 35
+    }
+   },
+   {
+    "id": "standoff_2",
+    "template": "custom",
+    "name": "Standoff 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 35
+    }
+   },
+   {
+    "id": "standoff_3",
+    "template": "custom",
+    "name": "Standoff 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 35
+    }
+   },
+   {
+    "id": "standoff_4",
+    "template": "custom",
+    "name": "Standoff 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 35
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "b1.width"
+   },
+   {
+    "set": "front.height",
+    "to": "b2.width"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "b1.bore_diameter"
+   },
+   {
+    "set": "shaft.height",
+    "to": 110
+   },
+   {
+    "set": "standoff_2.height",
+    "to": "standoff_1.height"
+   },
+   {
+    "set": "standoff_3.height",
+    "to": "standoff_1.height"
+   },
+   {
+    "set": "standoff_4.height",
+    "to": "standoff_1.height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.top",
+    "b": "b1.side_b",
+    "kind": "against",
+    "offset": "1 - back.height"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "standoff_1.height"
+   },
+   {
+    "a": "front.top",
+    "b": "b2.side_b",
+    "kind": "against",
+    "offset": "-1 - b2.width"
+   },
+   {
+    "a": "b1.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-b1.width / 2 - 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7) * 1",
+    "dy": "1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7) * 1",
+    "dy": "1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7) * 1",
+    "dy": "-1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7) * 1",
+    "dy": "-1 * (back.width / 2 - 7) * 1"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "b1.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "b1.outer_diameter - 2.6"
+   },
+   {
+    "kind": "pass",
+    "at": "b2.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "b2.outer_diameter - 2.6"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_4"
+   }
+  ]
+ },
+ "p15": {
+  "kind": "system",
+  "name": "Two motors on a plate",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "length": 200,
+     "width": 60,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "m1",
+    "hardware": "nema17",
+    "name": "Motor m1"
+   },
+   {
+    "id": "disc_1",
+    "template": "custom",
+    "name": "Disc 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 30,
+     "height": 5
+    }
+   },
+   {
+    "id": "m2",
+    "hardware": "nema17",
+    "name": "Motor m2"
+   },
+   {
+    "id": "disc_2",
+    "template": "custom",
+    "name": "Disc 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 30,
+     "height": 5
+    }
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "m1.face",
+    "kind": "against",
+    "dx": "-75.0",
+    "dy": 0
+   },
+   {
+    "a": "m1.shaft",
+    "b": "disc_1.bottom",
+    "kind": "against",
+    "offset": "plate.thickness + 4"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "m2.face",
+    "kind": "against",
+    "dx": "75.0",
+    "dy": 0
+   },
+   {
+    "a": "m2.shaft",
+    "b": "disc_2.bottom",
+    "kind": "against",
+    "offset": "plate.thickness + 4"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "m1.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_4",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "m1.shaft",
+    "through": [
+     "disc_1"
+    ],
+    "clearance": 0.1
+   },
+   {
+    "kind": "pass",
+    "at": "m2.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_4",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "m2.shaft",
+    "through": [
+     "disc_2"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p16": {
+  "kind": "system",
+  "name": "3-plate stack",
+  "ground": "p1",
+  "parts": [
+   {
+    "id": "p1",
+    "template": "mounting_plate",
+    "name": "P1",
+    "material": "petg",
+    "params": {
+     "length": 100,
+     "width": 70,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p2",
+    "template": "mounting_plate",
+    "name": "P2",
+    "material": "petg",
+    "params": {
+     "length": 100,
+     "width": 70,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p3",
+    "template": "mounting_plate",
+    "name": "P3",
+    "material": "petg",
+    "params": {
+     "length": 100,
+     "width": 70,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "standoff1_1",
+    "template": "custom",
+    "name": "Standoff standoff1 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 20
+    }
+   },
+   {
+    "id": "standoff1_2",
+    "template": "custom",
+    "name": "Standoff standoff1 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 20
+    }
+   },
+   {
+    "id": "standoff1_3",
+    "template": "custom",
+    "name": "Standoff standoff1 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 20
+    }
+   },
+   {
+    "id": "standoff1_4",
+    "template": "custom",
+    "name": "Standoff standoff1 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 20
+    }
+   },
+   {
+    "id": "standoff2_1",
+    "template": "custom",
+    "name": "Standoff standoff2 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 45
+    }
+   },
+   {
+    "id": "standoff2_2",
+    "template": "custom",
+    "name": "Standoff standoff2 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 45
+    }
+   },
+   {
+    "id": "standoff2_3",
+    "template": "custom",
+    "name": "Standoff standoff2 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 45
+    }
+   },
+   {
+    "id": "standoff2_4",
+    "template": "custom",
+    "name": "Standoff standoff2 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 45
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "p2.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p2.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "p3.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p3.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "standoff1_2.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_3.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_4.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff2_2.height",
+    "to": "standoff2_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff2_3.height",
+    "to": "standoff2_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff2_4.height",
+    "to": "standoff2_1.height",
+    "why": "equal standoffs"
+   }
+  ],
+  "mates": [
+   {
+    "a": "p1.top",
+    "b": "standoff1_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "p2.bottom",
+    "kind": "against",
+    "offset": "standoff1_1.height"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7 - 18)",
+    "dy": "1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7 - 18)",
+    "dy": "1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7 - 18)",
+    "dy": "-1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7 - 18)",
+    "dy": "-1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "p3.bottom",
+    "kind": "against",
+    "offset": "standoff2_1.height"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_1.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_1.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_2.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_2.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_3.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_3.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_4.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_4.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_4"
+   }
+  ]
+ },
+ "p17": {
+  "kind": "system",
+  "name": "Plate with holes and a motor",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "custom",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 120,
+     "width": 70,
+     "height": 5
+    },
+    "features": [
+     {
+      "op": "hole",
+      "x": 50.0,
+      "y": 25.0,
+      "diameter": 6
+     },
+     {
+      "op": "hole",
+      "x": 50.0,
+      "y": -25.0,
+      "diameter": 6
+     },
+     {
+      "op": "hole",
+      "x": -50.0,
+      "y": 25.0,
+      "diameter": 6
+     },
+     {
+      "op": "hole",
+      "x": -50.0,
+      "y": -25.0,
+      "diameter": 6
+     }
+    ]
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor motor"
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": 0,
+    "dy": 0
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "plate"
+    ]
+   }
+  ]
+ },
+ "p18": {
+  "kind": "system",
+  "name": "Bracket with a bearing and a rod",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 80,
+     "width": 50,
+     "thickness": 5,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 40,
+     "upright_height": 40,
+     "width": 30,
+     "thickness": 5,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "bearing",
+    "hardware": "bearing_625",
+    "name": "Bearing"
+   },
+   {
+    "id": "rod",
+    "template": "custom",
+    "name": "Rod",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 5,
+     "height": 60
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.thickness",
+    "to": "bearing.width"
+   },
+   {
+    "set": "rod.diameter",
+    "to": "bearing.bore_diameter"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "dx": "-(base.length / 2 - bracket.base_length / 2 - 10)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "bearing.side_b",
+    "kind": "against",
+    "offset": "1 - bearing.width"
+   },
+   {
+    "a": "bearing.bore",
+    "b": "rod.axis",
+    "kind": "align",
+    "offset": "-bearing.width / 2 - 1"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "bearing.outer",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "bracket.thickness - 1",
+    "opening": "bearing.outer_diameter - 2.6"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base"
+   }
+  ]
+ },
+ "p19": {
+  "kind": "system",
+  "name": "Two motor stands on one plate",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 200,
+     "width": 80,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 40
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 50,
+     "width": 15,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   },
+   {
+    "id": "bracket_2",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor_2",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 40
+    }
+   },
+   {
+    "id": "wheel_2",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 50,
+     "width": 15,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "bracket_2.width",
+    "to": "motor_2.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_2.upright_height",
+    "to": "motor_2.flange + bracket_2.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_2.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_2.bore_diameter",
+    "to": "motor_2.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "title": "Wheel on the motor shaft"
+   },
+   {
+    "a": "base.top",
+    "b": "bracket_2.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "base.length / 2 - bracket_2.base_length / 2",
+    "angle": 180
+   },
+   {
+    "a": "bracket_2.upright_inner",
+    "b": "motor_2.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor_2.shaft",
+    "b": "wheel_2.bore",
+    "kind": "align",
+    "offset": "motor_2.shaft_length - wheel_2.width / 2",
+    "title": "Wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_2.pilot",
+    "through": [
+     "bracket_2"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_2.mount_1",
+    "through": [
+     "bracket_2"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_2.mount_2",
+    "through": [
+     "bracket_2"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_2.mount_3",
+    "through": [
+     "bracket_2"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_2.mount_4",
+    "through": [
+     "bracket_2"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_2.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_2"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_2.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_2"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   }
+  ]
+ },
+ "p20": {
+  "kind": "system",
+  "name": "Shaft in two plates",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 60,
+     "height": 7
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 60,
+     "height": 7
+    }
+   },
+   {
+    "id": "b1",
+    "hardware": "bearing_608",
+    "name": "Back bearing"
+   },
+   {
+    "id": "b2",
+    "hardware": "bearing_608",
+    "name": "Front bearing"
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 8,
+     "height": 10
+    }
+   },
+   {
+    "id": "standoff_1",
+    "template": "custom",
+    "name": "Standoff 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 40
+    }
+   },
+   {
+    "id": "standoff_2",
+    "template": "custom",
+    "name": "Standoff 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 40
+    }
+   },
+   {
+    "id": "standoff_3",
+    "template": "custom",
+    "name": "Standoff 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 40
+    }
+   },
+   {
+    "id": "standoff_4",
+    "template": "custom",
+    "name": "Standoff 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 40
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 50,
+     "width": 12,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "b1.width"
+   },
+   {
+    "set": "front.height",
+    "to": "b2.width"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "b1.bore_diameter"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + standoff_1.height + front.height + 20"
+   },
+   {
+    "set": "standoff_2.height",
+    "to": "standoff_1.height"
+   },
+   {
+    "set": "standoff_3.height",
+    "to": "standoff_1.height"
+   },
+   {
+    "set": "standoff_4.height",
+    "to": "standoff_1.height"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "shaft.diameter"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.top",
+    "b": "b1.side_b",
+    "kind": "against",
+    "offset": "1 - back.height"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "standoff_1.height"
+   },
+   {
+    "a": "front.top",
+    "b": "b2.side_b",
+    "kind": "against",
+    "offset": "-1 - b2.width"
+   },
+   {
+    "a": "b1.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-b1.width / 2 - 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7) * 1",
+    "dy": "1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7) * 1",
+    "dy": "1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7) * 1",
+    "dy": "-1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "back.top",
+    "b": "standoff_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7) * 1",
+    "dy": "-1 * (back.width / 2 - 7) * 1"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "back.height + standoff_1.height / 2 - 3"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "b1.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "b1.outer_diameter - 2.6"
+   },
+   {
+    "kind": "pass",
+    "at": "b2.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "b2.outer_diameter - 2.6"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "standoff_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "standoff_4"
+   }
+  ]
+ },
+ "p21": {
+  "kind": "system",
+  "name": "Motor under a plate",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "length": 80,
+     "width": 80,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor motor"
+   },
+   {
+    "id": "arm",
+    "template": "custom",
+    "name": "Arm",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 12,
+     "height": 6
+    }
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "a": "motor.shaft",
+    "b": "arm.bottom",
+    "kind": "against",
+    "offset": "plate.thickness + 4",
+    "dx": "1 * (arm.length / 2 - 12)"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "through": [
+     "arm"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p22": {
+  "kind": "system",
+  "name": "4-plate stack",
+  "ground": "p1",
+  "parts": [
+   {
+    "id": "p1",
+    "template": "mounting_plate",
+    "name": "P1",
+    "material": "petg",
+    "params": {
+     "length": 80,
+     "width": 80,
+     "thickness": 3,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p2",
+    "template": "mounting_plate",
+    "name": "P2",
+    "material": "petg",
+    "params": {
+     "length": 80,
+     "width": 80,
+     "thickness": 3,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p3",
+    "template": "mounting_plate",
+    "name": "P3",
+    "material": "petg",
+    "params": {
+     "length": 80,
+     "width": 80,
+     "thickness": 3,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p4",
+    "template": "mounting_plate",
+    "name": "P4",
+    "material": "petg",
+    "params": {
+     "length": 80,
+     "width": 80,
+     "thickness": 3,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "standoff1_1",
+    "template": "custom",
+    "name": "Standoff standoff1 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff1_2",
+    "template": "custom",
+    "name": "Standoff standoff1 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff1_3",
+    "template": "custom",
+    "name": "Standoff standoff1 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff1_4",
+    "template": "custom",
+    "name": "Standoff standoff1 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff2_1",
+    "template": "custom",
+    "name": "Standoff standoff2 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff2_2",
+    "template": "custom",
+    "name": "Standoff standoff2 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff2_3",
+    "template": "custom",
+    "name": "Standoff standoff2 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff2_4",
+    "template": "custom",
+    "name": "Standoff standoff2 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff3_1",
+    "template": "custom",
+    "name": "Standoff standoff3 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff3_2",
+    "template": "custom",
+    "name": "Standoff standoff3 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff3_3",
+    "template": "custom",
+    "name": "Standoff standoff3 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   },
+   {
+    "id": "standoff3_4",
+    "template": "custom",
+    "name": "Standoff standoff3 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 15
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "p2.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p2.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "p3.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p3.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "p4.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p4.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "standoff1_2.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_3.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_4.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff2_2.height",
+    "to": "standoff2_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff2_3.height",
+    "to": "standoff2_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff2_4.height",
+    "to": "standoff2_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff3_2.height",
+    "to": "standoff3_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff3_3.height",
+    "to": "standoff3_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff3_4.height",
+    "to": "standoff3_1.height",
+    "why": "equal standoffs"
+   }
+  ],
+  "mates": [
+   {
+    "a": "p1.top",
+    "b": "standoff1_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "p2.bottom",
+    "kind": "against",
+    "offset": "standoff1_1.height"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7 - 18)",
+    "dy": "1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7 - 18)",
+    "dy": "1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7 - 18)",
+    "dy": "-1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "standoff2_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7 - 18)",
+    "dy": "-1 * (p1.width / 2 - 7)"
+   },
+   {
+    "a": "p2.top",
+    "b": "p3.bottom",
+    "kind": "against",
+    "offset": "standoff2_1.height"
+   },
+   {
+    "a": "p3.top",
+    "b": "standoff3_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p3.top",
+    "b": "standoff3_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p3.top",
+    "b": "standoff3_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p3.top",
+    "b": "standoff3_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p3.top",
+    "b": "p4.bottom",
+    "kind": "against",
+    "offset": "standoff3_1.height"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_1.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_1.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_2.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_2.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_3.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_3.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_4.bottom",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff2_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff2_4.top",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff2_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_1.bottom",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff3_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_1.top",
+    "size": "M3",
+    "through": [
+     "p4"
+    ],
+    "into": "standoff3_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_2.bottom",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff3_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_2.top",
+    "size": "M3",
+    "through": [
+     "p4"
+    ],
+    "into": "standoff3_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_3.bottom",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff3_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_3.top",
+    "size": "M3",
+    "through": [
+     "p4"
+    ],
+    "into": "standoff3_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_4.bottom",
+    "size": "M3",
+    "through": [
+     "p3"
+    ],
+    "into": "standoff3_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff3_4.top",
+    "size": "M3",
+    "through": [
+     "p4"
+    ],
+    "into": "standoff3_4"
+   }
+  ]
+ },
+ "p23": {
+  "kind": "system",
+  "name": "Plate with holes",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "custom",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 60,
+     "height": 4
+    },
+    "features": [
+     {
+      "op": "hole",
+      "x": -32,
+      "y": 0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": -16,
+      "y": 0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": 0,
+      "y": 0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": 16,
+      "y": 0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": 32,
+      "y": 0,
+      "diameter": 5
+     }
+    ]
+   }
+  ],
+  "links": [],
+  "mates": [],
+  "joints": []
+ },
+ "p24": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 130,
+     "width": 90,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 40
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 60,
+     "width": 15,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "title": "Wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   }
+  ]
+ },
+ "p25": {
+  "kind": "system",
+  "name": "2-plate stack",
+  "ground": "p1",
+  "parts": [
+   {
+    "id": "p1",
+    "template": "mounting_plate",
+    "name": "P1",
+    "material": "petg",
+    "params": {
+     "length": 130,
+     "width": 130,
+     "thickness": 5,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "p2",
+    "template": "mounting_plate",
+    "name": "P2",
+    "material": "petg",
+    "params": {
+     "length": 130,
+     "width": 130,
+     "thickness": 5,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "standoff1_1",
+    "template": "custom",
+    "name": "Standoff standoff1 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 60
+    }
+   },
+   {
+    "id": "standoff1_2",
+    "template": "custom",
+    "name": "Standoff standoff1 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 60
+    }
+   },
+   {
+    "id": "standoff1_3",
+    "template": "custom",
+    "name": "Standoff standoff1 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 60
+    }
+   },
+   {
+    "id": "standoff1_4",
+    "template": "custom",
+    "name": "Standoff standoff1 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 60
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor motor"
+   },
+   {
+    "id": "disc",
+    "template": "custom",
+    "name": "Disc",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 70,
+     "height": 5
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "p2.length",
+    "to": "p1.length"
+   },
+   {
+    "set": "p2.width",
+    "to": "p1.width"
+   },
+   {
+    "set": "standoff1_2.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_3.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "standoff1_4.height",
+    "to": "standoff1_1.height",
+    "why": "equal standoffs"
+   }
+  ],
+  "mates": [
+   {
+    "a": "p1.top",
+    "b": "standoff1_1.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "standoff1_4.bottom",
+    "kind": "against",
+    "dx": "1 * (p1.length / 2 - 7) * 1",
+    "dy": "-1 * (p1.width / 2 - 7) * 1"
+   },
+   {
+    "a": "p1.top",
+    "b": "p2.bottom",
+    "kind": "against",
+    "offset": "standoff1_1.height"
+   },
+   {
+    "a": "p2.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "a": "motor.shaft",
+    "b": "disc.bottom",
+    "kind": "against",
+    "offset": "p2.thickness + 4"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_1.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_2.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_3.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.bottom",
+    "size": "M3",
+    "through": [
+     "p1"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff1_4.top",
+    "size": "M3",
+    "through": [
+     "p2"
+    ],
+    "into": "standoff1_4"
+   },
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "p2"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "p2"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "p2"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "p2"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "p2"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "through": [
+     "disc"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p26": {
+  "kind": "system",
+  "name": "Single-stage gear reduction",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor"
+   },
+   {
+    "id": "pinion",
+    "template": "spur_gear",
+    "name": "Pinion",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 20,
+     "face_width": 10,
+     "hub_diameter": 8,
+     "bore_type": "d_shaft"
+    }
+   },
+   {
+    "id": "gear",
+    "template": "spur_gear",
+    "name": "Output gear",
+    "material": "petg",
+    "params": {
+     "teeth": 60,
+     "bore_type": "d_shaft",
+     "flat_depth": 1.0
+    }
+   },
+   {
+    "id": "bearing_back",
+    "hardware": "bearing_625",
+    "name": "Back bearing"
+   },
+   {
+    "id": "bearing_front",
+    "hardware": "bearing_625",
+    "name": "Front bearing"
+   },
+   {
+    "id": "sleeve",
+    "template": "custom",
+    "name": "Spacer sleeve",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 8
+    }
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Output shaft",
+    "material": "steel100cr6",
+    "bought_from": "kb3d_d_shaft_5x45",
+    "params": {
+     "base_shape": "cylinder"
+    },
+    "features": [
+     {
+      "op": "pocket",
+      "y": "=shaft.diameter / 2",
+      "length": "=shaft.diameter + 1",
+      "width": "=2 * gear.flat_depth",
+      "depth": "=shaft.height - (back.height + (spacer_1.height - gear.face_width) / 2)"
+     }
+    ]
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 60,
+     "width": 12,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "a seat with a 1 mm lip outside; the bearing stands 1 mm proud inside"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "the same seat, facing the other way"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "sleeve.height",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1",
+    "why": "from the back bearing's inner ring to the gear: the stop a turned collar used to be"
+   },
+   {
+    "set": "sleeve.diameter",
+    "to": "shaft.diameter + 3",
+    "why": "like the hub, it touches only the bearing's inner ring"
+   },
+   {
+    "set": "pinion.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the pinion sits on the motor shaft"
+   },
+   {
+    "set": "gear.module",
+    "to": "pinion.module",
+    "why": "meshing gears share a module"
+   },
+   {
+    "set": "gear.pressure_angle",
+    "to": "pinion.pressure_angle",
+    "why": "and a pressure angle"
+   },
+   {
+    "set": "gear.face_width",
+    "to": "pinion.face_width - 2",
+    "why": "the pinion is 1 mm wider each side"
+   },
+   {
+    "set": "gear.bore_diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the gear sits on the output shaft"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the shaft runs in the bearings"
+   },
+   {
+    "set": "spacer_1.height",
+    "to": "motor.shaft_length - back.height + 1",
+    "why": "the motor shaft ends 1 mm short of the front plate"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + spacer_1.height + front.height + 15",
+    "why": "through both bearings, 15 mm out of the front"
+   },
+   {
+    "set": "gear.hub_diameter",
+    "to": "shaft.diameter + 3",
+    "why": "the hub touches only the bearing's inner ring"
+   },
+   {
+    "set": "gear.hub_length",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1 - 0.2",
+    "why": "the hub reaches to 0.2 mm from the front bearing"
+   },
+   {
+    "set": "pinion.hub_length",
+    "to": "(spacer_1.height - pinion.face_width) / 2 - 0.5",
+    "why": "the hub reaches to 0.5 mm from the front plate, so the pinion can't leave the motor shaft"
+   },
+   {
+    "set": "pinion.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "back.width",
+    "to": "max(84, pinion.module * (gear.teeth + 2) + 26)"
+   },
+   {
+    "set": "back.length",
+    "to": "max(120, pinion.module * (pinion.teeth + gear.teeth) / 2 + pinion.module * (gear.teeth + 2) + 30)"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "shaft.diameter"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": "-(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "title": "Motor behind the back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "pinion.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - pinion.face_width) / 2",
+    "title": "Pinion on the motor shaft, midway between the plates"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "1 - back.height",
+    "title": "Back bearing pressed into the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "title": "Front plate over the back plate, on the spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "-1 - bearing_front.width",
+    "title": "Front bearing pressed into the front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-bearing_back.width / 2 - 1",
+    "angle": "(1 - mod(gear.teeth, 2)) * 180 / gear.teeth",
+    "title": "Output shaft through the bearings"
+   },
+   {
+    "a": "back.top",
+    "b": "sleeve.bottom",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": 1,
+    "title": "Spacer sleeve on the shaft, from the back bearing to the gear"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - gear.face_width) / 2",
+    "title": "Gear on the output shaft, in mesh with the pinion"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 1 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 2 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 3 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 4 on the back plate"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "shaft.height - 1 - 12 / 2"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.3,
+    "title": "Motor's pilot boss and shaft through the back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "bearing_back.outer_diameter - 2.6",
+    "title": "Seat of the back bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "bearing_front.outer_diameter - 2.6",
+    "title": "Seat of the front bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "shaft.axis",
+    "through": [
+     "sleeve"
+    ],
+    "clearance": 0.2,
+    "title": "Output shaft through the spacer sleeve"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the front"
+   }
+  ],
+  "duty": {
+   "kind": "gear_drive",
+   "motor": "motor",
+   "pinion": "pinion",
+   "gear": "gear",
+   "output": "shaft",
+   "load_torque_ncm": 90,
+   "efficiency": 0.9
+  }
+ },
+ "p27": {
+  "kind": "system",
+  "name": "Two-wheel robot base",
+  "ground": "deck",
+  "parts": [
+   {
+    "id": "deck",
+    "template": "mounting_plate",
+    "name": "Deck",
+    "material": "petg",
+    "params": {
+     "length": 220,
+     "width": 140,
+     "thickness": 6,
+     "corner_radius": 8,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "skid_front",
+    "template": "custom",
+    "name": "Front skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 16
+    }
+   },
+   {
+    "id": "skid_rear",
+    "template": "custom",
+    "name": "Rear skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 16
+    }
+   },
+   {
+    "id": "bracket_l",
+    "template": "bracket",
+    "name": "Left motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "gusset": false,
+     "bend_radius": 2,
+     "edge_fillet": 2
+    }
+   },
+   {
+    "id": "motor_l",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Left motor"
+   },
+   {
+    "id": "wheel_l",
+    "template": "wheel",
+    "name": "Left wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 90,
+     "width": 15,
+     "bore_type": "d_shaft",
+     "hub_diameter": 16,
+     "tire_groove": false,
+     "web_position": "flush",
+     "bore_clearance": 0.3,
+     "bore_lead_in": 0.5
+    }
+   },
+   {
+    "id": "bracket_r",
+    "template": "bracket",
+    "name": "Right motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "gusset": false,
+     "bend_radius": 2,
+     "edge_fillet": 2
+    }
+   },
+   {
+    "id": "motor_r",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Right motor"
+   },
+   {
+    "id": "wheel_r",
+    "template": "wheel",
+    "name": "Right wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 90,
+     "width": 15,
+     "bore_type": "d_shaft",
+     "hub_diameter": 16,
+     "tire_groove": false,
+     "web_position": "flush",
+     "bore_clearance": 0.3,
+     "bore_lead_in": 0.5
+    }
+   },
+   {
+    "id": "upper",
+    "template": "mounting_plate",
+    "name": "Upper deck",
+    "material": "petg",
+    "params": {
+     "length": 220,
+     "width": 140,
+     "thickness": 4,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "post_1",
+    "template": "custom",
+    "name": "Standoff post 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 70
+    }
+   },
+   {
+    "id": "post_2",
+    "template": "custom",
+    "name": "Standoff post 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 70
+    }
+   },
+   {
+    "id": "post_3",
+    "template": "custom",
+    "name": "Standoff post 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 70
+    }
+   },
+   {
+    "id": "post_4",
+    "template": "custom",
+    "name": "Standoff post 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9,
+     "height": 70
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "skid_front.height",
+    "why": "the skids reach 0.5 mm short of the ground the wheels stand on",
+    "to": "wheel_l.diameter / 2 - (bracket_l.upright_height + bracket_l.thickness) / 2 - deck.thickness - 0.5"
+   },
+   {
+    "set": "skid_rear.height",
+    "to": "skid_front.height"
+   },
+   {
+    "set": "bracket_l.width",
+    "to": "motor_l.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_l.upright_height",
+    "to": "motor_l.flange + bracket_l.thickness + 10",
+    "why": "5 mm under the motor: room for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_l.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_l.bore_diameter",
+    "to": "motor_l.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_l.flat_depth",
+    "to": "motor_l.shaft_diameter - motor_l.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "bracket_r.width",
+    "to": "motor_r.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_r.upright_height",
+    "to": "motor_r.flange + bracket_r.thickness + 10",
+    "why": "5 mm under the motor: room for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_r.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_r.bore_diameter",
+    "to": "motor_r.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_r.flat_depth",
+    "to": "motor_r.shaft_diameter - motor_r.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "wheel_r.diameter",
+    "to": "wheel_l.diameter",
+    "why": "both wheels are the same size"
+   },
+   {
+    "set": "wheel_r.width",
+    "to": "wheel_l.width"
+   },
+   {
+    "set": "wheel_r.web_thickness",
+    "to": "wheel_l.web_thickness"
+   },
+   {
+    "set": "wheel_r.hub_diameter",
+    "to": "wheel_l.hub_diameter",
+    "why": "both take the same set screw"
+   },
+   {
+    "set": "bracket_r.thickness",
+    "to": "bracket_l.thickness",
+    "why": "both motors sit at one height, so both wheels stand on the ground"
+   },
+   {
+    "set": "upper.length",
+    "to": "deck.length"
+   },
+   {
+    "set": "upper.width",
+    "to": "deck.width"
+   },
+   {
+    "set": "post_2.height",
+    "to": "post_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "post_3.height",
+    "to": "post_1.height",
+    "why": "equal standoffs"
+   },
+   {
+    "set": "post_4.height",
+    "to": "post_1.height",
+    "why": "equal standoffs"
+   }
+  ],
+  "mates": [
+   {
+    "a": "deck.bottom",
+    "b": "skid_front.top",
+    "kind": "against",
+    "dx": "deck.length / 2 - 14",
+    "title": "Front skid under the deck"
+   },
+   {
+    "a": "deck.bottom",
+    "b": "skid_rear.top",
+    "kind": "against",
+    "dx": "14 - deck.length / 2",
+    "title": "Rear skid under the deck"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_l.base_bottom",
+    "kind": "against",
+    "angle": -90.0,
+    "dy": "1 * (deck.width / 2 - bracket_l.base_length / 2)",
+    "title": "Left bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_l.upright_inner",
+    "b": "motor_l.face",
+    "kind": "against",
+    "title": "Left motor against its bracket"
+   },
+   {
+    "a": "motor_l.shaft",
+    "b": "wheel_l.bore",
+    "kind": "align",
+    "offset": "motor_l.shaft_length - wheel_l.width / 2",
+    "title": "Left wheel on the motor shaft"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_r.base_bottom",
+    "kind": "against",
+    "angle": 90.0,
+    "dy": "-1 * (deck.width / 2 - bracket_r.base_length / 2)",
+    "title": "Right bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_r.upright_inner",
+    "b": "motor_r.face",
+    "kind": "against",
+    "title": "Right motor against its bracket"
+   },
+   {
+    "a": "motor_r.shaft",
+    "b": "wheel_r.bore",
+    "kind": "align",
+    "offset": "motor_r.shaft_length - wheel_r.width / 2",
+    "title": "Right wheel on the motor shaft"
+   },
+   {
+    "a": "deck.top",
+    "b": "post_1.bottom",
+    "kind": "against",
+    "dx": "1 * (deck.length / 2 - 10)",
+    "dy": "1 * (deck.width / 2 - 10)"
+   },
+   {
+    "a": "deck.top",
+    "b": "post_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (deck.length / 2 - 10)",
+    "dy": "1 * (deck.width / 2 - 10)"
+   },
+   {
+    "a": "deck.top",
+    "b": "post_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (deck.length / 2 - 10)",
+    "dy": "-1 * (deck.width / 2 - 10)"
+   },
+   {
+    "a": "deck.top",
+    "b": "post_4.bottom",
+    "kind": "against",
+    "dx": "1 * (deck.length / 2 - 10)",
+    "dy": "-1 * (deck.width / 2 - 10)"
+   },
+   {
+    "a": "deck.top",
+    "b": "upper.bottom",
+    "kind": "against",
+    "offset": "post_1.height"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "skid_front.top",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "skid_front",
+    "title": "Front skid screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "skid_rear.top",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "skid_rear",
+    "title": "Rear skid screw"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_l.pilot",
+    "through": [
+     "bracket_l"
+    ],
+    "clearance": 0.3,
+    "title": "Left motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_1",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_2",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_3",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_4",
+    "through": [
+     "bracket_l"
+    ],
+    "title": "Left motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "title": "Left bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "title": "Left bracket screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_r.pilot",
+    "through": [
+     "bracket_r"
+    ],
+    "clearance": 0.3,
+    "title": "Right motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_1",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_2",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_3",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_4",
+    "through": [
+     "bracket_r"
+    ],
+    "title": "Right motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "title": "Right bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "title": "Right bracket screw 2"
+   },
+   {
+    "kind": "set_screw",
+    "at": "wheel_l.bore",
+    "size": "M3",
+    "into": "wheel_l",
+    "onto": "motor_l",
+    "along": "wheel_l.web_thickness / 2",
+    "access": true,
+    "title": "Left wheel set screw"
+   },
+   {
+    "kind": "set_screw",
+    "at": "wheel_r.bore",
+    "size": "M3",
+    "into": "wheel_r",
+    "onto": "motor_r",
+    "along": "wheel_r.web_thickness / 2",
+    "access": true,
+    "title": "Right wheel set screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_1.bottom",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "post_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_1.top",
+    "size": "M3",
+    "through": [
+     "upper"
+    ],
+    "into": "post_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_2.bottom",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "post_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_2.top",
+    "size": "M3",
+    "through": [
+     "upper"
+    ],
+    "into": "post_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_3.bottom",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "post_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_3.top",
+    "size": "M3",
+    "through": [
+     "upper"
+    ],
+    "into": "post_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_4.bottom",
+    "size": "M3",
+    "through": [
+     "deck"
+    ],
+    "into": "post_4"
+   },
+   {
+    "kind": "bolt",
+    "at": "post_4.top",
+    "size": "M3",
+    "through": [
+     "upper"
+    ],
+    "into": "post_4"
+   }
+  ],
+  "duty": {
+   "kind": "wheeled_base",
+   "drives": [
+    {
+     "motor": "motor_l",
+     "wheel": "wheel_l"
+    },
+    {
+     "motor": "motor_r",
+     "wheel": "wheel_r"
+    }
+   ],
+   "supports": [
+    "skid_front",
+    "skid_rear"
+   ],
+   "up": "deck.top",
+   "payload_kg": 1.0,
+   "payload_on": "deck.top",
+   "payload_height": 40.0,
+   "slope_deg": 5.0,
+   "speed_m_s": 0.3,
+   "accel_m_s2": 0.5
+  }
+ },
+ "p28": {
+  "kind": "system",
+  "name": "Table",
+  "ground": "top",
+  "parts": [
+   {
+    "id": "top",
+    "template": "mounting_plate",
+    "name": "Top",
+    "material": "petg",
+    "params": {
+     "length": 120,
+     "width": 120,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "leg_1",
+    "template": "custom",
+    "name": "Leg 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 70
+    }
+   },
+   {
+    "id": "leg_2",
+    "template": "custom",
+    "name": "Leg 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 70
+    }
+   },
+   {
+    "id": "leg_3",
+    "template": "custom",
+    "name": "Leg 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 70
+    }
+   },
+   {
+    "id": "leg_4",
+    "template": "custom",
+    "name": "Leg 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 14,
+     "height": 70
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor motor"
+   },
+   {
+    "id": "disc",
+    "template": "custom",
+    "name": "Disc",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 80,
+     "height": 6
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "leg_2.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_3.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_4.height",
+    "to": "leg_1.height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "top.bottom",
+    "b": "leg_1.top",
+    "kind": "against",
+    "dx": "1 * (top.length / 2 - 12) * 1",
+    "dy": "1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "leg_2.top",
+    "kind": "against",
+    "dx": "-1 * (top.length / 2 - 12) * 1",
+    "dy": "1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "leg_3.top",
+    "kind": "against",
+    "dx": "-1 * (top.length / 2 - 12) * 1",
+    "dy": "-1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "leg_4.top",
+    "kind": "against",
+    "dx": "1 * (top.length / 2 - 12) * 1",
+    "dy": "-1 * (top.width / 2 - 12) * 1"
+   },
+   {
+    "a": "top.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "a": "motor.shaft",
+    "b": "disc.bottom",
+    "kind": "against",
+    "offset": "top.thickness + 4"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "leg_1.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_2.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_3.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_4.top",
+    "size": "M3",
+    "through": [
+     "top"
+    ],
+    "into": "leg_4"
+   },
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "top"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "top"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "top"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "top"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "top"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "through": [
+     "disc"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p29": {
+  "kind": "system",
+  "name": "Motor stand",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "name": "Base",
+    "material": "petg",
+    "params": {
+     "length": 120,
+     "width": 80,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "name": "Motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50,
+     "thickness": 4,
+     "base_holes": 2,
+     "upright_holes": 0
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "nema17",
+    "name": "Motor",
+    "params": {
+     "body_length": 40
+    }
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "name": "Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 70,
+     "width": 15,
+     "bore_type": "round",
+     "tire_groove": false
+    }
+   },
+   {
+    "id": "leg_1",
+    "template": "custom",
+    "name": "Leg 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 40
+    }
+   },
+   {
+    "id": "leg_2",
+    "template": "custom",
+    "name": "Leg 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 40
+    }
+   },
+   {
+    "id": "leg_3",
+    "template": "custom",
+    "name": "Leg 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 40
+    }
+   },
+   {
+    "id": "leg_4",
+    "template": "custom",
+    "name": "Leg 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 40
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "motor.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "motor.flange + bracket.thickness + 10",
+    "why": "room under the motor for the heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "leg_2.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_3.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_4.height",
+    "to": "leg_1.height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "title": "Bracket on the base",
+    "dx": "-(base.length / 2 - bracket.base_length / 2)"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "motor.face",
+    "kind": "against",
+    "title": "Motor against the bracket"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "motor.shaft_length - wheel.width / 2",
+    "title": "Wheel on the motor shaft"
+   },
+   {
+    "a": "base.bottom",
+    "b": "leg_1.top",
+    "kind": "against",
+    "dx": "1 * (base.length / 2 - 10) * 1",
+    "dy": "1 * (base.width / 2 - 10) * 1"
+   },
+   {
+    "a": "base.bottom",
+    "b": "leg_2.top",
+    "kind": "against",
+    "dx": "-1 * (base.length / 2 - 10) * 1",
+    "dy": "1 * (base.width / 2 - 10) * 1"
+   },
+   {
+    "a": "base.bottom",
+    "b": "leg_3.top",
+    "kind": "against",
+    "dx": "-1 * (base.length / 2 - 10) * 1",
+    "dy": "-1 * (base.width / 2 - 10) * 1"
+   },
+   {
+    "a": "base.bottom",
+    "b": "leg_4.top",
+    "kind": "against",
+    "dx": "1 * (base.length / 2 - 10) * 1",
+    "dy": "-1 * (base.width / 2 - 10) * 1"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "bracket"
+    ],
+    "clearance": 0.3,
+    "title": "Pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "bracket"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "size": "M3",
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "title": "Bracket screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_1.top",
+    "size": "M3",
+    "through": [
+     "base"
+    ],
+    "into": "leg_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_2.top",
+    "size": "M3",
+    "through": [
+     "base"
+    ],
+    "into": "leg_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_3.top",
+    "size": "M3",
+    "through": [
+     "base"
+    ],
+    "into": "leg_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_4.top",
+    "size": "M3",
+    "through": [
+     "base"
+    ],
+    "into": "leg_4"
+   }
+  ]
+ },
+ "p30": {
+  "kind": "system",
+  "name": "Single-stage gear reduction",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box"
+    }
+   },
+   {
+    "id": "motor",
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor"
+   },
+   {
+    "id": "pinion",
+    "template": "spur_gear",
+    "name": "Pinion",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 20,
+     "face_width": 10,
+     "hub_diameter": 8,
+     "bore_type": "d_shaft"
+    }
+   },
+   {
+    "id": "gear",
+    "template": "spur_gear",
+    "name": "Output gear",
+    "material": "petg",
+    "params": {
+     "teeth": 60,
+     "bore_type": "d_shaft",
+     "flat_depth": 1.0
+    }
+   },
+   {
+    "id": "bearing_back",
+    "hardware": "bearing_625",
+    "name": "Back bearing"
+   },
+   {
+    "id": "bearing_front",
+    "hardware": "bearing_625",
+    "name": "Front bearing"
+   },
+   {
+    "id": "sleeve",
+    "template": "custom",
+    "name": "Spacer sleeve",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 8
+    }
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "name": "Output shaft",
+    "material": "steel100cr6",
+    "bought_from": "kb3d_d_shaft_5x45",
+    "params": {
+     "base_shape": "cylinder"
+    },
+    "features": [
+     {
+      "op": "pocket",
+      "y": "=shaft.diameter / 2",
+      "length": "=shaft.diameter + 1",
+      "width": "=2 * gear.flat_depth",
+      "depth": "=shaft.height - (back.height + (spacer_1.height - gear.face_width) / 2)"
+     }
+    ]
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 9
+    }
+   },
+   {
+    "id": "arm",
+    "template": "custom",
+    "name": "Arm",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 100,
+     "width": 14,
+     "height": 6
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "a seat with a 1 mm lip outside; the bearing stands 1 mm proud inside"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "the same seat, facing the other way"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width"
+   },
+   {
+    "set": "sleeve.height",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1",
+    "why": "from the back bearing's inner ring to the gear: the stop a turned collar used to be"
+   },
+   {
+    "set": "sleeve.diameter",
+    "to": "shaft.diameter + 3",
+    "why": "like the hub, it touches only the bearing's inner ring"
+   },
+   {
+    "set": "pinion.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the pinion sits on the motor shaft"
+   },
+   {
+    "set": "gear.module",
+    "to": "pinion.module",
+    "why": "meshing gears share a module"
+   },
+   {
+    "set": "gear.pressure_angle",
+    "to": "pinion.pressure_angle",
+    "why": "and a pressure angle"
+   },
+   {
+    "set": "gear.face_width",
+    "to": "pinion.face_width - 2",
+    "why": "the pinion is 1 mm wider each side"
+   },
+   {
+    "set": "gear.bore_diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the gear sits on the output shaft"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the shaft runs in the bearings"
+   },
+   {
+    "set": "spacer_1.height",
+    "to": "motor.shaft_length - back.height + 1",
+    "why": "the motor shaft ends 1 mm short of the front plate"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + spacer_1.height + front.height + 15",
+    "why": "through both bearings, 15 mm out of the front"
+   },
+   {
+    "set": "gear.hub_diameter",
+    "to": "shaft.diameter + 3",
+    "why": "the hub touches only the bearing's inner ring"
+   },
+   {
+    "set": "gear.hub_length",
+    "to": "(spacer_1.height - gear.face_width) / 2 - 1 - 0.2",
+    "why": "the hub reaches to 0.2 mm from the front bearing"
+   },
+   {
+    "set": "pinion.hub_length",
+    "to": "(spacer_1.height - pinion.face_width) / 2 - 0.5",
+    "why": "the hub reaches to 0.5 mm from the front plate, so the pinion can't leave the motor shaft"
+   },
+   {
+    "set": "pinion.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "back.width",
+    "to": "max(84, pinion.module * (gear.teeth + 2) + 26)"
+   },
+   {
+    "set": "back.length",
+    "to": "max(120, pinion.module * (pinion.teeth + gear.teeth) / 2 + pinion.module * (gear.teeth + 2) + 30)"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "dx": "-(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "title": "Motor behind the back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "pinion.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - pinion.face_width) / 2",
+    "title": "Pinion on the motor shaft, midway between the plates"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "1 - back.height",
+    "title": "Back bearing pressed into the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "title": "Front plate over the back plate, on the spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": "-1 - bearing_front.width",
+    "title": "Front bearing pressed into the front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-bearing_back.width / 2 - 1",
+    "angle": "(1 - mod(gear.teeth, 2)) * 180 / gear.teeth",
+    "title": "Output shaft through the bearings"
+   },
+   {
+    "a": "back.top",
+    "b": "sleeve.bottom",
+    "kind": "against",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 8",
+    "offset": 1,
+    "title": "Spacer sleeve on the shaft, from the back bearing to the gear"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - gear.face_width) / 2",
+    "title": "Gear on the output shaft, in mesh with the pinion"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 1 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "1 * (back.width / 2 - 7)",
+    "title": "Spacer 2 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "dx": "-1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 3 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "dx": "1 * (back.length / 2 - 7)",
+    "dy": "-1 * (back.width / 2 - 7)",
+    "title": "Spacer 4 on the back plate"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "arm.bottom",
+    "kind": "against",
+    "offset": "shaft.height - 8",
+    "dx": "1 * (arm.length / 2 - 12)"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.3,
+    "title": "Motor's pilot boss and shaft through the back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "back"
+    ],
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "through": [
+     "back"
+    ],
+    "clearance": 0.0,
+    "reverse": false,
+    "depth": "back.height - 1",
+    "opening": "bearing_back.outer_diameter - 2.6",
+    "title": "Seat of the back bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "through": [
+     "front"
+    ],
+    "clearance": 0.0,
+    "reverse": true,
+    "depth": "front.height - 1",
+    "opening": "bearing_front.outer_diameter - 2.6",
+    "title": "Seat of the front bearing, open on the inside"
+   },
+   {
+    "kind": "pass",
+    "at": "shaft.axis",
+    "through": [
+     "sleeve"
+    ],
+    "clearance": 0.2,
+    "title": "Output shaft through the spacer sleeve"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "title": "Spacer 1, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "title": "Spacer 2, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "title": "Spacer 3, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "size": "M3",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "size": "M3",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "title": "Spacer 4, screw from the front"
+   },
+   {
+    "kind": "pass",
+    "at": "shaft.axis",
+    "through": [
+     "arm"
+    ],
+    "clearance": 0.1
+   }
+  ],
+  "duty": {
+   "kind": "gear_drive",
+   "motor": "motor",
+   "pinion": "pinion",
+   "gear": "gear",
+   "output": "shaft",
+   "load_torque_ncm": 60,
+   "efficiency": 0.9
+  }
+ },
+ "p31": {
+  "kind": "system",
+  "name": "Two motors on a plate",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "length": 160,
+     "width": 60,
+     "thickness": 6,
+     "corner_holes": false
+    }
+   },
+   {
+    "id": "m1",
+    "hardware": "nema17",
+    "name": "Motor m1"
+   },
+   {
+    "id": "arm_1",
+    "template": "custom",
+    "name": "Arm_1",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 80,
+     "width": 12,
+     "height": 5
+    }
+   },
+   {
+    "id": "m2",
+    "hardware": "nema17",
+    "name": "Motor m2"
+   },
+   {
+    "id": "arm_2",
+    "template": "custom",
+    "name": "Arm_2",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 80,
+     "width": 12,
+     "height": 5
+    }
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "m1.face",
+    "kind": "against",
+    "dx": "-35.0",
+    "dy": 0
+   },
+   {
+    "a": "m1.shaft",
+    "b": "arm_1.bottom",
+    "kind": "against",
+    "offset": "plate.thickness + 4",
+    "dx": "-1 * (arm_1.length / 2 - 12)"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "m2.face",
+    "kind": "against",
+    "dx": "35.0",
+    "dy": 0
+   },
+   {
+    "a": "m2.shaft",
+    "b": "arm_2.bottom",
+    "kind": "against",
+    "offset": "plate.thickness + 4",
+    "dx": "1 * (arm_2.length / 2 - 12)"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "m1.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m1.mount_4",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "m1.shaft",
+    "through": [
+     "arm_1"
+    ],
+    "clearance": 0.1
+   },
+   {
+    "kind": "pass",
+    "at": "m2.pilot",
+    "through": [
+     "plate"
+    ],
+    "clearance": 0.3
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_1",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_2",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_3",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "bolt",
+    "at": "m2.mount_4",
+    "through": [
+     "plate"
+    ]
+   },
+   {
+    "kind": "pass",
+    "at": "m2.shaft",
+    "through": [
+     "arm_2"
+    ],
+    "clearance": 0.1
+   }
+  ]
+ },
+ "p32": {
+  "kind": "system",
+  "name": "Plate with holes and a motor",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "custom",
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 150,
+     "width": 90,
+     "height": 5
+    },
+    "features": [
+     {
+      "op": "hole",
+      "x": 65.0,
+      "y": 35.0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": 65.0,
+      "y": -35.0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": -65.0,
+      "y": 35.0,
+      "diameter": 5
+     },
+     {
+      "op": "hole",
+      "x": -65.0,
+      "y": -35.0,
+      "diameter": 5
+     }
+    ]
+   },
+   {
+    "id": "leg_1",
+    "template": "custom",
+    "name": "Leg 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 60
+    }
+   },
+   {
+    "id": "leg_2",
+    "template": "custom",
+    "name": "Leg 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 60
+    }
+   },
+   {
+    "id": "leg_3",
+    "template": "custom",
+    "name": "Leg 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 60
+    }
+   },
+   {
+    "id": "leg_4",
+    "template": "custom",
+    "name": "Leg 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "diameter": 12,
+     "height": 60
+    }
+   }
+  ],
+  "links": [
+   {
+    "set": "leg_2.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_3.height",
+    "to": "leg_1.height"
+   },
+   {
+    "set": "leg_4.height",
+    "to": "leg_1.height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "leg_1.top",
+    "kind": "against",
+    "dx": "1 * (plate.length / 2 - 22) * 1",
+    "dy": "1 * (plate.width / 2 - 22) * 1"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "leg_2.top",
+    "kind": "against",
+    "dx": "-1 * (plate.length / 2 - 22) * 1",
+    "dy": "1 * (plate.width / 2 - 22) * 1"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "leg_3.top",
+    "kind": "against",
+    "dx": "-1 * (plate.length / 2 - 22) * 1",
+    "dy": "-1 * (plate.width / 2 - 22) * 1"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "leg_4.top",
+    "kind": "against",
+    "dx": "1 * (plate.length / 2 - 22) * 1",
+    "dy": "-1 * (plate.width / 2 - 22) * 1"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "leg_1.top",
+    "size": "M3",
+    "through": [
+     "plate"
+    ],
+    "into": "leg_1"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_2.top",
+    "size": "M3",
+    "through": [
+     "plate"
+    ],
+    "into": "leg_2"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_3.top",
+    "size": "M3",
+    "through": [
+     "plate"
+    ],
+    "into": "leg_3"
+   },
+   {
+    "kind": "bolt",
+    "at": "leg_4.top",
+    "size": "M3",
+    "through": [
+     "plate"
+    ],
+    "into": "leg_4"
+   }
+  ]
+ },
+ "p33": {
+  "cannot": "Hobby servos are not in the hardware library, and no part of FORGE's can stand in for one."
+ },
+ "p34": {
+  "cannot": "FORGE has no DC gear motors, only NEMA 17 steppers."
+ },
+ "p35": {
+  "cannot": "A NEMA 23 stepper is not in the hardware library."
+ },
+ "p36": {
+  "cannot": "Solenoids are not in the hardware library."
+ },
+ "p37": {
+  "cannot": "Linear rails, carriages and lead screws are not in the hardware library."
+ },
+ "p38": {
+  "cannot": "Only spur gears exist; there is no bevel gear."
+ },
+ "p39": {
+  "cannot": "Only spur gears exist; there is no worm and worm wheel."
+ },
+ "p40": {
+  "cannot": "There is no rack, and no linear guide; only spur gears and plates."
+ }
+}

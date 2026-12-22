@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@custom-variant short (@media (max-height: 520px) and (max-width: 1023px));
+
+/* FORGE's look, in one place (see docs/DESIGN.md).
+   Warm graphite surfaces, one accent that is spent only on the next action and the current
+   selection, one sans for the interface and one mono for figures. */
+@theme {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Surfaces, darkest to lightest: the 3D view, the panels around it, things that sit on top. */
+  --color-ground: #161513;
+  --color-panel: #1c1b19;
+  --color-raised: #262422;
+
+  /* The accent. `on-accent` is the text colour on an accent fill. */
+  --color-accent: #f0692d;
+  --color-accent-hover: #f58049;
+  --color-accent-soft: #f5a077;
+  --color-on-accent: #1d1009;
+
+  /* Text and neutral fills. The components use Tailwind's slate names; the values are FORGE's
+     warm greys, each light enough to read on the panels (500 and 600 are 4.5:1 or better). */
+  --color-slate-50: #f6f4f0;
+  --color-slate-100: #edeae5;
+  --color-slate-200: #dedad4;
+  --color-slate-300: #c8c4bd;
+  --color-slate-400: #aca8a0;
+  --color-slate-500: #979389;
+  --color-slate-600: #8e8a83;
+  --color-slate-700: #55524d;
+  --color-slate-800: #33312e;
+  --color-slate-900: #211f1d;
+
+  /* Only things that float over the page cast a shadow, and it falls downwards. */
+  --shadow-lg: 0 6px 16px -6px rgb(0 0 0 / 0.5);
+  --shadow-xl: 0 10px 28px -10px rgb(0 0 0 / 0.55);
+  --shadow-2xl: 0 18px 44px -14px rgb(0 0 0 / 0.6);
+}
+
+:root { color-scheme: dark; }
+html, body { background: var(--color-ground); height: 100%; }
+* { scrollbar-width: thin; scrollbar-color: #3a3835 transparent; }
+::selection { background: rgb(240 105 45 / 0.32); }
+input, textarea { caret-color: var(--color-accent); }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--color-accent); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* Keyboard focus is always visible; a pointer click does not draw it. */
+:where(button, a, summary, [role="button"]):focus-visible {
+  outline: 2px solid var(--color-accent-soft);
+  outline-offset: 2px;
+}
+
+/* A small icon button that takes a touch over a larger area than it draws. */
+.hit { position: relative; }
+.hit::before { content: ""; position: absolute; inset: -8px -7px; }
+/* The same, grown to at least 44 by 44 px around the control's centre (no smaller than it is drawn). */
+.hit-44 { position: relative; }
+.hit-44::before { content: ""; position: absolute; inset: min(0px, calc(50% - 22px)); }
+/* Only taller, never wider: for buttons in a row, where a wider area would cover the neighbour's drawn face. */
+.hit-44v { position: relative; }
+.hit-44v::before { content: ""; position: absolute; inset: min(0px, calc(50% - 22px)) 0; }
+/* A 44 px touch area that is the button's own box, for a 32 px high button in a row: 6 px of
+   transparent border above and below the drawn face (the background stops at the border; use the
+   ring with `ring-inset`), and at least 44 px wide. Nothing hangs outside the box, so a label that
+   wraps still shows as the box's own overflow. */
+.hit-44-box { height: 44px; min-width: 44px; justify-content: center; border-block: 6px solid transparent;
+              background-clip: padding-box; border-radius: 6px / 12px; }
+
+@keyframes forgebar { 0% { transform: translateX(-100%); } 100% { transform: translateX(300%); } }
+
+select option { background: var(--color-raised); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* The 3D drawing fills its view at every moment. The renderer sets the canvas to a fixed pixel size and
+   catches up with a new size a frame or more later; until then a grown view had a strip at the edge
+   that showed nothing and took no touch. Stretched for that moment instead, then exact again. */
+.view-canvas canvas { width: 100% !important; height: 100% !important; }
+
+/* A returning visitor: the start screen waits while the last design opens (app/layout.tsx, store init). */
+html.forge-restoring [data-landing] { visibility: hidden; }
+[data-restoring-note] { display: none; }
+html.forge-restoring [data-restoring-note] { display: grid; }
+
+/* a line that has just happened (components/systems/Watch.tsx) */
+@keyframes arrive { from { opacity: 0; transform: translateY(6px); } }

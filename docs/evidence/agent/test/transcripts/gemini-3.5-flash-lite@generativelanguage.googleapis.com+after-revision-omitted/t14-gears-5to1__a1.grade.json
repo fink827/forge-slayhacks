@@ -1,0 +1,171 @@
+{
+ "brief_id": "t14-gears-5to1",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "gear_pair",
+  "max_size_mm": [
+   150,
+   150,
+   150
+  ],
+  "params": {
+   "pinion_teeth": {
+    "min": 18
+   }
+  },
+  "derived": {
+   "Ratio": {
+    "min": 4.99,
+    "max": 5.01
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 7,
+  "found_in_tool_results": 7,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.2 mm",
+    "value": 1.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(18-tooth pinion driving a 90-tooth gear, module 1.2 mm). *",
+    "found": "tool_result"
+   },
+   {
+    "text": "64.800 mm",
+    "value": 64.8,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "maintaining the exact centre distance of 64.800 mm. * **Overall",
+    "found": "tool_result"
+   },
+   {
+    "text": "144.0 mm",
+    "value": 144.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "of 64.800 mm. * **Overall Size (bounding box):** 144.0 mm × 122.4 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "122.4 mm",
+    "value": 122.4,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Overall Size (bounding box):** 144.0 mm × 122.4 mm × 15.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "15.0 mm",
+    "value": 15.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Size (bounding box):** 144.0 mm × 122.4 mm × 15.0 mm (fitting well",
+    "found": "tool_result"
+   },
+   {
+    "text": "150 mm",
+    "value": 150.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm × 122.4 mm × 15.0 mm (fitting well within the 150 mm limit in its",
+    "found": "tool_result"
+   },
+   {
+    "text": "187.13 g",
+    "value": 187.13,
+    "decimals": 2,
+    "unit": "g",
+    "context": "in its longest direction). * **Total Mass:** 187.13 g. *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/J1ox41G9cvgfXKc5wme7yA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "gear_pair",
+  "name": "5_to_1_gear_reduction",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 1.2,
+   "pinion_teeth": 18,
+   "gear_teeth": 90,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 0.0,
+   "face_width": 8.0,
+   "pinion_bore_type": "d_shaft",
+   "pinion_bore": 5.0,
+   "gear_bore_type": "round",
+   "gear_bore": 8.0,
+   "flat_depth": 0.5,
+   "base_plate": true,
+   "plate_thickness": 5.0,
+   "plate_margin": 6.0,
+   "shaft_clearance": 0.2,
+   "gap": 2.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "gear_pair",
+    "measured": "gear_pair",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 150 × 150 × 150 mm (largest first)",
+    "measured": "144.00 × 122.40 × 15.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     144.0,
+     122.4,
+     15.000000100000001
+    ],
+    "limit": [
+     150.0,
+     150.0,
+     150.0
+    ]
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "params.pinion_teeth",
+    "wanted": "≥ 18",
+    "measured": "18",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 18
+   },
+   {
+    "requirement": "derived.Ratio",
+    "wanted": "4.99 ≤ x ≤ 5.01",
+    "measured": "5.0000 : 1",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 5.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

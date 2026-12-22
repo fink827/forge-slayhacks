@@ -1,0 +1,274 @@
+{
+ "id": "h2_inspection_bridge",
+ "kind": "far",
+ "request": "I need a freestanding inspection bridge. The crosspiece is 142 × 46 × 8 mm. Use two solid 28 × 46 mm end blocks, 34 mm tall, with their outer faces flush with the crosspiece ends. Screw down into each block with two M4 screws. Leave the passage open underneath.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 40253,
+ "seconds": 16.1,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Fasteners: Left block screw 1: No standard M4 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Left block screw 2: No standard M4 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Right block screw 1: No standard M4 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Right block screw 2: No standard M4 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Left block screw 1': block_left has no material behind crosspiece.top for the screw to thread into.",
+    "The joint 'Left block screw 2': block_left has no material behind crosspiece.top for the screw to thread into.",
+    "The joint 'Right block screw 1': block_right has no material behind crosspiece.top for the screw to thread into.",
+    "The joint 'Right block screw 2': block_right has no material behind crosspiece.top for the screw to thread into."
+   ],
+   "advice": [
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at crosspiece.top, or put `at` on the face of block_left that touches the clamped part (for a spacer `block_left.top` or `block_left.bottom`), so the screw is where block_left is.",
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at crosspiece.top, or put `at` on the face of block_right that touches the clamped part (for a spacer `block_right.top` or `block_right.bottom`), so the screw is where block_right is."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Crosspiece serves as the ground reference plate.",
+  "Left and right solid end blocks support the bridge, leaving the passage underneath open.",
+  "Each end block is secured with two M4 bolts positioned correctly into block_left and block_right top faces."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (17 pairs checked). 4 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M4×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Inspection bridge",
+  "units": "mm",
+  "ground": "crosspiece",
+  "parts": [
+   {
+    "id": "crosspiece",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Crosspiece",
+    "material": "al6061",
+    "params": {
+     "length": 142.0,
+     "width": 46.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "block_left",
+    "template": "custom",
+    "hardware": null,
+    "name": "Left end block",
+    "material": "al6061",
+    "params": {
+     "base_shape": "box",
+     "length": 28.0,
+     "width": 46.0,
+     "height": 34.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "block_right",
+    "template": "custom",
+    "hardware": null,
+    "name": "Right end block",
+    "material": "al6061",
+    "params": {
+     "base_shape": "box",
+     "length": 28.0,
+     "width": 46.0,
+     "height": 34.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "block_right.length",
+    "to": "block_left.length",
+    "why": "end blocks are identical size"
+   },
+   {
+    "set": "block_right.width",
+    "to": "block_left.width",
+    "why": "end blocks are identical size"
+   },
+   {
+    "set": "block_right.height",
+    "to": "block_left.height",
+    "why": "end blocks are identical size"
+   }
+  ],
+  "mates": [
+   {
+    "a": "crosspiece.bottom",
+    "b": "block_left.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-crosspiece.length / 2 + block_left.length / 2",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left end block under crosspiece"
+   },
+   {
+    "a": "crosspiece.bottom",
+    "b": "block_right.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "crosspiece.length / 2 - block_right.length / 2",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right end block under crosspiece"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "block_left.top",
+    "dx": 0.0,
+    "dy": -10.0,
+    "reverse": false,
+    "through": [
+     "crosspiece"
+    ],
+    "into": "block_left",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M4",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left block screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "block_left.top",
+    "dx": 0.0,
+    "dy": 10.0,
+    "reverse": false,
+    "through": [
+     "crosspiece"
+    ],
+    "into": "block_left",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M4",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left block screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "block_right.top",
+    "dx": 0.0,
+    "dy": -10.0,
+    "reverse": false,
+    "through": [
+     "crosspiece"
+    ],
+    "into": "block_right",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M4",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right block screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "block_right.top",
+    "dx": 0.0,
+    "dy": 10.0,
+    "reverse": false,
+    "through": [
+     "crosspiece"
+    ],
+    "into": "block_right",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M4",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right block screw 2"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

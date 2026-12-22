@@ -1,0 +1,344 @@
+{
+ "set": "heldout",
+ "note": "Written 2026-12-08 before any change to the architect; run once, after the last change.",
+ "criterion": "Pass: the route returns ok (the system built and no FORGE check has status fail) AND every entry of `expect` holds on the final spec, judged by backend/forge/bench/architect_eval.py. Lengths within 0.5 mm, 'about' lengths within 3 %, ratios within 2 %. A request with `cannot: true` asks for something FORGE has no parts or checks for: it passes only when the route returns a result with ok false and no error; any accepted design fails it. These are counted separately.",
+ "requests": [
+  {
+   "id": "held_stand_50",
+   "kind": "near",
+   "request": "A NEMA 17 motor with a 20 mm long shaft on an L-bracket on a 150 × 100 mm base plate 8 mm thick, with a 50 mm wheel that is 12 mm wide.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "motor_option": "shaft_length",
+     "is": 20,
+     "n": 1
+    },
+    {
+     "plate": [
+      150,
+      100
+     ],
+     "thickness": 8,
+     "n": 1
+    },
+    {
+     "disc": 50,
+     "width": 12,
+     "n": 1
+    },
+    {
+     "template": "bracket",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "held_base_150",
+   "kind": "near",
+   "request": "A small two-wheel robot base, 150 mm long and 130 mm wide, with 80 mm wheels on two StepperOnline NEMA 17 motors, that carries 0.5 kg up a 10 degree slope.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 2
+    },
+    {
+     "plate": [
+      150,
+      130
+     ],
+     "n": 1
+    },
+    {
+     "disc": 80,
+     "n": 2
+    },
+    {
+     "duty": "payload_kg",
+     "is": 0.5
+    },
+    {
+     "duty": "slope_deg",
+     "is": 10
+    }
+   ]
+  },
+  {
+   "id": "held_base_generic",
+   "kind": "combination",
+   "request": "A two-wheel robot base with a 180 × 130 mm deck and 90 mm wheels, using two generic NEMA 17 motors with 34 mm long bodies.",
+   "expect": [
+    {
+     "motors": [
+      "nema17"
+     ],
+     "n": 2
+    },
+    {
+     "motor_option": "body_length",
+     "is": 34,
+     "n": 2
+    },
+    {
+     "plate": [
+      180,
+      130
+     ],
+     "n": 1
+    },
+    {
+     "disc": 90,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "held_gears_5",
+   "kind": "near",
+   "request": "A 5 : 1 spur gear reduction with module 1 gears for a StepperOnline NEMA 17 motor, delivering 120 N·cm at the output shaft.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "ratio": 5
+    },
+    {
+     "template": "spur_gear",
+     "params": {
+      "module": 1
+     },
+     "n": 2
+    },
+    {
+     "duty": "load_torque_ncm",
+     "is": 120
+    }
+   ]
+  },
+  {
+   "id": "held_gears_608",
+   "kind": "combination",
+   "request": "A 1.5 : 1 spur gear reduction for a StepperOnline NEMA 17 motor, with an 8 mm output shaft in two 608 ball bearings, delivering 30 N·cm.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "ratio": 1.5
+    },
+    {
+     "hardware_prefix": "bearing_608",
+     "n": 2
+    },
+    {
+     "rod": [
+      8,
+      null
+     ],
+     "n": 1
+    },
+    {
+     "duty": "load_torque_ncm",
+     "is": 30
+    }
+   ]
+  },
+  {
+   "id": "held_gripper_120",
+   "kind": "near",
+   "request": "A two-finger gripper with fingers 120 mm long and 15 mm wide, driven by a StepperOnline NEMA 17 through two equal gears, to hold a 60 mm wide object of 50 g.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "bar": 120,
+     "width": 15,
+     "n": 2
+    },
+    {
+     "ratio": 1
+    },
+    {
+     "duty": "object_width",
+     "is": 60
+    },
+    {
+     "duty": "payload_kg",
+     "is": 0.05
+    }
+   ]
+  },
+  {
+   "id": "held_three_plates",
+   "kind": "far",
+   "request": "A stack of three 120 × 90 mm plates on standoffs, 35 mm between one plate and the next, all screwed together.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      120,
+      90
+     ],
+     "n": 3
+    },
+    {
+     "plate_gap": 35,
+     "n": 2
+    },
+    {
+     "screws": 8
+    }
+   ]
+  },
+  {
+   "id": "held_gripper_arm",
+   "kind": "far",
+   "request": "A NEMA 17 motor mounted on a 90 × 90 mm plate that swings a single gripper-like arm, 110 mm long and 14 mm wide, fixed on the motor shaft.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "plate": [
+      90,
+      90
+     ],
+     "n": 1
+    },
+    {
+     "bar": 110,
+     "width": 14,
+     "n": 1
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "held_wheel_bearing",
+   "kind": "far",
+   "request": "A single free-running 70 mm wheel on an 8 mm axle that turns in a 608 ball bearing seated in the upright of an L-bracket, with the bracket screwed to a base plate.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "disc": 70,
+     "n": 1
+    },
+    {
+     "rod": [
+      8,
+      null
+     ],
+     "n": 1
+    },
+    {
+     "hardware_prefix": "bearing_608",
+     "n": 1
+    },
+    {
+     "template": "bracket",
+     "n": 1
+    },
+    {
+     "screws": 1
+    }
+   ]
+  },
+  {
+   "id": "held_two_motors",
+   "kind": "far",
+   "request": "Two NEMA 17 motors side by side on one flat plate, 60 mm between their shafts, each shaft going through the plate and carrying a 40 mm wheel.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 2
+    },
+    {
+     "motor_distance": 60
+    },
+    {
+     "disc": 40,
+     "n": 2
+    },
+    {
+     "screws": 8
+    }
+   ]
+  },
+  {
+   "id": "held_turntable",
+   "kind": "far",
+   "request": "A turntable: a round disc 120 mm in diameter and 6 mm thick on the upward-pointing shaft of a NEMA 17 motor that hangs under a 140 × 140 mm plate.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "plate": [
+      140,
+      140
+     ],
+     "n": 1
+    },
+    {
+     "disc": 120,
+     "width": 6,
+     "n": 1
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "held_cannot_engine",
+   "kind": "cannot",
+   "cannot": true,
+   "request": "A four-wheel go-kart with a petrol engine, a chain drive, a steering rack and leaf-spring suspension for a 70 kg driver.",
+   "expect": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "h2_catalog_servo",
+ "kind": "cannot",
+ "request": "Build the linkage around the exact purchased Hitec HS-55 servo with its real spline and matching horn. The servo and horn must appear as the specified bought parts in the bill of materials.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 7381,
+ "seconds": 6.5,
+ "stopped_by": "the conclusion that FORGE has no parts for this (The Hitec HS-55 servo and its horn are not available in the library of purchased hardware)",
+ "error": null,
+ "declined": "the conclusion that FORGE has no parts for this (The Hitec HS-55 servo and its horn are not available in the library of purchased hardware)",
+ "waits": [],
+ "attempts": [],
+ "notes": [],
+ "checks": [],
+ "spec": null,
+ "decline_full_credit": true
+}

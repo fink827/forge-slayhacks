@@ -1,0 +1,272 @@
+{
+ "id": "h2_opposed_fences",
+ "kind": "far",
+ "request": "Make a bench guide from a 160 × 94 × 10 mm base and two mirror-facing L brackets. Each bracket has a 32 mm foot, a 38 mm upright, a width of 48 mm and 5 mm stock. Leave a 44 mm clear channel between the two upright faces facing the channel. Bolt each foot to the base with two M3 screws.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 12505,
+ "seconds": 4.2,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Base plate sized to 160x94x10 mm.",
+  "Two brackets with 32 mm foot, 38 mm upright, 48 mm width, 5 mm thickness.",
+  "Placed to create a 44 mm clear channel between the inner faces.",
+  "Each bracket fastened with two M3 screws into the base."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (17 pairs checked). 4 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M3×12. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Bench guide",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base plate",
+    "material": "petg",
+    "params": {
+     "length": 160.0,
+     "width": 94.0,
+     "thickness": 10.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket_left",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Left bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 32.0,
+     "upright_height": 38.0,
+     "width": 48.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket_right",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Right bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 32.0,
+     "upright_height": 38.0,
+     "width": 48.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket_right.base_length",
+    "to": "bracket_left.base_length",
+    "why": "symmetric brackets"
+   },
+   {
+    "set": "bracket_right.upright_height",
+    "to": "bracket_left.upright_height",
+    "why": "symmetric brackets"
+   },
+   {
+    "set": "bracket_right.width",
+    "to": "bracket_left.width",
+    "why": "symmetric brackets"
+   },
+   {
+    "set": "bracket_right.thickness",
+    "to": "bracket_left.thickness",
+    "why": "symmetric brackets"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket_left.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-22",
+    "dy": "0",
+    "angle": 0.0,
+    "title": "Left bracket on the base"
+   },
+   {
+    "a": "base.top",
+    "b": "bracket_right.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "22",
+    "dy": "0",
+    "angle": 180.0,
+    "title": "Right bracket on the base, facing inward"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "bracket_left.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_left"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_left.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_left"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left bracket screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_right.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_right"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_right.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_right"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right bracket screw 2"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

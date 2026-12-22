@@ -1,0 +1,3165 @@
+[
+ {
+  "run": 0,
+  "code": "the code before this work",
+  "passed": 2,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_arm_90",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 32791,
+    "seconds": 75.4,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "arm: D-flat depth must be less than the bore radius. (set by a link: arm.bore_diameter = motor.shaft_diameter; arm.flat_depth = motor.shaft_flat_across)"
+      ],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 2.63 mm³"
+      ],
+      "parts": 3
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 1.75 mm³"
+      ],
+      "parts": 3
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 0.44 mm³"
+      ],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 11900,
+    "seconds": 81.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 32521,
+    "seconds": 31.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "List should have at least 1 item after validation, not 0"
+      ],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "List should have at least 1 item after validation, not 0"
+      ],
+      "parts": 4
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "List should have at least 1 item after validation, not 0"
+      ],
+      "parts": 4
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 11 pairs of parts overlap: motor/Motor and piston by 72204.63 mm³; base and piston by 32079.12 mm³; wheel and piston by 23523.13 mm³",
+       "Ground contact: base reaches 2.50 mm below the ground the wheels stand on; motor reaches 16.50 mm below the ground the wheels stand on; piston reaches 32.50 mm below the ground the wheels stand on."
+      ],
+      "parts": 5
+     }
+    ]
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": false,
+    "missed": [
+     "the route returned no result"
+    ],
+    "error": "Google Gemini had a server error (503); try again shortly.",
+    "tokens": null,
+    "seconds": 190.7,
+    "attempts": [
+     {
+      "type": "attempt",
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 13 pairs of parts overlap: gear and shaft by 791.68 mm³; gear and spacer_1 by 755.95 mm³; gear and spacer_4 by 755.95 mm³"
+      ],
+      "parts": 12
+     },
+     {
+      "type": "attempt",
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and shaft by 791.68 mm³; gear and spacer_1 by 765.76 mm³; gear and spacer_4 by 765.76 mm³"
+      ],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 88242,
+    "seconds": 266.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Way open: Turning gear_a to 35° is blocked: at 8.75° spacer_4 and finger_a overlap by 107.38 mm³; at 17.5° spacer_1 and finger_b overlap by 49.43 mm³; at 17.5° spacer_4 and finger_a overlap by 484.96 mm³. Not checked: the positions between the ones listed; the fingers bending under the grip; what the two screws and the printed flat carry; the grip on anything but two parallel faces; how the motor is driven and whether it loses steps; any stop at the ends of travel."
+      ],
+      "parts": 14
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Way open: Turning gear_a to 35° is blocked: at 8.75° spacer_4 and finger_a overlap by 61.87 mm³; at 17.5° spacer_1 and finger_b overlap by 254.50 mm³; at 17.5° spacer_4 and finger_a overlap by 22.41 mm³. Not checked: the positions between the ones listed; the fingers bending under the grip; what the two screws and the printed flat carry; the grip on anything but two parallel faces; how the motor is driven and whether it loses steps; any stop at the ends of travel."
+      ],
+      "parts": 14
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Way open: Turning gear_a to 35° is blocked: at 17.5° spacer_1 and finger_b overlap by 263.48 mm³; at 17.5° screw_10 and finger_b overlap by 30.25 mm³; at 26.25° spacer_1 and finger_b overlap by 319.05 mm³. Not checked: the positions between the ones listed; the fingers bending under the grip; what the two screws and the printed flat carry; the grip on anything but two parallel faces; how the motor is driven and whether it loses steps; any stop at the ends of travel."
+      ],
+      "parts": 14
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Way open: Turning gear_a to 35° is blocked: at 17.5° spacer_1 and finger_b overlap by 2.25 mm³; at 26.25° spacer_1 and finger_b overlap by 437.43 mm³; at 26.25° screw_10 and finger_b overlap by 34.87 mm³. Not checked: the positions between the ones listed; the fingers bending under the grip; what the two screws and the printed flat carry; the grip on anything but two parallel faces; how the motor is driven and whether it loses steps; any stop at the ends of travel."
+      ],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 35417,
+    "seconds": 93.4,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left support screw 1' needs a screw size (M2 … M12).",
+       "The joint 'Left support screw 2' needs a screw size (M2 … M12).",
+       "The joint 'Right support screw 1' needs a screw size (M2 … M12).",
+       "The joint 'Right support screw 2' needs a screw size (M2 … M12)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left support screw 1': support_left has no material around the screw's axis.",
+       "The joint 'Left support screw 2': support_left has no material around the screw's axis.",
+       "The joint 'Right support screw 1': support_right has no material around the screw's axis.",
+       "The joint 'Right support screw 2': support_right has no material around the screw's axis."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left support screw 1': support_left has no material around the screw's axis.",
+       "The joint 'Left support screw 2': support_left has no material around the screw's axis.",
+       "The joint 'Right support screw 1': support_right has no material around the screw's axis.",
+       "The joint 'Right support screw 2': support_right has no material around the screw's axis."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left support screw 1': base has no material behind support_left.corner_1 for the screw to thread into.",
+       "The joint 'Left support screw 2': base has no material behind support_left.corner_2 for the screw to thread into.",
+       "The joint 'Right support screw 1': base has no material behind support_right.corner_3 for the screw to thread into.",
+       "The joint 'Right support screw 2': base has no material behind support_right.corner_4 for the screw to thread into."
+      ],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_stand_80",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 46798,
+    "seconds": 105.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "parts": 4
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "parts": 4
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2797.18 mm³"
+      ],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 42019,
+    "seconds": 83.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Top screw 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Top screw 3': standoff_3 has no material behind top_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Top screw 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Top screw 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "parts": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "run": 1,
+  "code": "first version",
+  "passed": 6,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 56236,
+    "seconds": 140.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 4 pairs of parts overlap: arm and screw_1 by 63.16 mm³; arm and screw_4 by 63.16 mm³; arm and screw_2 by 25.25 mm³"
+      ],
+      "advice": [
+       "arm and screw_1 overlap by 63.2 mm³: screw_1 is the screw of the joint 'Motor mounting screw 1'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head.",
+       "arm and screw_4 overlap by 63.2 mm³: screw_4 is the screw of the joint 'Motor mounting screw 4'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head.",
+       "arm and screw_2 overlap by 25.2 mm³: screw_2 is the screw of the joint 'Motor mounting screw 2'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head.",
+       "arm and screw_3 overlap by 25.2 mm³: screw_3 is the screw of the joint 'Motor mounting screw 3'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Arm passing through the motor shaft': arm has no material on the axis of motor.shaft."
+      ],
+      "advice": [
+       "The axis of motor.shaft does not meet arm: take arm out of `through`, or move one of them."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "Field required"
+      ],
+      "advice": [],
+      "parts": 3
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 4 pairs of parts overlap: arm and screw_1 by 18.35 mm³; arm and screw_2 by 18.35 mm³; arm and screw_3 by 18.35 mm³"
+      ],
+      "advice": [
+       "arm and screw_1 overlap by 18.3 mm³: screw_1 is the screw of the joint 'Motor mounting screw 1'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head.",
+       "arm and screw_2 overlap by 18.3 mm³: screw_2 is the screw of the joint 'Motor mounting screw 2'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head.",
+       "arm and screw_3 overlap by 18.3 mm³: screw_3 is the screw of the joint 'Motor mounting screw 3'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head.",
+       "arm and screw_4 overlap by 18.3 mm³: screw_4 is the screw of the joint 'Motor mounting screw 4'. Move that joint across its face (`dx`, `dy`), or move arm out of the way of the screw and its head."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 5,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 11952,
+    "seconds": 39.4,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 6809,
+    "seconds": 31.0,
+    "attempts": []
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 86885,
+    "seconds": 160.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "pinion: 16 teeth will undercut at 20° pressure angle (minimum ≈ 18) — not supported without profile shift. (set by a link: pinion.bore_diameter = motor.shaft_diameter)"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 8 pairs of parts overlap: back and gear by 3760.76 mm³; gear and spacer_1 by 699.50 mm³; gear and spacer_4 by 699.50 mm³",
+       "Gear mesh: The gears do not mesh: only 4.5 mm of the two tooth faces lie beside each other."
+      ],
+      "advice": [
+       "back and gear overlap by 3760.8 mm³: move gear 1.5 mm toward +z: add +1.5 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + 6': change a size it reads, or the expression).",
+       "gear and spacer_1 overlap by 699.5 mm³: if spacer_1 is meant to go through or sit in gear, add the joint {\"kind\": \"pass\", \"at\": \"spacer_1.axis\", \"through\": [\"gear\"]}.",
+       "gear and spacer_4 overlap by 699.5 mm³: if spacer_4 is meant to go through or sit in gear, add the joint {\"kind\": \"pass\", \"at\": \"spacer_4.axis\", \"through\": [\"gear\"]}.",
+       "gear and bearing_back overlap by 90.7 mm³: if bearing_back is meant to go through or sit in gear, add the joint {\"kind\": \"pass\", \"at\": \"bearing_back.outer\", \"through\": [\"gear\"]} (with \"clearance\": 0, \"depth\" and \"opening\" for a bearing's seat); or move gear 1.5 mm toward +z: add +1.5 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + 6': change a size it reads, or the expression).",
+       "gear and screw_5 overlap by 69.7 mm³: screw_5 is the screw of the joint 'Spacer 1 back bolt'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head.",
+       "gear and screw_11 overlap by 69.7 mm³: screw_11 is the screw of the joint 'Spacer 4 back bolt'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head.",
+       "gear and screw_1 overlap by 13.5 mm³: screw_1 is the screw of the joint 'Motor bolt 1'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head.",
+       "gear and screw_4 overlap by 13.5 mm³: screw_4 is the screw of the joint 'Motor bolt 4'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 8 pairs of parts overlap: gear and spacer_1 by 738.77 mm³; gear and spacer_4 by 738.77 mm³; gear and screw_11 by 62.77 mm³",
+       "Gear mesh: The gears do not mesh: the axes are 77.621 mm apart; these teeth need 75.000 mm."
+      ],
+      "advice": [
+       "gear and spacer_1 overlap by 738.8 mm³: if spacer_1 is meant to go through or sit in gear, add the joint {\"kind\": \"pass\", \"at\": \"spacer_1.axis\", \"through\": [\"gear\"]}.",
+       "gear and spacer_4 overlap by 738.8 mm³: if spacer_4 is meant to go through or sit in gear, add the joint {\"kind\": \"pass\", \"at\": \"spacer_4.axis\", \"through\": [\"gear\"]}.",
+       "gear and screw_5 overlap by 62.8 mm³: screw_5 is the screw of the joint 'Spacer 1 back bolt'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head.",
+       "gear and screw_11 overlap by 62.8 mm³: screw_11 is the screw of the joint 'Spacer 4 back bolt'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head.",
+       "spacer_2 and screw_2 overlap by 52.2 mm³: screw_2 is the screw of the joint 'Motor bolt 2'. Move that joint across its face (`dx`, `dy`), or move spacer_2 out of the way of the screw and its head.",
+       "motor and screw_7 overlap by 49.1 mm³: screw_7 is the screw of the joint 'Spacer 2 back bolt'. Move that joint across its face (`dx`, `dy`), or move motor out of the way of the screw and its head.",
+       "screw_2 and screw_7 overlap by 36.0 mm³: screw_2 is the screw of the joint 'Motor bolt 2'. Its neighbour screw_7 is the screw of 'Spacer 2 back bolt': move one joint.",
+       "gear and screw_4 overlap by 25.2 mm³: screw_4 is the screw of the joint 'Motor bolt 4'. Move that joint across its face (`dx`, `dy`), or move gear out of the way of the screw and its head."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Motor bolt 2': back has no material around the screw's axis.",
+       "The joint 'Motor bolt 3': back has no material around the screw's axis."
+      ],
+      "advice": [
+       "back is not under the screw's head: it must lie on the +z side of the joint's `at`. Use an interface whose z points into back, or set `reverse`, or make back reach that far."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Motor bolt 2': back has no material around the screw's axis.",
+       "The joint 'Motor bolt 3': back has no material around the screw's axis."
+      ],
+      "advice": [
+       "back is not under the screw's head: it must lie on the +z side of the joint's `at`. Use an interface whose z points into back, or set `reverse`, or make back reach that far."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Motor bolt 2': back has no material around the screw's axis.",
+       "The joint 'Motor bolt 3': back has no material around the screw's axis."
+      ],
+      "advice": [
+       "back is not under the screw's head: it must lie on the +z side of the joint's `at`. Use an interface whose z points into back, or set `reverse`, or make back reach that far."
+      ],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 14337,
+    "seconds": 72.5,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 54462,
+    "seconds": 137.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The link for left_support.width reads bearing_608.outer_diameter, which doesn't exist.",
+       "The link for left_support.upright_height reads bearing_608.outer_diameter, which doesn't exist."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 5 pairs of parts overlap: left_support and bearing_left by 507.32 mm³; shaft and screw_1 by 56.14 mm³; shaft and screw_3 by 56.14 mm³"
+      ],
+      "advice": [
+       "left_support and bearing_left overlap by 507.3 mm³: move bearing_left 22.5 mm toward +z: make left_support.upright_height 45.0 mm larger (bearing_left sits at its mid-height).",
+       "shaft and screw_3 overlap by 56.1 mm³: screw_3 is the screw of the joint 'Right support screw 1'. Move that joint across its face (`dx`, `dy`), or move shaft out of the way of the screw and its head.",
+       "shaft and screw_1 overlap by 56.1 mm³: screw_1 is the screw of the joint 'Left support screw 1'. Move that joint across its face (`dx`, `dy`), or move shaft out of the way of the screw and its head.",
+       "right_support and bearing_right overlap by 48.8 mm³: move bearing_right 22.5 mm toward +z: make right_support.upright_height 45.0 mm larger (bearing_right sits at its mid-height).",
+       "bearing_right and screw_3 overlap by 11.6 mm³: screw_3 is the screw of the joint 'Right support screw 1'. Move that joint across its face (`dx`, `dy`), or move bearing_right out of the way of the screw and its head."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: left_support and bearing_left by 512.47 mm³; right_support and bearing_right by 36.63 mm³"
+      ],
+      "advice": [
+       "left_support and bearing_left overlap by 512.5 mm³: move bearing_left 31.5 mm toward +z: make left_support.upright_height 63.0 mm larger (bearing_left sits at its mid-height).",
+       "right_support and bearing_right overlap by 36.6 mm³: move bearing_right 31.5 mm toward +z: make right_support.upright_height 63.0 mm larger (bearing_right sits at its mid-height)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_stand_80",
+    "pass": false,
+    "missed": [
+     "0 of 1 motors have body_length 60"
+    ],
+    "error": null,
+    "tokens": 23023,
+    "seconds": 64.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 39165,
+    "seconds": 142.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw standoff 1' needs a screw size (M2 … M12).",
+       "The joint 'Bottom screw standoff 2' needs a screw size (M2 … M12).",
+       "The joint 'Bottom screw standoff 3' needs a screw size (M2 … M12).",
+       "The joint 'Bottom screw standoff 4' needs a screw size (M2 … M12).",
+       "The joint 'Top screw standoff 1' needs a screw size (M2 … M12).",
+       "The joint 'Top screw standoff 2' needs a screw size (M2 … M12).",
+       "The joint 'Top screw standoff 3' needs a screw size (M2 … M12).",
+       "The joint 'Top screw standoff 4' needs a screw size (M2 … M12)."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw standoff 1': standoff_1 has no material behind bottom_plate.corner_1 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 2': standoff_2 has no material behind bottom_plate.corner_2 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 3': standoff_3 has no material behind bottom_plate.corner_3 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 4': standoff_4 has no material behind bottom_plate.corner_4 for the screw to thread into.",
+       "The joint 'Top screw standoff 1': standoff_1 has no material behind top_plate.corner_1 for the screw to thread into.",
+       "The joint 'Top screw standoff 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw standoff 3': standoff_3 has no material behind top_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw standoff 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of bottom_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_3 and runs against its z, and standoff_3 is not there. Put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_4 and runs against its z, and standoff_4 is not there. Put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "run": 2,
+  "code": "second",
+  "passed": 4,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 10092,
+    "seconds": 9.8,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": false,
+    "missed": [
+     "the route returned no result"
+    ],
+    "error": "Google Gemini had a server error (503); try again shortly.",
+    "tokens": null,
+    "seconds": 59.0,
+    "attempts": []
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 6917,
+    "seconds": 6.9,
+    "attempts": []
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": false,
+    "missed": [
+     "the route returned no result"
+    ],
+    "error": "Google Gemini had a server error (503); try again shortly.",
+    "tokens": null,
+    "seconds": 55.5,
+    "attempts": []
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 15793,
+    "seconds": 62.6,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 77298,
+    "seconds": 70.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left bearing seat': a seat 7 mm deep leaves no lip in support_left, which is 6.76393 mm thick there.",
+       "The joint 'Right bearing seat': a seat 7 mm deep leaves no lip in support_right, which is 6.76393 mm thick there."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 247.03 mm³; support_right and bearing_right by 247.03 mm³"
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 247.0 mm³: move bearing_left 22.5 mm toward +z: make support_left.upright_height 45.0 mm larger (bearing_left sits at its mid-height).",
+       "support_right and bearing_right overlap by 247.0 mm³: move bearing_right 22.5 mm toward +z: make support_right.upright_height 45.0 mm larger (bearing_right sits at its mid-height)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 338.16 mm³; support_right and bearing_right by 338.16 mm³"
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 338.2 mm³: move bearing_left 44.5 mm toward +z: make support_left.upright_height 89.0 mm larger (bearing_left sits at its mid-height).",
+       "support_right and bearing_right overlap by 338.2 mm³: move bearing_right 44.5 mm toward +z: make support_right.upright_height 89.0 mm larger (bearing_right sits at its mid-height)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 507.24 mm³; support_right and bearing_right by 507.24 mm³"
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 507.2 mm³: move bearing_left 88.0 mm toward +z: make support_left.upright_height 176.0 mm larger (bearing_left sits at its mid-height).",
+       "support_right and bearing_right overlap by 507.2 mm³: move bearing_right 88.0 mm toward +z: make support_right.upright_height 176.0 mm larger (bearing_right sits at its mid-height)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 84.54 mm³; support_right and bearing_right by 84.54 mm³"
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 84.5 mm³: move bearing_left 27.5 mm toward +z: make support_left.upright_height 55.0 mm larger (bearing_left sits at its mid-height).",
+       "support_right and bearing_right overlap by 84.5 mm³: move bearing_right 27.5 mm toward +z: make support_right.upright_height 55.0 mm larger (bearing_right sits at its mid-height)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 338.16 mm³; support_right and bearing_right by 338.16 mm³"
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 338.2 mm³: move bearing_left 29.5 mm toward +z: make support_left.upright_height 59.0 mm larger (bearing_left sits at its mid-height).",
+       "support_right and bearing_right overlap by 338.2 mm³: move bearing_right 29.5 mm toward +z: make support_right.upright_height 59.0 mm larger (bearing_right sits at its mid-height)."
+      ],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_stand_80",
+    "pass": false,
+    "missed": [
+     "0 of 1 motors have body_length 60"
+    ],
+    "error": null,
+    "tokens": 23124,
+    "seconds": 125.6,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 26348,
+    "seconds": 25.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw 1': standoff_1 has no material behind bottom_plate.corner_1 for the screw to thread into.",
+       "The joint 'Bottom screw 2': standoff_2 has no material behind bottom_plate.corner_2 for the screw to thread into.",
+       "The joint 'Bottom screw 3': standoff_3 has no material behind bottom_plate.corner_3 for the screw to thread into.",
+       "The joint 'Bottom screw 4': standoff_4 has no material behind bottom_plate.corner_4 for the screw to thread into.",
+       "The joint 'Top screw 1': standoff_1 has no material behind top_plate.corner_1 for the screw to thread into.",
+       "The joint 'Top screw 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw 3': standoff_3 has no material behind top_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of bottom_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_3 and runs against its z, and standoff_3 is not there. Put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_4 and runs against its z, and standoff_4 is not there. Put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "run": 3,
+  "code": "third",
+  "passed": 6,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 10056,
+    "seconds": 4.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 12055,
+    "seconds": 20.4,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 6923,
+    "seconds": 1.5,
+    "attempts": []
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 96447,
+    "seconds": 213.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "pinion: 16 teeth will undercut at 20° pressure angle (minimum ≈ 18) — not supported without profile shift. (set by a link: pinion.bore_diameter = motor.shaft_diameter; pinion.hub_length = (spacer_1.height - pinion.face_width) / 2 - 0.5; pinion.flat_depth = motor.shaft_diameter - motor.shaft_flat_across)"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and spacer_1 by 139.22 mm³; gear and spacer_4 by 139.22 mm³; gear and screw_11 by 2.56 mm³"
+      ],
+      "advice": [
+       "gear and spacer_4 overlap by 139.2 mm³: move spacer_4 22.5 mm toward +x: add +22.5 to `dx` of the mate back.top → spacer_4.bottom (now '1 * (back.length / 2 - 8)': change a size it reads, or the expression); or move spacer_4 25.0 mm toward −y: add -25.0 to `dy` of the mate back.top → spacer_4.bottom (now '-1 * (back.width / 2 - 8)': change a size it reads, or the expression); or move spacer_4 109.0 mm toward +y: add +109.0 to `dy` of the mate back.top → spacer_4.bottom (now '-1 * (back.width / 2 - 8)': change a size it reads, or the expression).",
+       "gear and spacer_1 overlap by 139.2 mm³: move spacer_1 22.5 mm toward +x: add +22.5 to `dx` of the mate back.top → spacer_1.bottom (now '1 * (back.length / 2 - 8)': change a size it reads, or the expression); or move spacer_1 25.0 mm toward +y: add +25.0 to `dy` of the mate back.top → spacer_1.bottom (now '1 * (back.width / 2 - 8)': change a size it reads, or the expression); or move spacer_1 109.0 mm toward −y: add -109.0 to `dy` of the mate back.top → spacer_1.bottom (now '1 * (back.width / 2 - 8)': change a size it reads, or the expression).",
+       "gear and screw_11 overlap by 2.6 mm³: screw_11 is the screw of the joint 'Spacer 4, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + (spacer_1.height - gear.face_width) / 2': change a size it reads, or the expression); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 2.6 mm³: screw_12 is the screw of the joint 'Spacer 4, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + (spacer_1.height - gear.face_width) / 2': change a size it reads, or the expression); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_6 overlap by 2.6 mm³: screw_6 is the screw of the joint 'Spacer 1, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + (spacer_1.height - gear.face_width) / 2': change a size it reads, or the expression); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_5 overlap by 2.6 mm³: screw_5 is the screw of the joint 'Spacer 1, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + (spacer_1.height - gear.face_width) / 2': change a size it reads, or the expression); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Spacer 1, screw from the back': back has no material around the screw's axis.",
+       "The joint 'Spacer 1, screw from the front': front has no material around the screw's axis.",
+       "The joint 'Spacer 4, screw from the back': back has no material around the screw's axis.",
+       "The joint 'Spacer 4, screw from the front': front has no material around the screw's axis."
+      ],
+      "advice": [
+       "back is not where the screw's head should sit. At a motor's hole: back does not cover the whole motor face, so make back larger or move the motor further in from its edge. Elsewhere: back must lie on the +z side of the joint's `at`; use another interface or set `reverse`.",
+       "front is not where the screw's head should sit. At a motor's hole: front does not cover the whole motor face, so make front larger or move the motor further in from its edge. Elsewhere: front must lie on the +z side of the joint's `at`; use another interface or set `reverse`."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Spacer 1, screw from the back': back has no material around the screw's axis.",
+       "The joint 'Spacer 1, screw from the front': front has no material around the screw's axis.",
+       "The joint 'Spacer 4, screw from the back': back has no material around the screw's axis.",
+       "The joint 'Spacer 4, screw from the front': front has no material around the screw's axis."
+      ],
+      "advice": [
+       "back is not where the screw's head should sit. At a motor's hole: back does not cover the whole motor face, so make back larger or move the motor further in from its edge. Elsewhere: back must lie on the +z side of the joint's `at`; use another interface or set `reverse`.",
+       "front is not where the screw's head should sit. At a motor's hole: front does not cover the whole motor face, so make front larger or move the motor further in from its edge. Elsewhere: front must lie on the +z side of the joint's `at`; use another interface or set `reverse`."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Spacer 1, screw from the back': back has no material around the screw's axis.",
+       "The joint 'Spacer 1, screw from the front': front has no material around the screw's axis.",
+       "The joint 'Spacer 4, screw from the back': back has no material around the screw's axis.",
+       "The joint 'Spacer 4, screw from the front': front has no material around the screw's axis."
+      ],
+      "advice": [
+       "back is not where the screw's head should sit. At a motor's hole: back does not cover the whole motor face, so make back larger or move the motor further in from its edge. Elsewhere: back must lie on the +z side of the joint's `at`; use another interface or set `reverse`.",
+       "front is not where the screw's head should sit. At a motor's hole: front does not cover the whole motor face, so make front larger or move the motor further in from its edge. Elsewhere: front must lie on the +z side of the joint's `at`; use another interface or set `reverse`."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 5 pairs of parts overlap: gear and spacer_1 by 475.92 mm³; gear and spacer_4 by 475.92 mm³; gear and bearing_front by 55.13 mm³"
+      ],
+      "advice": [
+       "gear and spacer_4 overlap by 475.9 mm³: move spacer_4 17.0 mm toward −y: add -17.0 to `dy` of the mate back.top → spacer_4.bottom (now '-50': change a size it reads, or the expression); or move spacer_4 44.5 mm toward +x: add +44.5 to `dx` of the mate back.top → spacer_4.bottom (now '50': change a size it reads, or the expression); or move spacer_4 89.5 mm toward −x: add -89.5 to `dx` of the mate back.top → spacer_4.bottom (now '50': change a size it reads, or the expression).",
+       "gear and spacer_1 overlap by 475.9 mm³: move spacer_1 17.0 mm toward +y: add +17.0 to `dy` of the mate back.top → spacer_1.bottom (now '50': change a size it reads, or the expression); or move spacer_1 44.5 mm toward +x: add +44.5 to `dx` of the mate back.top → spacer_1.bottom (now '50': change a size it reads, or the expression); or move spacer_1 89.5 mm toward −x: add -89.5 to `dx` of the mate back.top → spacer_1.bottom (now '50': change a size it reads, or the expression).",
+       "gear and bearing_front overlap by 55.1 mm³: move gear 2.8 mm toward −z: add -2.8 to `offset` of the mate shaft.axis → gear.bore (now 'back.height + (spacer_1.height - gear.face_width) / 2 + 2': change a size it reads, or the expression).",
+       "gear and screw_6 overlap by 20.9 mm³: screw_6 is the screw of the joint 'Spacer 1, screw from the front'. To clear the screw and its head: move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 20.9 mm³: screw_12 is the screw of the joint 'Spacer 4, screw from the front'. To clear the screw and its head: move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 14429,
+    "seconds": 107.5,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 55098,
+    "seconds": 28.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left bearing seat': a seat 7 mm deep leaves no lip in support_left, which is 6.76393 mm thick there.",
+       "The joint 'Right bearing seat': a seat 7 mm deep leaves no lip in support_right, which is 6.76393 mm thick there."
+      ],
+      "advice": [
+       "Make support_left thicker than the seat is deep, or the seat's `depth` at most 5.76393.",
+       "Make support_right thicker than the seat is deep, or the seat's `depth` at most 5.76393."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 446.44 mm³; support_right and bearing_right by 446.44 mm³"
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 446.4 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 9 and \"reverse\": true (that leaves a 31.0 mm lip).",
+       "support_left and bearing_left overlap by 446.4 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 9 and \"reverse\": true (that leaves a 31.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 4 pairs of parts overlap: support_left and bearing_left by 54.50 mm³; support_right and bearing_right by 54.50 mm³; bearing_left and screw_1 by 27.23 mm³"
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 54.5 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 17 and \"reverse\": true (that leaves a 23.0 mm lip).",
+       "support_left and bearing_left overlap by 54.5 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 17 and \"reverse\": true (that leaves a 23.0 mm lip).",
+       "bearing_left and screw_1 overlap by 27.2 mm³: screw_1 is the screw of the joint 'Left support screw 1'. To clear the screw and its head: move bearing_left 5.0 mm toward +z: make support_left.upright_height 10.0 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "bearing_right and screw_3 overlap by 27.2 mm³: screw_3 is the screw of the joint 'Right support screw 1'. To clear the screw and its head: move bearing_right 5.0 mm toward +z: make support_right.upright_height 10.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 21727,
+    "seconds": 47.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": false,
+    "missed": [
+     "the route returned no result"
+    ],
+    "error": "Google Gemini had a server error (503); try again shortly.",
+    "tokens": null,
+    "seconds": 165.4,
+    "attempts": [
+     {
+      "type": "attempt",
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw standoff 1': standoff_1 has no material behind bottom_plate.corner_1 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 2': standoff_2 has no material behind bottom_plate.corner_2 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 3': standoff_3 has no material behind bottom_plate.corner_3 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 4': standoff_4 has no material behind bottom_plate.corner_4 for the screw to thread into.",
+       "The joint 'Top screw standoff 1': standoff_1 has no material behind top_plate.corner_1 for the screw to thread into.",
+       "The joint 'Top screw standoff 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw standoff 3': standoff_3 has no material behind top_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw standoff 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of bottom_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_3 and runs against its z, and standoff_3 is not there. Put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_4 and runs against its z, and standoff_4 is not there. Put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "run": 4,
+  "code": "fourth",
+  "passed": 6,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 10085,
+    "seconds": 4.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 12061,
+    "seconds": 75.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 6931,
+    "seconds": 0.9,
+    "attempts": []
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 92530,
+    "seconds": 255.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and spacer_1 by 608.68 mm³; gear and spacer_4 by 608.68 mm³; gear and screw_11 by 6.97 mm³"
+      ],
+      "advice": [
+       "gear and spacer_4 overlap by 608.7 mm³: move spacer_4 24.5 mm toward −y: make back.width 138.9 (now 90); its mate's offset '-1 * (back.width / 2 - 8)' follows; or move spacer_4 33.2 mm toward +x: make back.length 196.4 (now 130); its mate's offset '1 * (back.length / 2 - 8)' follows; or move spacer_4 89.7 mm toward −x: add -89.7 to `dx` of the mate back.top → spacer_4.bottom (now 1 * (back.length / 2 - 8)).",
+       "gear and spacer_1 overlap by 608.7 mm³: move spacer_1 24.5 mm toward +y: make back.width 138.9 (now 90); its mate's offset '1 * (back.width / 2 - 8)' follows; or move spacer_1 33.2 mm toward +x: make back.length 196.4 (now 130); its mate's offset '1 * (back.length / 2 - 8)' follows; or move spacer_1 89.7 mm toward −x: add -89.7 to `dx` of the mate back.top → spacer_1.bottom (now 1 * (back.length / 2 - 8)).",
+       "gear and screw_5 overlap by 7.0 mm³: screw_5 is the screw of the joint 'Spacer 1 bottom bolt'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_6 overlap by 7.0 mm³: screw_6 is the screw of the joint 'Spacer 1 top bolt'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_11 overlap by 7.0 mm³: screw_11 is the screw of the joint 'Spacer 4 bottom bolt'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 7.0 mm³: screw_12 is the screw of the joint 'Spacer 4 top bolt'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and bearing_front by 55.13 mm³"
+      ],
+      "advice": [
+       "gear and bearing_front overlap by 55.1 mm³: move gear 2.8 mm toward −z: add -2.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2 + 2.0)."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and shaft by 25.32 mm³"
+      ],
+      "advice": [
+       "gear and shaft overlap by 25.3 mm³: they share an axis (shaft.axis Ø5, gear.bore Ø5). Either the bore is smaller than the shaft, a flat in the bore has no flat on the shaft there (flat_depth, bore_type), or a collar or another feature of one reaches into the other along the axis."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The mate bearing_back.bore → shaft.axis names shaft.axis, but there is no part 'shaft' (the parts are: back, front, motor, pinion, gear, bearing_back, bearing_front, spacer_1, spacer_2, spacer_3, spacer_4).",
+       "The mate shaft.axis → gear.bore names shaft.axis, but there is no part 'shaft' (the parts are: back, front, motor, pinion, gear, bearing_back, bearing_front, spacer_1, spacer_2, spacer_3, spacer_4).",
+       "Nothing places gear: no mate names it. A joint does not place a part. Add one mate from an interface of a part that is already placed to an interface of gear."
+      ],
+      "advice": [],
+      "parts": 11
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "gear: D-flat depth must be ≥ 0.1 mm",
+       "gear: Hub length must be ≥ 0.5 mm"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and bearing_front by 127.23 mm³"
+      ],
+      "advice": [
+       "gear and bearing_front overlap by 127.2 mm³: move gear 2.5 mm toward −z: add -2.5 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2)."
+      ],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 14398,
+    "seconds": 55.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 79959,
+    "seconds": 269.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bearing seat in left upright': a seat 7 mm deep leaves no lip in upright_left, which is 4.17157 mm thick there.",
+       "The joint 'Bearing seat in right upright': a seat 7 mm deep leaves no lip in upright_right, which is 4.17157 mm thick there."
+      ],
+      "advice": [
+       "Make upright_left thicker than the seat is deep, or the seat's `depth` at most 3.17157.",
+       "Make upright_right thicker than the seat is deep, or the seat's `depth` at most 3.17157."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Mates: 1 of 6 mates don't hold: Shaft through right bearing (the two interfaces are 42.000 mm apart and 180.000° out of line: the parts were placed by other mates and don't meet here. Ø8.000 in Ø8.000: 0.000 mm diametral clearance, axes 0.0000 mm apart, 0.0000° out of parallel)",
+       "Interference between parts: 3 pairs of parts overlap: upright_left and bearing_left by 65.97 mm³; bearing_right and screw_3 by 18.56 mm³; upright_right and bearing_right by 10.41 mm³"
+      ],
+      "advice": [
+       "The mate bearing_right.bore → shaft.axis does not hold because shaft is already placed by bearing_left.bore → shaft.axis. Delete one of the two: one mate per part is enough.",
+       "upright_left and bearing_left overlap by 66.0 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 7 and \"reverse\": false (that leaves a 4.0 mm lip).",
+       "bearing_right and screw_3 overlap by 18.6 mm³: screw_3 is the screw of the joint 'Right upright screw 1'. To clear the screw and its head: move bearing_right 4.0 mm toward +z: make upright_right.upright_height 8.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "upright_right and bearing_right overlap by 10.4 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 3 and \"reverse\": false (that leaves a 8.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: upright_left and bearing_left by 169.08 mm³; bearing_right and screw_3 by 5.73 mm³"
+      ],
+      "advice": [
+       "upright_left and bearing_left overlap by 169.1 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 7 and \"reverse\": false (that leaves a 1.2 mm lip).",
+       "bearing_right and screw_3 overlap by 5.7 mm³: screw_3 is the screw of the joint 'Right upright screw 1'. To clear the screw and its head: move bearing_right 2.0 mm toward +z: make upright_right.upright_height 4.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Mates: 1 of 6 mates don't hold: Shaft through right bearing (the two interfaces are 41.000 mm apart and 180.000° out of line: the parts were placed by other mates and don't meet here. Ø8.000 in Ø8.000: 0.000 mm diametral clearance, axes 0.0000 mm apart, 0.0000° out of parallel)",
+       "Interference between parts: 1 pair of parts overlap: upright_left and bearing_left by 126.81 mm³"
+      ],
+      "advice": [
+       "The mate bearing_right.bore → shaft.axis does not hold because shaft is already placed by bearing_left.bore → shaft.axis. Delete one of the two: one mate per part is enough.",
+       "upright_left and bearing_left overlap by 126.8 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 7 and \"reverse\": false (that leaves a 2.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: upright_left and bearing_left by 126.81 mm³; bearing_right and screw_3 by 8.20 mm³"
+      ],
+      "advice": [
+       "upright_left and bearing_left overlap by 126.8 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 7 and \"reverse\": false (that leaves a 5.2 mm lip).",
+       "bearing_right and screw_3 overlap by 8.2 mm³: screw_3 is the screw of the joint 'Right upright screw 1'. To clear the screw and its head: move bearing_right 2.0 mm toward +z: make upright_right.upright_height 4.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: upright_left and bearing_left by 126.81 mm³"
+      ],
+      "advice": [
+       "upright_left and bearing_left overlap by 126.8 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 7 and \"reverse\": false (that leaves a 5.0 mm lip)."
+      ],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 21869,
+    "seconds": 29.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 25398,
+    "seconds": 57.6,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw 1': standoff_1 has no material behind bottom_plate.corner_1 for the screw to thread into.",
+       "The joint 'Top screw 1': standoff_1 has no material behind top_plate.corner_1 for the screw to thread into.",
+       "The joint 'Bottom screw 2': standoff_2 has no material behind bottom_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw 2': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Bottom screw 3': standoff_3 has no material behind bottom_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw 3': standoff_3 has no material behind top_plate.corner_3 for the screw to thread into.",
+       "The joint 'Bottom screw 4': standoff_4 has no material behind bottom_plate.corner_4 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of bottom_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of top_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of bottom_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of top_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "run": 5,
+  "code": "final, used for the held-out set",
+  "passed": 8,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 10389,
+    "seconds": 62.5,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 12116,
+    "seconds": 24.3,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 6972,
+    "seconds": 0.6,
+    "attempts": []
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 46508,
+    "seconds": 86.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "pinion: 16 teeth will undercut at 20° pressure angle (minimum ≈ 18) — not supported without profile shift. (set by a link: pinion.bore_diameter = motor.shaft_diameter; pinion.hub_length = (spacer_1.height - pinion.face_width) / 2 - 0.5; pinion.flat_depth = motor.shaft_diameter - motor.shaft_flat_across)"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and spacer_1 by 466.42 mm³; gear and spacer_4 by 466.42 mm³; gear and screw_11 by 6.97 mm³"
+      ],
+      "advice": [
+       "gear and spacer_4 overlap by 466.4 mm³: move spacer_4 26.0 mm toward −y: make back.width 135.9 (now 84); its mate's offset '-1 * (back.width / 2 - 7)' follows; or move spacer_4 26.2 mm toward +x: make back.length 187.4 (now 135); its mate's offset '1 * (back.length / 2 - 7)' follows; or move spacer_4 95.7 mm toward −x: add -95.7 to `dx` of the mate back.top → spacer_4.bottom (now 1 * (back.length / 2 - 7)).",
+       "gear and spacer_1 overlap by 466.4 mm³: move spacer_1 26.0 mm toward +y: make back.width 135.9 (now 84); its mate's offset '1 * (back.width / 2 - 7)' follows; or move spacer_1 26.2 mm toward +x: make back.length 187.4 (now 135); its mate's offset '1 * (back.length / 2 - 7)' follows; or move spacer_1 95.7 mm toward −x: add -95.7 to `dx` of the mate back.top → spacer_1.bottom (now 1 * (back.length / 2 - 7)).",
+       "gear and screw_5 overlap by 7.0 mm³: screw_5 is the screw of the joint 'Spacer 1, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_6 overlap by 7.0 mm³: screw_6 is the screw of the joint 'Spacer 1, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_11 overlap by 7.0 mm³: screw_11 is the screw of the joint 'Spacer 4, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 7.0 mm³: screw_12 is the screw of the joint 'Spacer 4, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 14473,
+    "seconds": 61.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 51188,
+    "seconds": 102.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left bearing seat': a seat 7 mm deep leaves no lip in support_left, which is 6.76393 mm thick there.",
+       "The joint 'Right bearing seat': a seat 7 mm deep leaves no lip in support_right, which is 6.76393 mm thick there."
+      ],
+      "advice": [
+       "Make support_left thicker than the seat is deep, or the seat's `depth` at most 5.76393.",
+       "Make support_right thicker than the seat is deep, or the seat's `depth` at most 5.76393."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "support_left: the Ø22 seat 6 mm deep for bearing_left.outer, Ø20 through its lip leaves it in 2 pieces. Make the part larger there or move the hardware."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 3 pairs of parts overlap: support_left and bearing_left by 208.01 mm³; bearing_right and screw_3 by 12.71 mm³; support_right and bearing_right by 6.34 mm³"
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 208.0 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 8.34169 and \"reverse\": false (that leaves a 5.0 mm lip).",
+       "bearing_right and screw_3 overlap by 12.7 mm³: screw_3 is the screw of the joint 'Right support screw 1'. To clear the screw and its head: move bearing_right 3.5 mm toward +z: make support_right.upright_height 7.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "support_right and bearing_right overlap by 6.3 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 1.34169 and \"reverse\": true (that leaves a 12.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 22994,
+    "seconds": 50.6,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 25948,
+    "seconds": 38.6,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw 1': standoff_1 has no material behind lower_plate.corner_1 for the screw to thread into.",
+       "The joint 'Bottom screw 2': standoff_2 has no material behind lower_plate.corner_2 for the screw to thread into.",
+       "The joint 'Bottom screw 3': standoff_3 has no material behind lower_plate.corner_3 for the screw to thread into.",
+       "The joint 'Bottom screw 4': standoff_4 has no material behind lower_plate.corner_4 for the screw to thread into.",
+       "The joint 'Top screw 1': standoff_1 has no material behind upper_plate.corner_1 for the screw to thread into.",
+       "The joint 'Top screw 2': standoff_2 has no material behind upper_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw 3': standoff_3 has no material behind upper_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw 4': standoff_4 has no material behind upper_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of lower_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of lower_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of lower_plate.corner_3 and runs against its z, and standoff_3 is not there. Put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the origin of lower_plate.corner_4 and runs against its z, and standoff_4 is not there. Put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "run": 6,
+  "code": "2026-12-09 A/B pass 1, old rules ([revision omitted])",
+  "passed": 6,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 22336,
+    "seconds": 12.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 13329,
+    "seconds": 14.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 96007,
+    "seconds": 108.3,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "pinion: 16 teeth will undercut at 20° pressure angle (minimum ≈ 18) — not supported without profile shift. (set by a link: pinion.bore_diameter = motor.shaft_diameter; pinion.hub_length = (spacer_1.height - pinion.face_width) / 2 - 0.5; pinion.flat_depth = motor.shaft_diameter - motor.shaft_flat_across)"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and spacer_1 by 394.19 mm³; gear and spacer_4 by 394.19 mm³; gear and screw_11 by 6.97 mm³. gear hits spacer_1 as it turns (by 8.89 mm); gear hits spacer_4 as it turns (by 8.89 mm); gear hits screw_5 as it turns (by 2.98 mm)."
+      ],
+      "advice": [
+       "gear and spacer_1 overlap by 394.2 mm³: move spacer_1 23.7 mm toward +x: make back.length 187.4 (now 140); its mate's offset '1 * (back.length / 2 - 7)' follows; or move spacer_1 26.0 mm toward +y: make back.width 135.9 (now 84); its mate's offset '1 * (back.width / 2 - 7)' follows; or move spacer_1 96.0 mm toward −y: add -96.0 to `dy` of the mate back.top → spacer_1.bottom (now 1 * (back.width / 2 - 7)).",
+       "gear and spacer_4 overlap by 394.2 mm³: move spacer_4 23.7 mm toward +x: make back.length 187.4 (now 140); its mate's offset '1 * (back.length / 2 - 7)' follows; or move spacer_4 26.0 mm toward −y: make back.width 135.9 (now 84); its mate's offset '-1 * (back.width / 2 - 7)' follows; or move spacer_4 96.0 mm toward +y: add +96.0 to `dy` of the mate back.top → spacer_4.bottom (now -1 * (back.width / 2 - 7)).",
+       "gear and screw_6 overlap by 7.0 mm³: screw_6 is the screw of the joint 'Spacer 1, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_5 overlap by 7.0 mm³: screw_5 is the screw of the joint 'Spacer 1, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 7.0 mm³: screw_12 is the screw of the joint 'Spacer 4, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_11 overlap by 7.0 mm³: screw_11 is the screw of the joint 'Spacer 4, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and bearing_front by 55.13 mm³. gear hits bearing_front as it turns (by 1.51 mm)."
+      ],
+      "advice": [
+       "gear and bearing_front overlap by 55.1 mm³: make gear.hub_length 2.80 (now 4.8), by its link if it has one; or move gear 2.8 mm toward −z: add -2.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2 + 2)."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and shaft by 25.32 mm³. Nothing fixed is in the way of pinion and gear turning."
+      ],
+      "advice": [
+       "gear and shaft overlap by 25.3 mm³: they share an axis (shaft.axis Ø5, gear.bore Ø5). Either the bore is smaller than the shaft, a flat in the bore has no flat on the shaft there (flat_depth, bore_type), or a collar or another feature of one reaches into the other along the axis."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and shaft by 24.50 mm³. Nothing fixed is in the way of pinion and gear turning."
+      ],
+      "advice": [
+       "gear and shaft overlap by 24.5 mm³: they share an axis (shaft.axis Ø5, gear.bore Ø5). Either the bore is smaller than the shaft, a flat in the bore has no flat on the shaft there (flat_depth, bore_type), or a collar or another feature of one reaches into the other along the axis."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: gear and shaft by 23.22 mm³. Nothing fixed is in the way of pinion and gear turning."
+      ],
+      "advice": [
+       "gear and shaft overlap by 23.2 mm³: they share an axis (shaft.axis Ø5, gear.bore Ø5.2). Either the bore is smaller than the shaft, a flat in the bore has no flat on the shaft there (flat_depth, bore_type), or a collar or another feature of one reaches into the other along the axis."
+      ],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 14975,
+    "seconds": 27.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 24262,
+    "seconds": 16.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Lower bolt 1': standoff_1 has no material behind lower.corner_1 for the screw to thread into.",
+       "The joint 'Lower bolt 2': standoff_2 has no material behind lower.corner_2 for the screw to thread into.",
+       "The joint 'Lower bolt 3': standoff_3 has no material behind lower.corner_3 for the screw to thread into.",
+       "The joint 'Lower bolt 4': standoff_4 has no material behind lower.corner_4 for the screw to thread into.",
+       "The joint 'Upper bolt 1': standoff_1 has no material behind upper.corner_1 for the screw to thread into.",
+       "The joint 'Upper bolt 2': standoff_2 has no material behind upper.corner_2 for the screw to thread into.",
+       "The joint 'Upper bolt 3': standoff_3 has no material behind upper.corner_3 for the screw to thread into.",
+       "The joint 'Upper bolt 4': standoff_4 has no material behind upper.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of lower.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of lower.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of lower.corner_3 and runs against its z, and standoff_3 is not there. Put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the origin of lower.corner_4 and runs against its z, and standoff_4 is not there. Put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 80181,
+    "seconds": 27.8,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The link for support_left.width reads bearing_608.outer_diameter, which doesn't exist.",
+       "The link for support_left.upright_height reads bearing_608.outer_diameter, which doesn't exist."
+      ],
+      "advice": [
+       "In an expression a part is named by its id in `parts`, not by its library item or template: check 'bearing_608'."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Mates: 1 of 6 mates don't hold: Shaft through right bearing (the two interfaces are 63.161 mm apart and 0.000° out of line: the parts were placed by other mates and don't meet here. Ø8.000 in Ø8.000: 0.000 mm diametral clearance, axes 4.5000 mm apart, 0.0000° out of parallel)",
+       "Interference between parts: 4 pairs of parts overlap: support_left and bearing_left by 193.49 mm³; support_right and bearing_right by 2.76 mm³; bearing_left and screw_1 by 1.16 mm³",
+       "Fasteners: Left support screw 1: support_left was 6.00 mm thick round the screw when its length was chosen, and another joint's cut left 4.20 mm; Left support screw 2: support_left was 6.00 mm thick round the screw when its length was chosen, and another joint's cut left 4.20 mm. Screws: 4 × ISO 4762 M3×12. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "The mate bearing_right.bore → shaft.axis does not hold because shaft is already placed by bearing_left.bore → shaft.axis. Delete one of the two: one mate per part is enough.",
+       "support_left and bearing_left overlap by 193.5 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 12 and \"reverse\": true (that leaves a 28.0 mm lip).",
+       "support_right and bearing_right overlap by 2.8 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 1.76393 and \"reverse\": true (that leaves a 5.0 mm lip).",
+       "bearing_left and screw_1 overlap by 1.2 mm³: screw_1 is the screw of the joint 'Left support screw 1'. To clear the screw and its head: move bearing_left 7.5 mm toward +z: make support_left.upright_height 15.0 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "bearing_right and screw_3 overlap by 0.8 mm³: screw_3 is the screw of the joint 'Right support screw 1'. To clear the screw and its head: move bearing_right 3.0 mm toward +z: make support_right.upright_height 6.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left bearing seat': a seat 12 mm deep leaves no lip in support_left, which is 6 mm thick there."
+      ],
+      "advice": [
+       "Make support_left thicker than the seat is deep, or the seat's `depth` at most 5."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 3 pairs of parts overlap: support_right and bearing_right by 320.46 mm³; support_left and bearing_left by 239.11 mm³; bearing_right and screw_3 by 5.84 mm³"
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 320.5 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 14 and \"reverse\": false (that leaves a 26.0 mm lip).",
+       "support_left and bearing_left overlap by 239.1 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 1 and \"reverse\": false (that leaves a 7.0 mm lip).",
+       "bearing_right and screw_3 overlap by 5.8 mm³: screw_3 is the screw of the joint 'Right support screw 1'. To clear the screw and its head: move bearing_right 5.5 mm toward +z: make support_right.upright_height 11.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Right bearing seat': a seat 14 mm deep leaves no lip in support_right, which is 8 mm thick there."
+      ],
+      "advice": [
+       "Make support_right thicker than the seat is deep, or the seat's `depth` at most 7."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: support_right and bearing_right by 239.11 mm³"
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 239.1 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 1 and \"reverse\": true (that leaves a 7.0 mm lip)."
+      ],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 22260,
+    "seconds": 7.4,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 196.35 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 196.3 mm³: if motor is meant to go through or sit in arm, add the joint {\"kind\": \"pass\", \"at\": \"motor.shaft\", \"through\": [\"arm\"]}; or move arm 34.6 mm toward +y: add +34.6 to `dy` of the mate motor.shaft → arm.bottom (now 0); or move arm 34.6 mm toward −y: add -34.6 to `dy` of the mate motor.shaft → arm.bottom (now 0); or move arm 67.1 mm toward +x: add +67.1 to `dx` of the mate motor.shaft → arm.bottom (now 0)."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 7001,
+    "seconds": 0.7,
+    "attempts": []
+   }
+  ]
+ },
+ {
+  "run": 7,
+  "code": "2026-12-09 A/B pass 1, new rules, first wording (set-screw rule without 'a bore interface')",
+  "passed": 7,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 22895,
+    "seconds": 11.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 12829,
+    "seconds": 14.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 64162,
+    "seconds": 53.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The answer is not valid JSON (Expecting ',' delimiter: line 1 column 8486 (char 8485))."
+      ],
+      "advice": [],
+      "parts": 0
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "pinion: 16 teeth will undercut at 20° pressure angle (minimum ≈ 18) — not supported without profile shift. (set by a link: pinion.bore_diameter = motor.shaft_diameter; pinion.hub_length = (spacer_1.height - pinion.face_width) / 2 - 0.5; pinion.flat_depth = motor.shaft_diameter - motor.shaft_flat_across)"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and spacer_1 by 342.37 mm³; gear and spacer_4 by 342.37 mm³; gear and screw_11 by 3.41 mm³. gear hits spacer_1 as it turns (by 7.28 mm); gear hits spacer_4 as it turns (by 7.28 mm); gear hits screw_5 as it turns (by 2.98 mm)."
+      ],
+      "advice": [
+       "gear and spacer_1 overlap by 342.4 mm³: move spacer_1 23.2 mm toward +x: make back.length 186.4 (now 140); its mate's offset '1 * (back.length / 2 - 8)' follows; or move spacer_1 24.5 mm toward +y: make back.width 138.9 (now 90); its mate's offset '1 * (back.width / 2 - 8)' follows; or move spacer_1 98.5 mm toward −y: add -98.5 to `dy` of the mate back.top → spacer_1.bottom (now 1 * (back.width / 2 - 8)).",
+       "gear and spacer_4 overlap by 342.4 mm³: move spacer_4 23.2 mm toward +x: make back.length 186.4 (now 140); its mate's offset '1 * (back.length / 2 - 8)' follows; or move spacer_4 24.5 mm toward −y: make back.width 138.9 (now 90); its mate's offset '-1 * (back.width / 2 - 8)' follows; or move spacer_4 98.5 mm toward +y: add +98.5 to `dy` of the mate back.top → spacer_4.bottom (now -1 * (back.width / 2 - 8)).",
+       "gear and screw_11 overlap by 3.4 mm³: screw_11 is the screw of the joint 'Spacer 4, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 3.4 mm³: screw_12 is the screw of the joint 'Spacer 4, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_6 overlap by 3.4 mm³: screw_6 is the screw of the joint 'Spacer 1, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_5 overlap by 3.4 mm³: screw_5 is the screw of the joint 'Spacer 1, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 15260,
+    "seconds": 29.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 40569,
+    "seconds": 24.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Upper bolt 1': standoff_1 has no material behind upper_plate.corner_1 for the screw to thread into.",
+       "The joint 'Upper bolt 2': standoff_2 has no material behind upper_plate.corner_2 for the screw to thread into.",
+       "The joint 'Upper bolt 3': standoff_3 has no material behind upper_plate.corner_3 for the screw to thread into.",
+       "The joint 'Upper bolt 4': standoff_4 has no material behind upper_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at upper_plate.corner_1, or put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at upper_plate.corner_2, or put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at upper_plate.corner_3, or put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at upper_plate.corner_4, or put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Fasteners: Lower bolt 1: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Lower bolt 2: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Lower bolt 3: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Lower bolt 4: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.. Screws: 4 × ISO 4762 M3×20. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 57703,
+    "seconds": 41.0,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_right and bearing_right by 253.62 mm³; bearing_left and screw_1 by 5.77 mm³"
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 253.6 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 9 and \"reverse\": false (that leaves a 2.0 mm lip).",
+       "bearing_left and screw_1 overlap by 5.8 mm³: screw_1 is the screw of the joint 'Left support screw 1'. To clear the screw and its head: move bearing_left 4.0 mm toward +z: make support_left.upright_height 8.0 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bearing seat in right support': a seat 9 mm deep leaves no lip in support_right, which is 8 mm thick there."
+      ],
+      "advice": [
+       "Make support_right thicker than the seat is deep, or the seat's `depth` at most 7."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: support_right and bearing_right by 169.08 mm³"
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 169.1 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 6 and \"reverse\": true (that leaves a 2.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_arm_90",
+    "pass": false,
+    "missed": [
+     "0 of 1 arms 90 mm long"
+    ],
+    "error": null,
+    "tokens": 45166,
+    "seconds": 13.4,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Arm set screw': a set screw goes through the wall of a bore, and arm.bottom is a face."
+      ],
+      "advice": [],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Arm set screw': a set screw goes through the wall of a bore, and arm.bottom is a face."
+      ],
+      "advice": [],
+      "parts": 3
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Mates: 1 of 2 mates don't hold: Arm on the motor shaft above the plate (the shaft is larger than the hole it goes into. Ø4.100 in Ø5.000: 0.900 mm diametral clearance, axes 0.0000 mm apart, 0.0000° out of parallel)",
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 74.85 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 74.8 mm³: they share an axis (motor.shaft Ø5, arm.bore Ø4.1). Either the bore is smaller than the shaft, a flat in the bore has no flat on the shaft there (flat_depth, bore_type), or a collar or another feature of one reaches into the other along the axis."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 7458,
+    "seconds": 1.5,
+    "attempts": []
+   }
+  ]
+ },
+ {
+  "run": 8,
+  "code": "2026-12-09 A/B pass 2, old rules ([revision omitted])",
+  "passed": 6,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 22291,
+    "seconds": 19.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 12343,
+    "seconds": 14.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 75581,
+    "seconds": 55.8,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Seat of the back bearing': a seat 5 mm deep leaves no lip in back, which is 5 mm thick there.",
+       "The joint 'Seat of the front bearing': a seat 5 mm deep leaves no lip in front, which is 5 mm thick there."
+      ],
+      "advice": [
+       "Make back thicker than the seat is deep, or the seat's `depth` at most 4.",
+       "Make front thicker than the seat is deep, or the seat's `depth` at most 4."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Seat of the back bearing': a seat 8 mm deep leaves no lip in back, which is 8 mm thick there.",
+       "The joint 'Seat of the front bearing': a seat 8 mm deep leaves no lip in front, which is 8 mm thick there."
+      ],
+      "advice": [
+       "Make back thicker than the seat is deep, or the seat's `depth` at most 7.",
+       "Make front thicker than the seat is deep, or the seat's `depth` at most 7."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The answer is not valid JSON (Extra data: line 1 column 7531 (char 7530))."
+      ],
+      "advice": [],
+      "parts": 0
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 4 pairs of parts overlap: gear and spacer_1 by 618.50 mm³; gear and spacer_4 by 618.50 mm³; gear and screw_11 by 6.97 mm³. gear hits spacer_1 as it turns (by 9.98 mm); gear hits spacer_4 as it turns (by 9.98 mm); gear hits screw_5 as it turns (by 2.97 mm)."
+      ],
+      "advice": [
+       "gear and spacer_1 overlap by 618.5 mm³: move spacer_1 29.5 mm toward +y: make back.width 142.9 (now 84); its mate's offset 'back.width / 2 - 10' follows; or move spacer_1 40.2 mm toward +x: make back.length 210.4 (now 130); its mate's offset 'back.length / 2 - 10' follows; or move spacer_1 82.7 mm toward −x: add -82.7 to `dx` of the mate back.top → spacer_1.bottom (now back.length / 2 - 10).",
+       "gear and spacer_4 overlap by 618.5 mm³: move spacer_4 29.5 mm toward −y: make back.width 142.9 (now 84); its mate's offset '-1 * (back.width / 2 - 10)' follows; or move spacer_4 40.2 mm toward +x: make back.length 210.4 (now 130); its mate's offset 'back.length / 2 - 10' follows; or move spacer_4 82.7 mm toward −x: add -82.7 to `dx` of the mate back.top → spacer_4.bottom (now back.length / 2 - 10).",
+       "gear and screw_5 overlap by 7.0 mm³: screw_5 is the screw of the joint 'Spacer 1, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_11 overlap by 7.0 mm³: screw_11 is the screw of the joint 'Spacer 4, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 5,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 14987,
+    "seconds": 25.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 26076,
+    "seconds": 17.3,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Bottom screw standoff 1': standoff_1 has no material behind lower_plate.corner_1 for the screw to thread into.",
+       "The joint 'Top screw standoff 1': standoff_1 has no material behind upper_plate.corner_1 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 2': standoff_2 has no material behind lower_plate.corner_2 for the screw to thread into.",
+       "The joint 'Top screw standoff 2': standoff_2 has no material behind upper_plate.corner_2 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 3': standoff_3 has no material behind lower_plate.corner_3 for the screw to thread into.",
+       "The joint 'Top screw standoff 3': standoff_3 has no material behind upper_plate.corner_3 for the screw to thread into.",
+       "The joint 'Bottom screw standoff 4': standoff_4 has no material behind lower_plate.corner_4 for the screw to thread into.",
+       "The joint 'Top screw standoff 4': standoff_4 has no material behind upper_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the origin of lower_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of upper_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the origin of lower_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the origin of upper_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 85016,
+    "seconds": 50.3,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 4 pairs of parts overlap: support_left and bearing_left by 515.13 mm³; shaft and screw_1 by 66.25 mm³; support_right and bearing_right by 38.36 mm³",
+       "Fasteners: Left support screw 1: support_left was 21.49 mm thick round the screw when its length was chosen, and another joint's cut left 9.01 mm / 3.5 mm of thread is 1.17 × d; the rule of thumb is 1.5 × d; Right support screw 1: support_right was 21.49 mm thick round the screw when its length was chosen, and another joint's cut left 9.01 mm / 3.5 mm of thread is 1.17 × d; the rule of thumb is 1.5 × d; Left support screw 2: only 63 % of the ring under its head rests on material; Right support screw 2: only 63 % of the ring under its head rests on material. Screws: 2 × ISO 4762 M3×12, 2 × ISO 4762 M3×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 515.1 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 8 and \"reverse\": true (that leaves a 18.5 mm lip).",
+       "shaft and screw_1 overlap by 66.3 mm³: screw_1 is the screw of the joint 'Left support screw 1'. To clear the screw and its head: move bearing_left 11.0 mm toward +z: make support_left.upright_height 22.0 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "support_right and bearing_right overlap by 38.4 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 14 and \"reverse\": false (that leaves a 12.5 mm lip).",
+       "bearing_right and screw_3 overlap by 13.1 mm³: screw_3 is the screw of the joint 'Right support screw 1'. To clear the screw and its head: move bearing_right 18.0 mm toward +z: make support_right.upright_height 36.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 4 pairs of parts overlap: support_left and bearing_left by 89.77 mm³; shaft and screw_1 by 69.56 mm³; bearing_right and screw_3 by 9.49 mm³",
+       "Fasteners: Left support screw 1: support_left was 23.99 mm thick round the screw when its length was chosen, and another joint's cut left 17.51 mm; Right support screw 1: support_right was 23.99 mm thick round the screw when its length was chosen, and another joint's cut left 17.51 mm; Left support screw 2: only 63 % of the ring under its head rests on material; Right support screw 2: only 63 % of the ring under its head rests on material. Screws: 2 × ISO 4762 M3×16, 2 × ISO 4762 M3×30. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 89.8 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 10 and \"reverse\": true (that leaves a 12.0 mm lip).",
+       "shaft and screw_1 overlap by 69.6 mm³: screw_1 is the screw of the joint 'Left support screw 1'. To clear the screw and its head: move bearing_left 5.0 mm toward +z: make support_left.upright_height 10.0 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "bearing_right and screw_3 overlap by 9.5 mm³: screw_3 is the screw of the joint 'Right support screw 1'. To clear the screw and its head: move bearing_right 12.0 mm toward +z: make support_right.upright_height 24.0 mm larger (bearing_right sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "support_right and bearing_right overlap by 7.8 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 12.99 and \"reverse\": true (that leaves a 9.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Right bearing seat': a seat 12.99 mm deep leaves no lip in support_right, which is 9.99 mm thick there."
+      ],
+      "advice": [
+       "Make support_right thicker than the seat is deep, or the seat's `depth` at most 8.99."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 2 pairs of parts overlap: support_left and bearing_left by 258.85 mm³; support_right and shaft by 25.68 mm³",
+       "Fasteners: Left support screw 1: support_left was 23.99 mm thick round the screw when its length was chosen, and another joint's cut left 22.51 mm; Right support screw 1: only 0 % of the ring under its head rests on material; Left support screw 2: only 63 % of the ring under its head rests on material; Right support screw 2: only 63 % of the ring under its head rests on material. Screws: 2 × ISO 4762 M3×16, 2 × ISO 4762 M3×30. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 258.9 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 10 and \"reverse\": true (that leaves a 7.0 mm lip).",
+       "support_right and shaft overlap by 25.7 mm³: if shaft is meant to go through or sit in support_right, add the joint {\"kind\": \"pass\", \"at\": \"shaft.axis\", \"through\": [\"support_right\"]}; or move shaft 7.5 mm toward −x: add -7.5 to `offset` of the mate bearing_left.bore → shaft.axis (now -40); or move support_left 20.0 mm toward +y: add +20.0 to `dy` of the mate base.top → support_left.base_bottom (now 0); or move support_left 20.0 mm toward −y: add -20.0 to `dy` of the mate base.top → support_left.base_bottom (now 0)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: support_right and bearing_right by 10.41 mm³",
+       "Fasteners: Left support screw 1: only 0 % of the ring under its head rests on material / 3.5 mm of thread is 1.17 × d; the rule of thumb is 1.5 × d; Right support screw 1: support_right was 21.49 mm thick round the screw when its length was chosen, and another joint's cut left 21.09 mm / 3.5 mm of thread is 1.17 × d; the rule of thumb is 1.5 × d; Left support screw 2: only 63 % of the ring under its head rests on material; Right support screw 2: only 63 % of the ring under its head rests on material. Screws: 2 × ISO 4762 M3×16, 2 × ISO 4762 M3×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "support_right and bearing_right overlap by 10.4 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 7.99 and \"reverse\": true (that leaves a 9.0 mm lip)."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: support_left and bearing_left by 90.62 mm³",
+       "Fasteners: Left support screw 1: only 0 % of the ring under its head rests on material / 3.5 mm of thread is 1.17 × d; the rule of thumb is 1.5 × d; Right support screw 1: support_right was 21.49 mm thick round the screw when its length was chosen, and another joint's cut left 21.09 mm / 3.5 mm of thread is 1.17 × d; the rule of thumb is 1.5 × d; Left support screw 2: only 63 % of the ring under its head rests on material; Right support screw 2: only 63 % of the ring under its head rests on material. Screws: 2 × ISO 4762 M3×16, 2 × ISO 4762 M3×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 90.6 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 10 and \"reverse\": true (that leaves a 7.0 mm lip)."
+      ],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_arm_90",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 65761,
+    "seconds": 24.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Shaft pass through the arm': a seat needs a depth above 0 and a hole through its lip smaller than the seat (Ø5.1 mm)."
+      ],
+      "advice": [],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 22.38 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 22.4 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 22.38 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 22.4 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 22.38 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 22.4 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 26.11 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 26.1 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+      ],
+      "parts": 3
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 29.85 mm³"
+      ],
+      "advice": [
+       "motor and arm overlap by 29.8 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+      ],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 7000,
+    "seconds": 1.7,
+    "attempts": []
+   }
+  ]
+ },
+ {
+  "run": 9,
+  "code": "2026-12-09 A/B pass 2, new rules as committed",
+  "passed": 7,
+  "of": 8,
+  "results": [
+   {
+    "id": "dev_stand_80",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 22941,
+    "seconds": 11.2,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 1 pair of parts overlap: base and wheel by 2706.32 mm³"
+      ],
+      "advice": [
+       "base and wheel overlap by 2706.3 mm³: move motor 10.8 mm toward +z: make bracket.upright_height 21.7 mm larger (motor sits at its mid-height); or move bracket 31.0 mm toward −x: add -31.0 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 81.0 mm toward +y: add +81.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+      ],
+      "parts": 4
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 4
+     }
+    ]
+   },
+   {
+    "id": "dev_base_200",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 12819,
+    "seconds": 15.1,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 9
+     }
+    ]
+   },
+   {
+    "id": "dev_gears_4",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 53463,
+    "seconds": 54.3,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "pinion: 16 teeth will undercut at 20° pressure angle (minimum ≈ 18) — not supported without profile shift. (set by a link: pinion.bore_diameter = motor.shaft_diameter; pinion.hub_length = (spacer_1.height - pinion.face_width) / 2 - 0.5; pinion.flat_depth = motor.shaft_diameter - motor.shaft_flat_across)"
+      ],
+      "advice": [],
+      "parts": 12
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 6 pairs of parts overlap: gear and spacer_1 by 291.75 mm³; gear and spacer_4 by 291.75 mm³; gear and screw_11 by 2.62 mm³. gear hits spacer_1 as it turns (by 6.78 mm); gear hits spacer_4 as it turns (by 6.78 mm); gear hits screw_5 as it turns (by 2.98 mm)."
+      ],
+      "advice": [
+       "gear and spacer_4 overlap by 291.7 mm³: move spacer_4 23.0 mm toward −y: make back.width 135.9 (now 90); its mate's offset '-1 * (back.width / 2 - 7)' follows; or move spacer_4 23.7 mm toward +x: make back.length 187.4 (now 140); its mate's offset '1 * (back.length / 2 - 7)' follows; or move spacer_4 98.2 mm toward −x: add -98.2 to `dx` of the mate back.top → spacer_4.bottom (now 1 * (back.length / 2 - 7)).",
+       "gear and spacer_1 overlap by 291.7 mm³: move spacer_1 23.0 mm toward +y: make back.width 135.9 (now 90); its mate's offset '1 * (back.width / 2 - 7)' follows; or move spacer_1 23.7 mm toward +x: make back.length 187.4 (now 140); its mate's offset '1 * (back.length / 2 - 7)' follows; or move spacer_1 98.2 mm toward −x: add -98.2 to `dx` of the mate back.top → spacer_1.bottom (now 1 * (back.length / 2 - 7)).",
+       "gear and screw_11 overlap by 2.6 mm³: screw_11 is the screw of the joint 'Spacer 4, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_12 overlap by 2.6 mm³: screw_12 is the screw of the joint 'Spacer 4, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_5 overlap by 2.6 mm³: screw_5 is the screw of the joint 'Spacer 1, screw from the back'. To clear the screw and its head: move gear 2.0 mm toward +z: add +2.0 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+       "gear and screw_6 overlap by 2.6 mm³: screw_6 is the screw of the joint 'Spacer 1, screw from the front'. To clear the screw and its head: move gear 6.8 mm toward −z: add -6.8 to `offset` of the mate shaft.axis → gear.bore (now back.height + (spacer_1.height - gear.face_width) / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 12
+     },
+     {
+      "n": 3,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 12
+     }
+    ]
+   },
+   {
+    "id": "dev_gripper_100",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 15297,
+    "seconds": 26.3,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 14
+     }
+    ]
+   },
+   {
+    "id": "dev_two_plates",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 55081,
+    "seconds": 26.5,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Standoff 1 top bolt': standoff_1 has no material behind top_plate.corner_1 for the screw to thread into.",
+       "The joint 'Standoff 2 top bolt': standoff_2 has no material behind top_plate.corner_2 for the screw to thread into.",
+       "The joint 'Standoff 3 top bolt': standoff_3 has no material behind top_plate.corner_3 for the screw to thread into.",
+       "The joint 'Standoff 4 top bolt': standoff_4 has no material behind top_plate.corner_4 for the screw to thread into."
+      ],
+      "advice": [
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at top_plate.corner_1, or put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at top_plate.corner_2, or put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at top_plate.corner_3, or put `at` on the face of standoff_3 that touches the clamped part (for a spacer `standoff_3.top` or `standoff_3.bottom`), so the screw is where standoff_3 is.",
+       "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at top_plate.corner_4, or put `at` on the face of standoff_4 that touches the clamped part (for a spacer `standoff_4.top` or `standoff_4.bottom`), so the screw is where standoff_4 is."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Fasteners: Standoff 1 bottom bolt: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Standoff 2 bottom bolt: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Standoff 3 bottom bolt: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.; Standoff 4 bottom bolt: No standard M3 screw length fits 0 mm of material under the head and a -0 mm deep tapped hole.. Screws: 4 × ISO 4762 M3×20. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "standoff_3: Unknown parameter 'name' for Custom Part (feature-based)"
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_shaft_bearings",
+    "pass": false,
+    "missed": [
+     "no proposal passed FORGE's checks"
+    ],
+    "error": null,
+    "tokens": 84239,
+    "seconds": 34.7,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The link for support_left.upright_height reads bearing_608.outer_diameter, which doesn't exist.",
+       "The link for shaft.diameter reads bearing_608.bore_diameter, which doesn't exist."
+      ],
+      "advice": [
+       "In an expression a part is named by its id in `parts`, not by its library item or template: check 'bearing_608'."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "support_left: Gusset is longer than the legs. (set by a link: support_left.upright_height = bearing_left.outer_diameter / 2 + 8)",
+       "support_right: Gusset is longer than the legs. (set by a link: support_right.upright_height = support_left.upright_height; support_right.width = support_left.width; support_right.thickness = support_left.thickness)"
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Interference between parts: 3 pairs of parts overlap: support_left and bearing_left by 512.47 mm³; support_right and bearing_right by 512.47 mm³; shaft and screw_1 by 71.31 mm³",
+       "Fasteners: Left support bolt 1: support_left was 20.24 mm thick round the screw when its length was chosen, and another joint's cut left 13.51 mm; Right support bolt 1: support_right was 20.24 mm thick round the screw when its length was chosen, and another joint's cut left 13.51 mm. Screws: 2 × ISO 4762 M3×12, 2 × ISO 4762 M3×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [
+       "support_left and bearing_left overlap by 512.5 mm³: the seat does not match where bearing_left sits: in the joint at bearing_left.outer set \"depth\": 7 and \"reverse\": true (that leaves a 13.0 mm lip).",
+       "support_right and bearing_right overlap by 512.5 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 7 and \"reverse\": true (that leaves a 13.0 mm lip).",
+       "shaft and screw_1 overlap by 71.3 mm³: screw_1 is the screw of the joint 'Left support bolt 1'. To clear the screw and its head: move bearing_left 5.2 mm toward +z: make support_left.upright_height 10.5 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+      ],
+      "parts": 6
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Fasteners: Left support bolt 1: support_left was 20.24 mm thick round the screw when its length was chosen, and another joint's cut left 19.01 mm; Right support bolt 1: support_right was 20.24 mm thick round the screw when its length was chosen, and another joint's cut left 19.01 mm. Screws: 2 × ISO 4762 M3×12, 2 × ISO 4762 M3×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Left support bolt 1': say which part the screw threads into (support_left.base_hole_1 is not a tapped hole).",
+       "The joint 'Left support bolt 2': say which part the screw threads into (support_left.base_hole_2 is not a tapped hole).",
+       "The joint 'Right support bolt 1': say which part the screw threads into (support_right.base_hole_1 is not a tapped hole).",
+       "The joint 'Right support bolt 2': say which part the screw threads into (support_right.base_hole_2 is not a tapped hole)."
+      ],
+      "advice": [],
+      "parts": 6
+     },
+     {
+      "n": 6,
+      "ok": false,
+      "built": true,
+      "problems": [
+       "Fasteners: Left support bolt 1: support_left was 20.24 mm thick round the screw when its length was chosen, and another joint's cut left 19.01 mm; Right support bolt 1: support_right was 20.24 mm thick round the screw when its length was chosen, and another joint's cut left 19.01 mm. Screws: 2 × ISO 4762 M3×12, 2 × ISO 4762 M3×25. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+      ],
+      "advice": [],
+      "parts": 6
+     }
+    ]
+   },
+   {
+    "id": "dev_arm_90",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 67856,
+    "seconds": 24.9,
+    "attempts": [
+     {
+      "n": 1,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The joint 'Arm through-bore for motor shaft': a seat needs a depth above 0 and a hole through its lip smaller than the seat (Ø5.1 mm)."
+      ],
+      "advice": [],
+      "parts": 3
+     },
+     {
+      "n": 2,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The answer is not valid JSON (Expecting ',' delimiter: line 1 column 1856 (char 1855))."
+      ],
+      "advice": [],
+      "parts": 0
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The answer is not valid JSON (Expecting ',' delimiter: line 1 column 1735 (char 1734))."
+      ],
+      "advice": [],
+      "parts": 0
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The answer is not valid JSON (Expecting ',' delimiter: line 1 column 1690 (char 1689))."
+      ],
+      "advice": [],
+      "parts": 0
+     },
+     {
+      "n": 5,
+      "ok": false,
+      "built": false,
+      "problems": [
+       "The answer is not valid JSON (Expecting ',' delimiter: line 1 column 1660 (char 1659))."
+      ],
+      "advice": [],
+      "parts": 0
+     },
+     {
+      "n": 6,
+      "ok": true,
+      "built": true,
+      "problems": [],
+      "advice": [],
+      "parts": 3
+     }
+    ]
+   },
+   {
+    "id": "dev_cannot_pneumatic",
+    "pass": true,
+    "missed": [],
+    "error": null,
+    "tokens": 7365,
+    "seconds": 0.8,
+    "attempts": []
+   }
+  ]
+ }
+]

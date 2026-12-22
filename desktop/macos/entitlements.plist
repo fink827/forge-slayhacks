@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Hardened-runtime exceptions for the bundled Python (desktop/build.py signs the app with these).
+     allow-unsigned-executable-memory: Python's ctypes/libffi and some compiled extensions create
+     executable memory at run time. disable-library-validation: lets the interpreter load the
+     packages' compiled modules even where a wheel's own signature is kept. Nothing else is
+     requested. -->
+<plist version="1.0">
+<dict>
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <true/>
+    <key>com.apple.security.cs.disable-library-validation</key>
+    <true/>
+</dict>
+</plist>

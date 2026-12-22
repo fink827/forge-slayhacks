@@ -1,0 +1,46 @@
+{
+ "d01-bracket-light": {
+  "params": {
+   "base_length": 40.0,
+   "upright_height": 40.0,
+   "width": 30.0,
+   "thickness": 1.7,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 3.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "steps": [
+   "Sized for the load with a 3 mm gusset"
+  ]
+ },
+ "d09-gusset-bracket": {
+  "params": {
+   "base_length": 60.0,
+   "upright_height": 50.0,
+   "width": 40.0,
+   "thickness": 6.1,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "steps": [
+   "Sized for the load"
+  ]
+ }
+}

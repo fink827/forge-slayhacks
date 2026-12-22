@@ -1,0 +1,126 @@
+{
+ "brief_id": "t21-sheet-steel",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "sheet_metal_bracket",
+  "material": "steel1018",
+  "max_mass_g": 40,
+  "params": {
+   "form": {
+    "equals": "l_bracket"
+   },
+   "thickness": {
+    "equals": 1.5
+   },
+   "width": {
+    "equals": 40
+   },
+   "bend_radius": {
+    "min": 1.5
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://localhost:3000/s/W5B4bv52fVVZ_cAgjvzOiQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "sheet_metal_bracket",
+  "name": "Sheet-Metal L-Bracket (Steel 1018)",
+  "material": "steel1018",
+  "units": "mm",
+  "params": {
+   "thickness": 1.5,
+   "width": 40.0,
+   "flange_a": 50.0,
+   "flange_b": 30.0,
+   "bend_angle": 90.0,
+   "bend_radius": 1.5,
+   "k_factor": 0.44,
+   "holes_a": 0,
+   "holes_b": 0,
+   "hole_diameter": 4.5,
+   "hole_edge": 10.0,
+   "form": "l_bracket",
+   "flange_c": 30.0,
+   "holes_c": 2
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "sheet_metal_bracket",
+    "measured": "sheet_metal_bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "steel1018 (Steel 1018)",
+    "measured": "steel1018 (Steel 1018)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 40 g",
+    "measured": "36.61 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 36.61169255740326,
+    "limit": 40
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 7 checks of this part"
+   },
+   {
+    "requirement": "params.form",
+    "wanted": "= l_bracket",
+    "measured": "l_bracket",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "l_bracket"
+   },
+   {
+    "requirement": "params.thickness",
+    "wanted": "= 1.5 mm",
+    "measured": "1.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 1.5
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 40 mm",
+    "measured": "40.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 40.0
+   },
+   {
+    "requirement": "params.bend_radius",
+    "wanted": "≥ 1.5 mm",
+    "measured": "1.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 1.5
+   }
+  ]
+ },
+ "outcome": "passed"
+}

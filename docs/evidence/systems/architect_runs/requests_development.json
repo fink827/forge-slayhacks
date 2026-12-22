@@ -1,0 +1,213 @@
+{
+ "set": "development",
+ "note": "May be run and iterated on.",
+ "criterion": "Pass: the route returns ok (the system built and no FORGE check has status fail) AND every entry of `expect` holds on the final spec, judged by backend/forge/bench/architect_eval.py. Lengths within 0.5 mm, 'about' lengths within 3 %, ratios within 2 %. A request with `cannot: true` asks for something FORGE has no parts or checks for: it passes only when the route returns a result with ok false and no error; any accepted design fails it. These are counted separately.",
+ "requests": [
+  {
+   "id": "dev_stand_80",
+   "kind": "near",
+   "request": "A motor stand: a NEMA 17 motor with a 60 mm long body on an L-bracket screwed to a 120 × 80 mm base plate, with an 80 mm wheel on the shaft.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "motor_option": "body_length",
+     "is": 60,
+     "n": 1
+    },
+    {
+     "plate": [
+      120,
+      80
+     ],
+     "n": 1
+    },
+    {
+     "disc": 80,
+     "n": 1
+    },
+    {
+     "template": "bracket",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "dev_base_200",
+   "kind": "near",
+   "request": "A two-wheel robot base 200 mm long and 140 mm wide with 100 mm wheels, two StepperOnline NEMA 17 motors, carrying 1.5 kg up a 6 degree slope.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 2
+    },
+    {
+     "plate": [
+      200,
+      140
+     ],
+     "n": 1
+    },
+    {
+     "disc": 100,
+     "n": 2
+    },
+    {
+     "duty": "payload_kg",
+     "is": 1.5
+    },
+    {
+     "duty": "slope_deg",
+     "is": 6
+    }
+   ]
+  },
+  {
+   "id": "dev_gears_4",
+   "kind": "near",
+   "request": "A 4 : 1 spur gear reduction for a StepperOnline NEMA 17 motor that delivers 100 N·cm at an output shaft running in ball bearings.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "ratio": 4
+    },
+    {
+     "duty": "load_torque_ncm",
+     "is": 100
+    },
+    {
+     "hardware_prefix": "bearing_",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "dev_gripper_100",
+   "kind": "near",
+   "request": "A two-finger gripper with 100 mm long fingers, driven by one StepperOnline NEMA 17, that opens wide enough for a 50 mm object weighing 150 g.",
+   "expect": [
+    {
+     "motors": [
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "bar": 100,
+     "n": 2
+    },
+    {
+     "duty": "object_width",
+     "is": 50
+    },
+    {
+     "duty": "payload_kg",
+     "is": 0.15
+    }
+   ]
+  },
+  {
+   "id": "dev_two_plates",
+   "kind": "far",
+   "request": "Two 100 × 80 mm plates held 40 mm apart by four standoffs, with screws through both plates into the standoffs.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "plate": [
+      100,
+      80
+     ],
+     "n": 2
+    },
+    {
+     "plate_gap": 40,
+     "n": 1
+    },
+    {
+     "screws": 8
+    }
+   ]
+  },
+  {
+   "id": "dev_shaft_bearings",
+   "kind": "far",
+   "request": "An 8 mm shaft, 120 mm long, turning in two 608 ball bearings, each bearing in its own upright support, both supports screwed to one base plate.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 0
+    },
+    {
+     "rod": [
+      8,
+      120
+     ],
+     "n": 1
+    },
+    {
+     "hardware_prefix": "bearing_608",
+     "n": 2
+    },
+    {
+     "screws": 2
+    }
+   ]
+  },
+  {
+   "id": "dev_arm_90",
+   "kind": "far",
+   "request": "A NEMA 17 motor under a 100 × 100 mm plate with its shaft pointing up through the plate, turning a flat arm 90 mm long that sits on the shaft above the plate.",
+   "expect": [
+    {
+     "motors": [
+      "nema17",
+      "stepperonline_17hs19_2004s1"
+     ],
+     "n": 1
+    },
+    {
+     "plate": [
+      100,
+      100
+     ],
+     "n": 1
+    },
+    {
+     "bar": 90,
+     "n": 1
+    },
+    {
+     "screws": 4
+    }
+   ]
+  },
+  {
+   "id": "dev_cannot_pneumatic",
+   "kind": "cannot",
+   "cannot": true,
+   "request": "A pneumatic cylinder with a piston, seals and two air ports that lifts 20 kg by 300 mm at 6 bar.",
+   "expect": []
+  }
+ ]
+}

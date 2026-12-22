@@ -1,0 +1,32 @@
+{
+ "brief_id": "t04-bracket-long",
+ "attempt": 1,
+ "label": "qwen2.5-7b-instruct-q4km@local",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 30,
+  "params": {
+   "base_length": {
+    "equals": 80
+   },
+   "upright_height": {
+    "equals": 60
+   }
+  },
+  "load": {
+   "load_kg": 20,
+   "min_safety_factor": 2
+  }
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": null,
+ "outcome": "no_design",
+ "reason": "save_design never returned a saved design in this run"
+}

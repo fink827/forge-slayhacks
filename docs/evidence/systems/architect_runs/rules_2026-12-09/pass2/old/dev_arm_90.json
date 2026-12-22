@@ -1,0 +1,345 @@
+{
+ "id": "dev_arm_90",
+ "kind": "far",
+ "request": "A NEMA 17 motor under a 100 × 100 mm plate with its shaft pointing up through the plate, turning a flat arm 90 mm long that sits on the shaft above the plate.",
+ "date": "2026-12-09",
+ "pass": false,
+ "missed": [
+  "no proposal passed FORGE's checks"
+ ],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 65761,
+ "seconds": 24.7,
+ "stopped_by": "its limit of 6 proposals",
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Shaft pass through the arm': a seat needs a depth above 0 and a hole through its lip smaller than the seat (Ø5.1 mm)."
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 22.38 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 22.4 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 22.38 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 22.4 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 4,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 22.38 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 22.4 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 5,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 26.11 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 26.1 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 6,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 29.85 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 29.8 mm³: motor goes right through arm: make arm at least 1 mm thicker, or let motor stand 1 mm proud by the `offset` of its mate."
+   ],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Made arm thicker and increased the offset to fully clear the motor shaft."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 1 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 1 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "fail",
+   "basis": "measured",
+   "detail": "1 pair of parts overlap: motor/Shaft and arm by 29.85 mm³"
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M3×10. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Motor and arm",
+  "units": "mm",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Plate",
+    "material": "petg",
+    "params": {
+     "length": 100.0,
+     "width": 100.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "nema17",
+    "name": "Motor",
+    "material": null,
+    "params": {
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "arm",
+    "template": "custom",
+    "hardware": null,
+    "name": "Arm",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 90.0,
+     "width": 25.0,
+     "height": 12.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "arm.width",
+    "to": "25",
+    "why": "Width of the rotating arm"
+   },
+   {
+    "set": "arm.length",
+    "to": "90",
+    "why": "Length of the rotating arm as requested"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor against the bottom of the plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "arm.bottom",
+    "kind": "against",
+    "offset": "10",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Arm on the motor shaft lifted higher to clear the shaft top"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor pilot boss and shaft through the plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "arm"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.1,
+    "depth": "4",
+    "opening": "4.5",
+    "title": "Shaft pass through the arm"
+   }
+  ],
+  "duty": null
+ },
+ "rules": "old"
+}

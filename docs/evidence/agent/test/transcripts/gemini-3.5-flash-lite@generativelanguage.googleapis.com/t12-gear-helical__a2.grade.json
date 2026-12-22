@@ -1,0 +1,117 @@
+{
+ "brief_id": "t12-gear-helical",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "spur_gear",
+  "params": {
+   "helix_angle": {
+    "equals": 20
+   },
+   "teeth": {
+    "equals": 30
+   }
+  },
+  "derived": {
+   "Outside diameter": {
+    "max": 52
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 2,
+  "found_in_tool_results": 2,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "20 °",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "3D & Download STEP / STL:** [Helical Gear 30T 20° OD 50.89",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.89 mm",
+    "value": 50.89,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Download STEP / STL:** [Helical Gear 30T 20° OD 50.89 mm](http://localh",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/6ITF9siKMSk3moNH05vAFw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "spur_gear",
+  "name": "Helical Gear 30T 20deg OD50.89mm",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 1.5,
+   "teeth": 30,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 20.0,
+   "helix_hand": "right",
+   "face_width": 8.0,
+   "bore_type": "round",
+   "bore_diameter": 5.0,
+   "flat_depth": 0.5,
+   "hub_diameter": 0.0,
+   "hub_length": 5.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 6.0,
+   "chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "spur_gear",
+    "measured": "spur_gear",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 11 checks of this part"
+   },
+   {
+    "requirement": "params.helix_angle",
+    "wanted": "= 20 °",
+    "measured": "20.0 °",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 20.0
+   },
+   {
+    "requirement": "params.teeth",
+    "wanted": "= 30",
+    "measured": "30",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 30
+   },
+   {
+    "requirement": "derived.Outside diameter",
+    "wanted": "≤ 52",
+    "measured": "50.888 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 50.888
+   }
+  ]
+ },
+ "outcome": "passed"
+}

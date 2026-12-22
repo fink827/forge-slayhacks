@@ -1,0 +1,366 @@
+{
+ "id": "held_wheel_bearing",
+ "kind": "far",
+ "request": "A single free-running 70 mm wheel on an 8 mm axle that turns in a 608 ball bearing seated in the upright of an L-bracket, with the bracket screwed to a base plate.",
+ "date": "2026-12-08",
+ "pass": false,
+ "missed": [
+  "no proposal passed FORGE's checks"
+ ],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 71035,
+ "seconds": 47.3,
+ "stopped_by": "its limit of 6 proposals",
+ "error": null,
+ "declined": null,
+ "waits": [
+  "Waiting 2 s for Google Gemini's rate limit",
+  "Waiting 2 s for Google Gemini's rate limit",
+  "Waiting 4 s for Google Gemini's rate limit"
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Bearing seat in bracket': a seat 6 mm deep leaves no lip in bracket, which is 6 mm thick there."
+   ],
+   "advice": [
+    "Make bracket thicker than the seat is deep, or the seat's `depth` at most 5."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: base and wheel by 2275.60 mm³"
+   ],
+   "advice": [
+    "base and wheel overlap by 2275.6 mm³: move bearing 13.0 mm toward +z: make bracket.upright_height 26.0 mm larger (bearing sits at its mid-height); or move bracket 21.5 mm toward −x: add -21.5 to `dx` of the mate base.top → bracket.base_bottom (now 0); or move bracket 71.0 mm toward +y: add +71.0 to `dy` of the mate base.top → bracket.base_bottom (now 0)."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: bracket and wheel by 81.10 mm³"
+   ],
+   "advice": [
+    "bracket and wheel overlap by 81.1 mm³: move wheel 1.5 mm toward −x: make wheel.width 18.0 (now 15); its mate's offset '-wheel.width / 2' follows."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 4,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: bracket and wheel by 81.10 mm³"
+   ],
+   "advice": [
+    "bracket and wheel overlap by 81.1 mm³: move wheel 1.5 mm toward −x: make wheel.width 21.0 (now 18); its mate's offset '-wheel.width / 2' follows."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 5,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: bracket and wheel by 81.10 mm³"
+   ],
+   "advice": [
+    "bracket and wheel overlap by 81.1 mm³: move wheel 1.5 mm toward −x: make wheel.width 24.0 (now 21); its mate's offset '-wheel.width / 2' follows."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 6,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: bracket and wheel by 81.10 mm³"
+   ],
+   "advice": [
+    "bracket and wheel overlap by 81.1 mm³: move wheel 1.5 mm toward −x: make wheel.width 27.0 (now 24); its mate's offset '-wheel.width / 2' follows."
+   ],
+   "parts": 5
+  }
+ ],
+ "notes": [
+  "Base plate supports the L-bracket.",
+  "L-bracket holds a 608 ball bearing in a seated upright with enough thickness to leave a proper lip.",
+  "An 8 mm custom axle shaft runs through the bearing and carries the 70 mm free-running wheel.",
+  "Upright height increased to elevate the wheel above the base plate.",
+  "Increased wheel width to 24.0 mm to clear the bracket."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 4 mates hold. 3 were measured on the solids (axes in line, clearances, faces touching); the other 1 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "fail",
+   "basis": "measured",
+   "detail": "1 pair of parts overlap: bracket and wheel by 81.10 mm³"
+  },
+  {
+   "id": "fasteners",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "Bracket screw 1: 4.0 mm of thread is 1.33 × d; the rule of thumb is 1.5 × d; Bracket screw 2: 4.0 mm of thread is 1.33 × d; the rule of thumb is 1.5 × d. Screws: 2 × ISO 4762 M3×12. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "axle is free away from bearing (+x); axle is free toward bearing (−x); bearing is free toward axle (+x); wheel is free toward axle (+x) (the first stop is bracket, after 9.5 mm); wheel is free away from axle (−x). Only friction in the fit holds a free part. bearing away from axle (−x): held by bracket after 0.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Free-running wheel assembly",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base Plate",
+    "material": "petg",
+    "params": {
+     "length": 90.0,
+     "width": 70.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50.0,
+     "upright_height": 64.0,
+     "width": 30.0,
+     "thickness": 8.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bearing",
+    "template": null,
+    "hardware": "bearing_608",
+    "name": "Bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "axle",
+    "template": "custom",
+    "hardware": null,
+    "name": "Axle Shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 41.0,
+     "diameter": 8.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "wheel",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Free Wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 70.0,
+     "width": 24.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 8.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "bracket.width",
+    "to": "bearing.outer_diameter + 8",
+    "why": "Bracket width accommodates the bearing outer diameter with walls"
+   },
+   {
+    "set": "bracket.upright_height",
+    "to": "bearing.outer_diameter + 16 + 26",
+    "why": "Upright is tall enough to house the bearing and lift the wheel clear of the base plate"
+   },
+   {
+    "set": "axle.height",
+    "to": "bearing.width + wheel.width + 10",
+    "why": "Axle spans through the bearing and into the wheel"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "bracket.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bracket on base"
+   },
+   {
+    "a": "bracket.upright_inner",
+    "b": "bearing.side_b",
+    "kind": "against",
+    "offset": "1 - bearing.width",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bearing seated in upright"
+   },
+   {
+    "a": "bearing.bore",
+    "b": "axle.axis",
+    "kind": "align",
+    "offset": "-5",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Axle through bearing"
+   },
+   {
+    "a": "axle.axis",
+    "b": "wheel.bore",
+    "kind": "align",
+    "offset": "-wheel.width / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Wheel on axle"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "bearing.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": "bearing.width - 1",
+    "opening": "bearing.outer_diameter - 2.6",
+    "title": "Bearing seat in bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket"
+    ],
+    "into": "base",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bracket screw 2"
+   }
+  ],
+  "duty": null
+ }
+}

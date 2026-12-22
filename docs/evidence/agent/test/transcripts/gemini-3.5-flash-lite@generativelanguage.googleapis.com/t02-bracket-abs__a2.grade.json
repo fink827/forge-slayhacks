@@ -1,0 +1,208 @@
+{
+ "brief_id": "t02-bracket-abs",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "abs",
+  "max_mass_g": 7,
+  "load": {
+   "load_kg": 3,
+   "min_safety_factor": 3
+  }
+ },
+ "numbers": {
+  "stated": 14,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [
+   {
+    "text": "29.42 N",
+    "value": 29.42,
+    "decimals": 2,
+    "unit": "N",
+    "context": "Analysis (Fine Mesh):**   * **Load:** 29.42 N (≈ 3.00 kg)",
+    "found": "not_found"
+   }
+  ],
+  "numbers": [
+   {
+    "text": "1.04 g",
+    "value": 1.04,
+    "decimals": 2,
+    "unit": "g",
+    "context": "type:** L-Bracket * **Material:** ABS (density 1.04 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "ABS (density 1.04 g/cm³) * **Dimensions:** 30 mm base length,",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "1.04 g/cm³) * **Dimensions:** 30 mm base length, 30 mm upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 mm",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "30 mm base length, 30 mm upright height, 20 mm width, 2.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "base length, 30 mm upright height, 20 mm width, 2.0 mm wall",
+    "found": "tool_result"
+   },
+   {
+    "text": "15 mm",
+    "value": 15.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "20 mm width, 2.0 mm wall thickness, with a 15 mm corner gusset",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.5 mm",
+    "value": 2.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm wall thickness, with a 15 mm corner gusset (2.5 mm thick), 3 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "3 mm",
+    "value": 3.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "with a 15 mm corner gusset (2.5 mm thick), 3 mm inner bend",
+    "found": "tool_result"
+   },
+   {
+    "text": "2 mm",
+    "value": 2.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "gusset (2.5 mm thick), 3 mm inner bend radius, 2 mm edge fillets,",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.61 g",
+    "value": 2.61,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Ø4.3 mm clearance holes on each leg. * **Mass:** 2.61 g (well below",
+    "found": "tool_result"
+   },
+   {
+    "text": "7 g",
+    "value": 7.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "on each leg. * **Mass:** 2.61 g (well below the 7 g limit) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "29.42 N",
+    "value": 29.42,
+    "decimals": 2,
+    "unit": "N",
+    "context": "Analysis (Fine Mesh):**   * **Load:** 29.42 N (≈ 3.00 kg)",
+    "found": "not_found"
+   },
+   {
+    "text": "3.00 kg",
+    "value": 3.0,
+    "decimals": 2,
+    "unit": "kg",
+    "context": "Analysis (Fine Mesh):**   * **Load:** 29.42 N (≈ 3.00 kg) pushing down",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.715 mm",
+    "value": 0.715,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "required minimum of 3)   * **Max Deflection:** 0.715 mm   *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/0pwO1e1XwfijN85gyr0gbA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "ABS L-Bracket (3kg load, 2.6g)",
+  "material": "abs",
+  "units": "mm",
+  "params": {
+   "base_length": 30.0,
+   "upright_height": 30.0,
+   "width": 20.0,
+   "thickness": 2.0,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 2.5,
+   "gusset_size": 15.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "abs (ABS)",
+    "measured": "abs (ABS)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 7 g",
+    "measured": "2.61 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 2.61230709301554,
+    "limit": 7
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 3 under 29.4 N (≈ 3.00 kg)",
+    "measured": "4.77",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (28,353 10-node quadratic tetrahedrons, 0.99 mm): tensile strength of ABS (40 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 4.773803833514015,
+    "limit": 3
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,770 @@
+{
+ "id": "held_three_plates",
+ "kind": "far",
+ "request": "A stack of three 120 × 90 mm plates on standoffs, 35 mm between one plate and the next, all screwed together.",
+ "date": "2026-12-08",
+ "pass": false,
+ "missed": [
+  "gaps between plates [47.0, 47.0], wanted 2 of 35 mm"
+ ],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 103814,
+ "seconds": 232.4,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [
+  "Waiting 2 s for Google Gemini's rate limit"
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Top standoff 2 upper screw': spacer_t2 has no material behind spacer_t1.top for the screw to thread into."
+   ],
+   "advice": [
+    "The screw's thread starts at the origin of spacer_t1.top and runs against its z, and spacer_t2 is not there. Put `at` on the face of spacer_t2 that touches the clamped part (for a spacer `spacer_t2.top` or `spacer_t2.bottom`), so the screw is where spacer_t2 is."
+   ],
+   "parts": 11
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 12 pairs of parts overlap: spacer_b1 and screw_9 by 55.79 mm³; spacer_b2 and screw_11 by 55.79 mm³; spacer_b3 and screw_13 by 55.79 mm³"
+   ],
+   "advice": [
+    "spacer_b2 and screw_11 overlap by 55.8 mm³: screw_11 is the screw of the joint 'Top standoff 2 lower screw'. To clear the screw and its head: move spacer_b2 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.top → spacer_b2.bottom (now -54); or move spacer_b2 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.top → spacer_b2.bottom (now -54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t1 and screw_2 overlap by 55.8 mm³: screw_2 is the screw of the joint 'Bottom standoff 1 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t1 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.top → spacer_t1.bottom (now -54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_b1 and screw_9 overlap by 55.8 mm³: screw_9 is the screw of the joint 'Top standoff 1 lower screw'. To clear the screw and its head: move spacer_b1 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.top → spacer_b1.bottom (now -54); or move spacer_b1 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.top → spacer_b1.bottom (now -54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t2 and screw_4 overlap by 55.8 mm³: screw_4 is the screw of the joint 'Bottom standoff 2 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t2 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.top → spacer_t2.bottom (now -54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_b4 and screw_15 overlap by 55.8 mm³: screw_15 is the screw of the joint 'Top standoff 4 lower screw'. To clear the screw and its head: move spacer_b4 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.top → spacer_b4.bottom (now 54); or move spacer_b4 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.top → spacer_b4.bottom (now 54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t3 and screw_6 overlap by 55.8 mm³: screw_6 is the screw of the joint 'Bottom standoff 3 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t3 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.top → spacer_t3.bottom (now 54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_b3 and screw_13 overlap by 55.8 mm³: screw_13 is the screw of the joint 'Top standoff 3 lower screw'. To clear the screw and its head: move spacer_b3 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.top → spacer_b3.bottom (now 54); or move spacer_b3 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.top → spacer_b3.bottom (now 54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t4 and screw_8 overlap by 55.8 mm³: screw_8 is the screw of the joint 'Bottom standoff 4 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t4 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.top → spacer_t4.bottom (now 54); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "and 4 more; the first ones are the largest."
+   ],
+   "parts": 11
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 12 pairs of parts overlap: spacer_b1 and screw_9 by 55.79 mm³; spacer_b2 and screw_11 by 55.79 mm³; spacer_b3 and screw_13 by 55.79 mm³"
+   ],
+   "advice": [
+    "spacer_b2 and screw_11 overlap by 55.8 mm³: screw_11 is the screw of the joint 'Top standoff 2 lower screw'. To clear the screw and its head: move spacer_b2 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.corner_2 → spacer_b2.bottom (now 0); or move spacer_b2 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.corner_2 → spacer_b2.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t1 and screw_2 overlap by 55.8 mm³: screw_2 is the screw of the joint 'Bottom standoff 1 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t1 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_1 → spacer_t1.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_b1 and screw_9 overlap by 55.8 mm³: screw_9 is the screw of the joint 'Top standoff 1 lower screw'. To clear the screw and its head: move spacer_b1 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.corner_1 → spacer_b1.bottom (now 0); or move spacer_b1 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.corner_1 → spacer_b1.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t2 and screw_4 overlap by 55.8 mm³: screw_4 is the screw of the joint 'Bottom standoff 2 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t2 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_2 → spacer_t2.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_b4 and screw_15 overlap by 55.8 mm³: screw_15 is the screw of the joint 'Top standoff 4 lower screw'. To clear the screw and its head: move spacer_b4 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.corner_4 → spacer_b4.bottom (now 0); or move spacer_b4 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.corner_4 → spacer_b4.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t3 and screw_6 overlap by 55.8 mm³: screw_6 is the screw of the joint 'Bottom standoff 3 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t3 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_3 → spacer_t3.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_b3 and screw_13 overlap by 55.8 mm³: screw_13 is the screw of the joint 'Top standoff 3 lower screw'. To clear the screw and its head: move spacer_b3 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_bottom.corner_3 → spacer_b3.bottom (now 0); or move spacer_b3 8.7 mm toward −x: add -8.7 to `dx` of the mate plate_bottom.corner_3 → spacer_b3.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t4 and screw_8 overlap by 55.8 mm³: screw_8 is the screw of the joint 'Bottom standoff 4 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height); or move spacer_t4 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_4 → spacer_t4.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "and 4 more; the first ones are the largest."
+   ],
+   "parts": 11
+  },
+  {
+   "n": 4,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 8 pairs of parts overlap: spacer_t1 and screw_2 by 55.79 mm³; spacer_t2 and screw_4 by 55.79 mm³; spacer_t3 and screw_6 by 55.79 mm³"
+   ],
+   "advice": [
+    "spacer_t1 and screw_2 overlap by 55.8 mm³: screw_2 is the screw of the joint 'Bottom standoff 1 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 4); or move spacer_t1 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_1 → spacer_t1.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t2 and screw_4 overlap by 55.8 mm³: screw_4 is the screw of the joint 'Bottom standoff 2 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 4); or move spacer_t2 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_2 → spacer_t2.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t3 and screw_6 overlap by 55.8 mm³: screw_6 is the screw of the joint 'Bottom standoff 3 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 4); or move spacer_t3 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_3 → spacer_t3.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t4 and screw_8 overlap by 55.8 mm³: screw_8 is the screw of the joint 'Bottom standoff 4 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 4); or move spacer_t4 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_4 → spacer_t4.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "screw_6 and screw_13 overlap by 53.5 mm³: screw_6 is the screw of the joint 'Bottom standoff 3 upper screw'. Its neighbour screw_13 is the screw of 'Top standoff 3 lower screw': move one joint.",
+    "screw_8 and screw_15 overlap by 53.5 mm³: screw_8 is the screw of the joint 'Bottom standoff 4 upper screw'. Its neighbour screw_15 is the screw of 'Top standoff 4 lower screw': move one joint.",
+    "screw_2 and screw_9 overlap by 53.5 mm³: screw_2 is the screw of the joint 'Bottom standoff 1 upper screw'. Its neighbour screw_9 is the screw of 'Top standoff 1 lower screw': move one joint.",
+    "screw_4 and screw_11 overlap by 53.5 mm³: screw_4 is the screw of the joint 'Bottom standoff 2 upper screw'. Its neighbour screw_11 is the screw of 'Top standoff 2 lower screw': move one joint."
+   ],
+   "parts": 11
+  },
+  {
+   "n": 5,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 8 pairs of parts overlap: spacer_t1 and screw_2 by 55.79 mm³; spacer_t2 and screw_4 by 55.79 mm³; spacer_t3 and screw_6 by 55.79 mm³"
+   ],
+   "advice": [
+    "spacer_t1 and screw_2 overlap by 55.8 mm³: screw_2 is the screw of the joint 'Bottom standoff 1 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 8); or move spacer_t1 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_1 → spacer_t1.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t2 and screw_4 overlap by 55.8 mm³: screw_4 is the screw of the joint 'Bottom standoff 2 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 8); or move spacer_t2 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_2 → spacer_t2.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t3 and screw_6 overlap by 55.8 mm³: screw_6 is the screw of the joint 'Bottom standoff 3 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 8); or move spacer_t3 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_3 → spacer_t3.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "spacer_t4 and screw_8 overlap by 55.8 mm³: screw_8 is the screw of the joint 'Bottom standoff 4 upper screw'. To clear the screw and its head: move plate_middle 4.0 mm toward +z: add +4.0 to `offset` of the mate plate_bottom.top → plate_middle.bottom (now spacer_b1.height + 8); or move spacer_t4 8.7 mm toward +x: add +8.7 to `dx` of the mate plate_middle.corner_4 → spacer_t4.bottom (now 0); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "screw_6 and screw_13 overlap by 53.5 mm³: screw_6 is the screw of the joint 'Bottom standoff 3 upper screw'. Its neighbour screw_13 is the screw of 'Top standoff 3 lower screw': move one joint.",
+    "screw_8 and screw_15 overlap by 53.5 mm³: screw_8 is the screw of the joint 'Bottom standoff 4 upper screw'. Its neighbour screw_15 is the screw of 'Top standoff 4 lower screw': move one joint.",
+    "screw_2 and screw_9 overlap by 53.5 mm³: screw_2 is the screw of the joint 'Bottom standoff 1 upper screw'. Its neighbour screw_9 is the screw of 'Top standoff 1 lower screw': move one joint.",
+    "screw_4 and screw_11 overlap by 53.5 mm³: screw_4 is the screw of the joint 'Bottom standoff 2 upper screw'. Its neighbour screw_11 is the screw of 'Top standoff 2 lower screw': move one joint."
+   ],
+   "parts": 11
+  },
+  {
+   "n": 6,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 11
+  }
+ ],
+ "notes": [
+  "Three identical 120x90 mm mounting plates form the stack.",
+  "Standoffs of 35 mm height separate the plates.",
+  "M3 screws fasten each plate to the standoffs.",
+  "Plate offset increased to provide total clearance for opposing screw heads.",
+  "Top standoffs offset in dx by 8.7 mm to avoid coaxial screw head and standoff collisions."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 10 mates hold. 0 were measured on the solids (axes in line, clearances, faces touching); the other 10 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (335 pairs checked). 16 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "Bottom standoff 1 upper screw: 12.00 mm gap under plate_middle; Bottom standoff 2 upper screw: 12.00 mm gap under plate_middle; Bottom standoff 3 upper screw: 12.00 mm gap under plate_middle; Bottom standoff 4 upper screw: 12.00 mm gap under plate_middle. Screws: 8 × ISO 4762 M3×20, 8 × ISO 4762 M3×30. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Plate stack",
+  "units": "mm",
+  "ground": "plate_bottom",
+  "parts": [
+   {
+    "id": "plate_bottom",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Bottom plate",
+    "material": "petg",
+    "params": {
+     "length": 120.0,
+     "width": 90.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "plate_middle",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Middle plate",
+    "material": "petg",
+    "params": {
+     "length": 120.0,
+     "width": 90.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "plate_top",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Top plate",
+    "material": "petg",
+    "params": {
+     "length": 120.0,
+     "width": 90.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_b1",
+    "template": "custom",
+    "hardware": null,
+    "name": "Bottom Standoff 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_b2",
+    "template": "custom",
+    "hardware": null,
+    "name": "Bottom Standoff 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_b3",
+    "template": "custom",
+    "hardware": null,
+    "name": "Bottom Standoff 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_b4",
+    "template": "custom",
+    "hardware": null,
+    "name": "Bottom Standoff 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_t1",
+    "template": "custom",
+    "hardware": null,
+    "name": "Top Standoff 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_t2",
+    "template": "custom",
+    "hardware": null,
+    "name": "Top Standoff 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_t3",
+    "template": "custom",
+    "hardware": null,
+    "name": "Top Standoff 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_t4",
+    "template": "custom",
+    "hardware": null,
+    "name": "Top Standoff 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "plate_middle.length",
+    "to": "plate_bottom.length",
+    "why": "all plates share the same dimensions"
+   },
+   {
+    "set": "plate_middle.width",
+    "to": "plate_bottom.width",
+    "why": "all plates share the same dimensions"
+   },
+   {
+    "set": "plate_top.length",
+    "to": "plate_bottom.length",
+    "why": "all plates share the same dimensions"
+   },
+   {
+    "set": "plate_top.width",
+    "to": "plate_bottom.width",
+    "why": "all plates share the same dimensions"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate_bottom.corner_1",
+    "b": "spacer_b1.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bottom standoff 1 on bottom plate corner"
+   },
+   {
+    "a": "plate_bottom.corner_2",
+    "b": "spacer_b2.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bottom standoff 2 on bottom plate corner"
+   },
+   {
+    "a": "plate_bottom.corner_3",
+    "b": "spacer_b3.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bottom standoff 3 on bottom plate corner"
+   },
+   {
+    "a": "plate_bottom.corner_4",
+    "b": "spacer_b4.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bottom standoff 4 on bottom plate corner"
+   },
+   {
+    "a": "plate_bottom.top",
+    "b": "plate_middle.bottom",
+    "kind": "against",
+    "offset": "spacer_b1.height + 12",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Middle plate on bottom standoffs with screw head clearance"
+   },
+   {
+    "a": "plate_middle.corner_1",
+    "b": "spacer_t1.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 8.7,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Top standoff 1 on middle plate corner offset from bottom screw"
+   },
+   {
+    "a": "plate_middle.corner_2",
+    "b": "spacer_t2.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 8.7,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Top standoff 2 on middle plate corner offset from bottom screw"
+   },
+   {
+    "a": "plate_middle.corner_3",
+    "b": "spacer_t3.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 8.7,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Top standoff 3 on middle plate corner offset from bottom screw"
+   },
+   {
+    "a": "plate_middle.corner_4",
+    "b": "spacer_t4.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 8.7,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Top standoff 4 on middle plate corner offset from bottom screw"
+   },
+   {
+    "a": "plate_middle.top",
+    "b": "plate_top.bottom",
+    "kind": "against",
+    "offset": "spacer_t1.height + 12",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Top plate on top standoffs with screw head clearance"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "spacer_b1.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_bottom"
+    ],
+    "into": "spacer_b1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 1 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b1.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_b1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 1 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b2.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_bottom"
+    ],
+    "into": "spacer_b2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 2 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b2.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_b2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 2 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b3.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_bottom"
+    ],
+    "into": "spacer_b3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 3 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b3.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_b3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 3 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b4.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_bottom"
+    ],
+    "into": "spacer_b4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 4 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_b4.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_b4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom standoff 4 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t1.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_t1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 1 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t1.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_top"
+    ],
+    "into": "spacer_t1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 1 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t2.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_t2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 2 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t2.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_top"
+    ],
+    "into": "spacer_t2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 2 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t3.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_t3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 3 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t3.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_top"
+    ],
+    "into": "spacer_t3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 3 upper screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t4.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_middle"
+    ],
+    "into": "spacer_t4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 4 lower screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_t4.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate_top"
+    ],
+    "into": "spacer_t4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top standoff 4 upper screw"
+   }
+  ],
+  "duty": null
+ }
+}

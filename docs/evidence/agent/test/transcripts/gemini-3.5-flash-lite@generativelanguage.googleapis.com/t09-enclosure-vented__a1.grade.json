@@ -1,0 +1,256 @@
+{
+ "brief_id": "t09-enclosure-vented",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "enclosure",
+  "material": "petg",
+  "max_size_mm": [
+   120,
+   80,
+   45
+  ],
+  "max_mass_g": 150,
+  "params": {
+   "wall": {
+    "equals": 3
+   },
+   "vent_slots": {
+    "equals": 8
+   },
+   "cable_hole_diameter": {
+    "equals": 8
+   },
+   "lid": {
+    "equals": true
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "& Measurements - **Material:** PETG (density 1.27 g/cm³) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "120.0 mm",
+    "value": 120.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "g/cm³) - **Outer Dimensions (bounding box):** 120.0 × 60.0 × 43.0 mm (well within",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "g/cm³) - **Outer Dimensions (bounding box):** 120.0 × 60.0 × 43.0 mm (well within",
+    "found": "tool_result"
+   },
+   {
+    "text": "43.0 mm",
+    "value": 43.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "g/cm³) - **Outer Dimensions (bounding box):** 120.0 × 60.0 × 43.0 mm (well within",
+    "found": "tool_result"
+   },
+   {
+    "text": "120 mm",
+    "value": 120.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box):** 120.0 × 60.0 × 43.0 mm (well within the 120 × 80 × 45 mm limit) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box):** 120.0 × 60.0 × 43.0 mm (well within the 120 × 80 × 45 mm limit) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "45 mm",
+    "value": 45.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "box):** 120.0 × 60.0 × 43.0 mm (well within the 120 × 80 × 45 mm limit) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "90.66 g",
+    "value": 90.66,
+    "decimals": 2,
+    "unit": "g",
+    "context": "within the 120 × 80 × 45 mm limit) - **Mass:** 90.66 g total (Base:",
+    "found": "tool_result"
+   },
+   {
+    "text": "73.09 g",
+    "value": 73.09,
+    "decimals": 2,
+    "unit": "g",
+    "context": "× 45 mm limit) - **Mass:** 90.66 g total (Base: 73.09 g, Lid: 17.57",
+    "found": "tool_result"
+   },
+   {
+    "text": "17.57 g",
+    "value": 17.57,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Mass:** 90.66 g total (Base: 73.09 g, Lid: 17.57 g), comfortably",
+    "found": "tool_result"
+   },
+   {
+    "text": "150 g",
+    "value": 150.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "73.09 g, Lid: 17.57 g), comfortably under the 150 g limit -",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.0 mm",
+    "value": 3.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "comfortably under the 150 g limit - **Walls:** 3.0 mm thick -",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Features:** 8 vent slots in the lid and an 8.0 mm cable port on",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/iyHlTOnf5lwGivGcsry9CQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "enclosure",
+  "name": "PETG Enclosure",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 120.0,
+   "width": 60.0,
+   "height": 40.0,
+   "wall": 3.0,
+   "floor": 2.0,
+   "corner_radius": 4.0,
+   "bosses": true,
+   "boss_diameter": 6.5,
+   "screw_hole_diameter": 2.5,
+   "lid": true,
+   "lid_thickness": 2.0,
+   "lid_lip": 2.0,
+   "fit_clearance": 0.2,
+   "vent_slots": 8,
+   "vent_slot_width": 2.0,
+   "cable_hole_diameter": 8.0,
+   "edge_fillet": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 9,
+  "total": 9,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "enclosure",
+    "measured": "enclosure",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 150 g",
+    "measured": "90.66 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise) (sum of the parts of the assembly, each × its quantity)",
+    "value": 90.65524296975708,
+    "limit": 150
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 120 × 80 × 45 mm (largest first)",
+    "measured": "120.00 × 60.00 × 43.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     120.0,
+     60.0,
+     43.0
+    ],
+    "limit": [
+     120.0,
+     80.0,
+     45.0
+    ]
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 10 checks of this part"
+   },
+   {
+    "requirement": "params.wall",
+    "wanted": "= 3 mm",
+    "measured": "3.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3.0
+   },
+   {
+    "requirement": "params.vent_slots",
+    "wanted": "= 8",
+    "measured": "8",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8
+   },
+   {
+    "requirement": "params.cable_hole_diameter",
+    "wanted": "= 8 mm",
+    "measured": "8.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8.0
+   },
+   {
+    "requirement": "params.lid",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   }
+  ]
+ },
+ "outcome": "passed"
+}

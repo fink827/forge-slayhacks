@@ -1,0 +1,175 @@
+{
+ "brief_id": "t01-bracket-12kg",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 16,
+  "load": {
+   "load_kg": 12,
+   "min_safety_factor": 2.5
+  }
+ },
+ "numbers": {
+  "stated": 11,
+  "found_in_tool_results": 11,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "FORGE's kernel & FEA) * **Material**: PETG (1.27 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "PETG (1.27 g/cm³) * **Dimensions**: 30 mm base length ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "g/cm³) * **Dimensions**: 30 mm base length × 30 mm upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 mm",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "30 mm base length × 30 mm upright height × 20 mm width, with a",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.8 mm",
+    "value": 3.8,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "height × 20 mm width, with a wall thickness of 3.8 mm and a 15 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "15 mm",
+    "value": 15.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm width, with a wall thickness of 3.8 mm and a 15 mm corner",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.46 g",
+    "value": 5.46,
+    "decimals": 2,
+    "unit": "g",
+    "context": "3.8 mm and a 15 mm corner gusset. * **Mass**: **5.46 g** (well under",
+    "found": "tool_result"
+   },
+   {
+    "text": "16 g",
+    "value": 16.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "gusset. * **Mass**: **5.46 g** (well under the 16 g limit). *",
+    "found": "tool_result"
+   },
+   {
+    "text": "117.7 N",
+    "value": 117.7,
+    "decimals": 1,
+    "unit": "N",
+    "context": "g** (well under the 16 g limit). * **Load**: 117.7 N (≈ 12.00",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.00 kg",
+    "value": 12.0,
+    "decimals": 2,
+    "unit": "kg",
+    "context": "under the 16 g limit). * **Load**: 117.7 N (≈ 12.00 kg). * **Safety",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.919 mm",
+    "value": 0.919,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "quadratic tetrahedrons). * **Max Deflection**: 0.919 mm under full",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/_0rQHK3UL7tBg8wuK_gOfg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG Shelf Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 30.0,
+   "upright_height": 30.0,
+   "width": 20.0,
+   "thickness": 3.8,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 2.0,
+   "gusset_size": 15.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 16 g",
+    "measured": "5.46 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 5.457251979338331,
+    "limit": 16
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 2.5 under 117.7 N (≈ 12.00 kg)",
+    "measured": "2.54",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (37,495 10-node quadratic tetrahedrons, 1.18 mm): tensile strength of PETG (50 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 2.5439815646176234,
+    "limit": 2.5
+   }
+  ]
+ },
+ "outcome": "passed"
+}

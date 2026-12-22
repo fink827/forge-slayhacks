@@ -1,0 +1,138 @@
+{
+ "brief_id": "t06-wheel-light",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "wheel",
+  "material": "pla",
+  "max_mass_g": 60,
+  "params": {
+   "diameter": {
+    "equals": 100
+   },
+   "width": {
+    "equals": 25
+   },
+   "bore_type": {
+    "equals": "hex"
+   },
+   "bore_diameter": {
+    "equals": 8
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://127.0.0.1:8200/s/OblHBOUSfNYxhuz3qdZOBQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "wheel",
+  "name": "PLA Wheel 100x25 hex8",
+  "material": "pla",
+  "units": "mm",
+  "params": {
+   "diameter": 100.0,
+   "width": 25.0,
+   "rim_thickness": 4.0,
+   "web_thickness": 3.0,
+   "web_position": "flush",
+   "hub_diameter": 14.0,
+   "hub_extension": 0.0,
+   "bore_type": "hex",
+   "bore_diameter": 8.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.1,
+   "tire_groove": false,
+   "tire_groove_width": 9.0,
+   "tire_groove_depth": 2.0,
+   "traction_grooves": 0,
+   "traction_groove_width": 1.5,
+   "traction_groove_depth": 1.0,
+   "lightening_holes": 6,
+   "lightening_hole_diameter": 16.15,
+   "mounting_holes": 0,
+   "mounting_hole_diameter": 3.2,
+   "mounting_hole_pcd": 22.0,
+   "edge_fillet": 0.0,
+   "edge_chamfer": 0.0,
+   "include_tire": false,
+   "tire_thickness": 3.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "wheel",
+    "measured": "wheel",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "pla (PLA)",
+    "measured": "pla (PLA)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 60 g",
+    "measured": "59.99 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 59.992399237422056,
+    "limit": 60
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 7 checks of this part"
+   },
+   {
+    "requirement": "params.diameter",
+    "wanted": "= 100 mm",
+    "measured": "100.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 100.0
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 25 mm",
+    "measured": "25.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 25.0
+   },
+   {
+    "requirement": "params.bore_type",
+    "wanted": "= hex",
+    "measured": "hex",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "hex"
+   },
+   {
+    "requirement": "params.bore_diameter",
+    "wanted": "= 8 mm",
+    "measured": "8.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

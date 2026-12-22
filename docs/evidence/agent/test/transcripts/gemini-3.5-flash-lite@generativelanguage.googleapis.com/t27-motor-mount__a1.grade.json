@@ -1,0 +1,191 @@
+{
+ "brief_id": "t27-motor-mount",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "motor_mount",
+  "max_size_mm": [
+   170,
+   170,
+   170
+  ],
+  "params": {
+   "plate_thickness": {
+    "equals": 6
+   },
+   "base_screw": {
+    "equals": "m5"
+   },
+   "shaft_diameter": {
+    "equals": 10
+   },
+   "shaft_length": {
+    "equals": 80
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 7,
+  "found_in_tool_results": 7,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "155.0 mm",
+    "value": 155.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "deterministic checks): * **Overall size:** 155.0 × 54.0 × 52.3 mm (bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "54.0 mm",
+    "value": 54.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "deterministic checks): * **Overall size:** 155.0 × 54.0 × 52.3 mm (bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "52.3 mm",
+    "value": 52.3,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "deterministic checks): * **Overall size:** 155.0 × 54.0 × 52.3 mm (bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "170 mm",
+    "value": 170.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 54.0 × 52.3 mm (bounding box, well within the 170 mm maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "145.0 mm",
+    "value": 145.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "length limit). * **Overall length (measured):** 145.0 mm. * **Plate",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.0 mm",
+    "value": 6.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(measured):** 145.0 mm. * **Plate thickness:** 6.0 mm. * **Base",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "screws:** M5. * **Output shaft:** Ø10 mm × 80 mm long. *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/uxS4L_0xs2zy2noQfSU7uw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "motor_mount",
+  "name": "NEMA 17 Motor Mount (6mm plate, M5 base, 10x80 shaft)",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "plate_thickness": 6.0,
+   "width": 54.0,
+   "base_length": 50.0,
+   "gussets": true,
+   "gusset_thickness": 3.0,
+   "motor_clearance": 1.0,
+   "hole_fit": "medium",
+   "pilot_clearance": 0.3,
+   "base_screw": "m5",
+   "motor_length": 40.0,
+   "motor_shaft_length": 24.0,
+   "screw_length": 0.0,
+   "coupler_length": 25.0,
+   "coupler_diameter": 19.0,
+   "shaft_gap": 1.0,
+   "bore_clearance": 0.15,
+   "shaft_diameter": 10.0,
+   "shaft_length": 80.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 7,
+  "total": 7,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "motor_mount",
+    "measured": "motor_mount",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 170 × 170 × 170 mm (largest first)",
+    "measured": "155.00 × 54.00 × 52.30 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     155.0,
+     54.0,
+     52.3
+    ],
+    "limit": [
+     170.0,
+     170.0,
+     170.0
+    ]
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "params.plate_thickness",
+    "wanted": "= 6 mm",
+    "measured": "6.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.0
+   },
+   {
+    "requirement": "params.base_screw",
+    "wanted": "= m5",
+    "measured": "m5",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "m5"
+   },
+   {
+    "requirement": "params.shaft_diameter",
+    "wanted": "= 10 mm",
+    "measured": "10.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 10.0
+   },
+   {
+    "requirement": "params.shaft_length",
+    "wanted": "= 80 mm",
+    "measured": "80.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 80.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

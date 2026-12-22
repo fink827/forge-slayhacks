@@ -1,0 +1,204 @@
+{
+ "brief_id": "t13-gears-centre",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "gear_pair",
+  "derived": {
+   "Ratio": {
+    "min": 2.49,
+    "max": 2.51
+   },
+   "Centre distance": {
+    "min": 69.9,
+    "max": 70.1
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 14,
+  "found_in_tool_results": 14,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "3D View and Downloads:** [Spur Gear Pair 2.5:1 (70 mm Centre",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": ": 1** (Pinion: 20 teeth, Gear: 50 teeth, Module: 2.0 mm) - **Centre",
+    "found": "tool_result"
+   },
+   {
+    "text": "70.000 mm",
+    "value": 70.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "Module: 2.0 mm) - **Centre Distance:** exactly **70.000 mm** (meets the",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.1 mm",
+    "value": 0.1,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**70.000 mm** (meets the requirement within 0.1 mm) - **Pitch",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.000 mm",
+    "value": 40.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "within 0.1 mm) - **Pitch Diameters:** Pinion **40.000 mm**, Gear",
+    "found": "tool_result"
+   },
+   {
+    "text": "100.000 mm",
+    "value": 100.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "Diameters:** Pinion **40.000 mm**, Gear **100.000 mm** - **Face",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm**, Gear **100.000 mm** - **Face Width:** **8.0 mm** -",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 °",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "Width:** **8.0 mm** - **Pressure Angle:** **20°** with **0.1",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.1 mm",
+    "value": 0.1,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**8.0 mm** - **Pressure Angle:** **20°** with **0.1 mm** backlash -",
+    "found": "tool_result"
+   },
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "plate locating both shaft holes at exactly 70 mm. - **Total",
+    "found": "tool_result"
+   },
+   {
+    "text": "186.39 g",
+    "value": 186.39,
+    "decimals": 2,
+    "unit": "g",
+    "context": "holes at exactly 70 mm. - **Total Mass:** **186.39 g** (Pinion:",
+    "found": "tool_result"
+   },
+   {
+    "text": "9.68 g",
+    "value": 9.68,
+    "decimals": 2,
+    "unit": "g",
+    "context": "70 mm. - **Total Mass:** **186.39 g** (Pinion: 9.68 g, Gear: 62.47",
+    "found": "tool_result"
+   },
+   {
+    "text": "62.47 g",
+    "value": 62.47,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Mass:** **186.39 g** (Pinion: 9.68 g, Gear: 62.47 g, Base plate:",
+    "found": "tool_result"
+   },
+   {
+    "text": "114.24 g",
+    "value": 114.24,
+    "decimals": 2,
+    "unit": "g",
+    "context": "g** (Pinion: 9.68 g, Gear: 62.47 g, Base plate: 114.24 g) - **Contact",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/UHpknywkx5t_v6JG8gRnSg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "gear_pair",
+  "name": "Spur Gear Pair 2.5_1 70mm Centre Distance",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 2.0,
+   "pinion_teeth": 20,
+   "gear_teeth": 50,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 0.0,
+   "face_width": 8.0,
+   "pinion_bore_type": "d_shaft",
+   "pinion_bore": 5.0,
+   "gear_bore_type": "round",
+   "gear_bore": 8.0,
+   "flat_depth": 0.5,
+   "base_plate": true,
+   "plate_thickness": 5.0,
+   "plate_margin": 6.0,
+   "shaft_clearance": 0.2,
+   "gap": 2.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "gear_pair",
+    "measured": "gear_pair",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "derived.Ratio",
+    "wanted": "2.49 ≤ x ≤ 2.51",
+    "measured": "2.5000 : 1",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 2.5
+   },
+   {
+    "requirement": "derived.Centre distance",
+    "wanted": "69.9 ≤ x ≤ 70.1",
+    "measured": "70.000 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 70.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

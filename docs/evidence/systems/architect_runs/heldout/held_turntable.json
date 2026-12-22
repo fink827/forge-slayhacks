@@ -1,0 +1,268 @@
+{
+ "id": "held_turntable",
+ "kind": "far",
+ "request": "A turntable: a round disc 120 mm in diameter and 6 mm thick on the upward-pointing shaft of a NEMA 17 motor that hangs under a 140 × 140 mm plate.",
+ "date": "2026-12-08",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 15860,
+ "seconds": 26.3,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "duty.gear_drive.output: String should match pattern '^[a-z][a-z0-9_]{0,31}$'"
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Motor hangs under the 140x140 mounting plate",
+  "Round disc 120 mm in diameter and 6 mm thick mounted on the motor shaft above the plate"
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (28 pairs checked)."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M3×10. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "disc is free away from motor (+z); disc is free toward motor (−z) (the first stop is screw_1, after 12.0 mm). Only friction in the fit holds a free part. "
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Turntable",
+  "units": "mm",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base plate",
+    "material": "petg",
+    "params": {
+     "length": 140.0,
+     "width": 140.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "nema17",
+    "name": "Motor",
+    "material": null,
+    "params": {
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "disc",
+    "template": "custom",
+    "hardware": null,
+    "name": "Turntable disc",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 6.0,
+     "diameter": 120.0,
+     "inner_diameter": 5.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "disc.inner_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "Disc bore matches motor shaft"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor against underside of plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "disc.axis",
+    "kind": "align",
+    "offset": "motor.shaft_length - 3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Turntable disc on motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor pilot through plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mount 4"
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "disc"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.1,
+    "depth": 3.0,
+    "opening": "motor.shaft_diameter",
+    "title": "Disc shaft seat"
+   }
+  ],
+  "duty": null
+ }
+}

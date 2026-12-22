@@ -1,0 +1,64 @@
+# Production overlay for one VM: HTTPS with Caddy in front, the frontend no longer exposed
+# directly. Use with the base file (Docker Compose ≥ 2.24 for `!reset`):
+#
+#   FORGE_DOMAIN=forge.example.org docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+#
+# Runbook: docs/DEPLOY_VM.md.
+services:
+  backend:
+    # Of the VM's 8 GB. Past it the kernel ends the largest process in this container (a CAD worker:
+    # one job fails) instead of any process on the machine. Not measured under full load.
+    mem_limit: ${FORGE_BACKEND_MEMORY:-6g}
+    environment:
+      FORGE_CORS_ORIGINS: https://${FORGE_DOMAIN:?set FORGE_DOMAIN to the site's host name}
+      # Caddy replaces any client-sent X-Forwarded-For with the client's IP; Next.js may add one
+      # more hop. The backend takes the 2nd entry from the right, or the only one.
+      FORGE_TRUSTED_PROXIES: "2"
+      # What visitors may store, all together, and the disk space saves leave alone (then: HTTP 507,
+      # reading still works). The disk is 30 GB and also holds the images and their builds.
+      FORGE_DB_MAX_MB: ${FORGE_DB_MAX_MB:-2000}
+      FORGE_MIN_FREE_MB: ${FORGE_MIN_FREE_MB:-1000}
+      # After 10 failed health checks in a row (5 minutes or more) that a restart can cure, the API process
+      # is ended and Docker starts it again. 0 = never. See backend/forge/healthcheck.py.
+      FORGE_SELF_RESTART: ${FORGE_SELF_RESTART:-10}
+      # Limits and hints for a small host. Measured on the Google Cloud e2-standard-2 (2 vCPU) that
+      # serves the website, 3-5x slower than the development Mac (docs/evidence/host-timing.md,
+      # 2026-12-01): huge gear pairs ran past 45 s, a high-resolution generative run past 600 s,
+      # draft took 152 s and fast 406 s, the guided demo about 4.5 min. Another host: re-time it
+      # (docs/DEPLOY_VM.md step 7) and set these in .env.
+      FORGE_CAD_TIMEOUT: ${FORGE_CAD_TIMEOUT:-90}
+      # CAD jobs at once. From 3 up, one worker is always left for builds, so one visitor's strength, motion and
+      # guide runs can't hold everybody's builds up (backend/forge/worker.py). Memory with 3 has not been measured.
+      FORGE_CAD_WORKERS: ${FORGE_CAD_WORKERS:-2}
+      # How long a build waits for a free worker before it is refused as "busy" (default 60 s).
+      # Here one strength check keeps both workers busy for about 90 s (2026-12-05), so wait longer.
+      FORGE_QUEUE_WAIT: ${FORGE_QUEUE_WAIT:-120}
+      # After a start, build the three Systems examples once in the background (own process, lowest
+      # priority), so opening one is quick. Kept in memory only. 0 = the first visitor's build does it.
+      FORGE_WARM_EXAMPLES: ${FORGE_WARM_EXAMPLES:-1}
+      FORGE_GENERATIVE_RESOLUTIONS: ${FORGE_GENERATIVE_RESOLUTIONS:-draft,fast}
+      FORGE_GENERATIVE_TIMES: ${FORGE_GENERATIVE_TIMES:-draft=≈ 4 min,fast=≈ 7 min}
+      FORGE_TIMES_MEASURED_ON: ${FORGE_TIMES_MEASURED_ON:-this server (2 vCPU)}
+      FORGE_DEMO_MINUTES: ${FORGE_DEMO_MINUTES:-6}
+  frontend:
+    build:
+      # the page's link-preview tags name the site's own https address
+      args: { FORGE_PUBLIC_URL: "https://${FORGE_DOMAIN:?set FORGE_DOMAIN to the site's host name}" }
+    ports: !reset []
+  caddy:
+    image: caddy:2.11.7
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      FORGE_DOMAIN: ${FORGE_DOMAIN:?set FORGE_DOMAIN to the site's host name}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on: [frontend]
+    restart: unless-stopped
+    logging:
+      driver: local
+      options: { max-size: "10m", max-file: "3" }
+volumes:
+  caddy-data:
+  caddy-config:

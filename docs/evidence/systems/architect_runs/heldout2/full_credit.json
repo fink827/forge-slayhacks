@@ -1,0 +1,790 @@
+{
+ "summary": {
+  "designs": 13,
+  "designs_machine_pass": 11,
+  "designs_full_credit": 5,
+  "designs_unverified": 0,
+  "declines": 3,
+  "declines_machine_pass": 3,
+  "declines_full_credit": 3
+ },
+ "cases": [
+  {
+   "id": "h2_lap_splice",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "strip long axes parallel",
+     "status": "pass",
+     "measured": "0.00°"
+    },
+    {
+     "check": "widths align",
+     "status": "pass",
+     "measured": {
+      "thick_y": [
+       -17.0,
+       17.0
+      ],
+      "thin_y": [
+       -17.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "projected overlap 24 × 34 mm",
+     "status": "fail",
+     "measured": {
+      "overlap_mm": [
+       76.0,
+       34.0
+      ]
+     }
+    },
+    {
+     "check": "confronting faces touch",
+     "status": "pass",
+     "measured": {
+      "contact_mm2": 2565.842
+     }
+    },
+    {
+     "check": "two distinct M3 bolt rows through the thin strip into the thick strip, within the overlap",
+     "status": "pass",
+     "measured": {
+      "rows": 2,
+      "distinct_in_overlap": 2
+     }
+    }
+   ],
+   "full_credit": false
+  },
+  {
+   "id": "h2_opposed_fences",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "both feet touch the same base face",
+     "status": "pass",
+     "measured": {
+      "bracket_left": {
+       "height_above_base_top_mm": 0.0,
+       "contact_mm2": 1516.125
+      },
+      "bracket_right": {
+       "height_above_base_top_mm": 0.0,
+       "contact_mm2": 1516.125
+      }
+     }
+    },
+    {
+     "check": "uprights face inward across a 44 mm gap",
+     "status": "fail",
+     "measured": {
+      "faces": [
+       "upright_inner",
+       "upright_inner"
+      ],
+      "gap_mm": 66.0
+     }
+    },
+    {
+     "check": "uprights overlap across their full widths",
+     "status": "pass",
+     "measured": {
+      "overlap_mm": 48.0,
+      "widths": [
+       48.0,
+       48.0
+      ]
+     }
+    },
+    {
+     "check": "bracket_left: two distinct M3 bolt rows into the base",
+     "status": "pass",
+     "measured": {
+      "distinct": 2
+     }
+    },
+    {
+     "check": "bracket_right: two distinct M3 bolt rows into the base",
+     "status": "pass",
+     "measured": {
+      "distinct": 2
+     }
+    }
+   ],
+   "full_credit": false
+  },
+  {
+   "id": "h2_bench_feet",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "four feet contact the underside",
+     "status": "pass",
+     "measured": {
+      "foot_1": {
+       "contact_mm2": 245.39,
+       "centre_in_plate_mm": [
+        -48.0,
+        27.0
+       ],
+       "axis_to_plate_normal_deg": 0.0
+      },
+      "foot_2": {
+       "contact_mm2": 245.39,
+       "centre_in_plate_mm": [
+        48.0,
+        27.0
+       ],
+       "axis_to_plate_normal_deg": 0.0
+      },
+      "foot_3": {
+       "contact_mm2": 245.39,
+       "centre_in_plate_mm": [
+        48.0,
+        -27.0
+       ],
+       "axis_to_plate_normal_deg": 0.0
+      },
+      "foot_4": {
+       "contact_mm2": 245.39,
+       "centre_in_plate_mm": [
+        -48.0,
+        -27.0
+       ],
+       "axis_to_plate_normal_deg": 0.0
+      }
+     }
+    },
+    {
+     "check": "feet axes normal to the plate",
+     "status": "pass",
+     "measured": null
+    },
+    {
+     "check": "on the centred 96 × 54 mm pattern aligned with the plate edges",
+     "status": "pass",
+     "measured": null
+    },
+    {
+     "check": "each foot has its own M3 bolt from the upper face through the plate into the foot",
+     "status": "pass",
+     "measured": null
+    }
+   ],
+   "full_credit": true
+  },
+  {
+   "id": "h2_inspection_bridge",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "both blocks touch the crosspiece underside",
+     "status": "pass",
+     "measured": {
+      "block_left": {
+       "contact_mm2": 1249.324,
+       "x": [
+        -71.0,
+        -43.0
+       ],
+       "y": [
+        -23.0,
+        23.0
+       ],
+       "z": [
+        -34.0,
+        0.0
+       ]
+      },
+      "block_right": {
+       "contact_mm2": 1249.324,
+       "x": [
+        43.0,
+        71.0
+       ],
+       "y": [
+        -23.0,
+        23.0
+       ],
+       "z": [
+        -34.0,
+        0.0
+       ]
+      },
+      "crosspiece": {
+       "x": [
+        -71.0,
+        71.0
+       ],
+       "y": [
+        -23.0,
+        23.0
+       ],
+       "z": [
+        0.0,
+        8.0
+       ]
+      }
+     }
+    },
+    {
+     "check": "blocks extend 34 mm below it",
+     "status": "pass",
+     "measured": null
+    },
+    {
+     "check": "blocks align with its sides",
+     "status": "pass",
+     "measured": null
+    },
+    {
+     "check": "blocks flush at the respective ends",
+     "status": "pass",
+     "measured": {
+      "ends": [
+       -71.0,
+       -43.0,
+       43.0,
+       71.0
+      ]
+     }
+    },
+    {
+     "check": "nothing occupies the passage",
+     "status": "pass",
+     "measured": {
+      "in_passage": []
+     }
+    },
+    {
+     "check": "block_left: two distinct M4 bolts through the crosspiece",
+     "status": "pass",
+     "measured": {
+      "distinct": 2
+     }
+    },
+    {
+     "check": "block_right: two distinct M4 bolts through the crosspiece",
+     "status": "pass",
+     "measured": {
+      "distinct": 2
+     }
+    }
+   ],
+   "full_credit": true
+  },
+  {
+   "id": "h2_guide_insert",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "the insert is an open tube (Ø14 ± 0.5 through bore)",
+     "status": "fail",
+     "measured": {
+      "solid_in_Ø13.5_rod_mm3": 2290.221
+     }
+    },
+    {
+     "check": "the insert is in face contact with the shoe",
+     "status": "pass",
+     "measured": {
+      "contact_mm2": 777.01
+     }
+    },
+    {
+     "check": "both Ø14 openings share an axis centred on the shoe",
+     "status": "fail",
+     "measured": {
+      "shoe_solid_in_Ø13.5_rod_mm3": 1145.111,
+      "insert_axis_in_shoe_mm": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "check": "three M3 screws through the shoe into the insert, equally spaced on Ø24",
+     "status": "pass",
+     "measured": {
+      "radii_mm": [
+       12.0,
+       11.998,
+       11.998
+      ],
+      "angle_steps_deg": [
+       120.006,
+       119.989,
+       120.006
+      ]
+     }
+    }
+   ],
+   "full_credit": false
+  },
+  {
+   "id": "h2_pin_gauge",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "centred Ø10.30 through opening, diametral clearance 0.30 ± 0.05 mm",
+     "status": "pass",
+     "measured": {
+      "solid_in_Ø10.25_mm3": 0.0,
+      "solid_in_Ø10.35_mm3": 9.731,
+      "axis_from_block_centre_mm": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "check": "pin axis normal to the block face and coaxial with the opening",
+     "status": "pass",
+     "measured": {
+      "angle_deg": 0.0
+     }
+    },
+    {
+     "check": "the two protrusions match within 0.5 mm",
+     "status": "fail",
+     "measured": {
+      "protrusions_mm": [
+       -6.0,
+       40.0
+      ]
+     }
+    }
+   ],
+   "full_credit": false
+  },
+  {
+   "id": "h2_nesting_demo",
+   "kind": "far",
+   "machine_pass": false,
+   "full_credit": false,
+   "why": "failed the machine score: 0 of 1 wheels or discs of 76 mm, 8 mm wide"
+  },
+  {
+   "id": "h2_capture",
+   "kind": "combination",
+   "machine_pass": false,
+   "full_credit": false,
+   "why": "failed the machine score: no proposal passed FORGE's checks"
+  },
+  {
+   "id": "h2_blind_seat",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "exactly one purchased 626",
+     "status": "pass",
+     "measured": [
+      "bearing"
+     ]
+    },
+    {
+     "check": "centred and coaxial with the pocket",
+     "status": "pass",
+     "measured": {
+      "offset_mm": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "check": "bearing: axis normal to the face",
+     "status": "pass",
+     "measured": {
+      "deg": 0.0
+     }
+    },
+    {
+     "check": "bearing: top flush with the coupon",
+     "status": "pass",
+     "measured": {
+      "top_minus_coupon_top_mm": 0.0
+     }
+    },
+    {
+     "check": "bearing: pocket floor touches the bearing's underside",
+     "status": "pass",
+     "measured": {
+      "contact_mm2": 82.467,
+      "bearing_bottom_mm": 4.0,
+      "coupon_bottom_mm": 0.0
+     }
+    },
+    {
+     "check": "bearing: the floor has no through opening",
+     "status": "fail",
+     "measured": {
+      "coupon_solid_in_Ø1_rod_on_axis_mm3": 0.0
+     }
+    },
+    {
+     "check": "no shaft",
+     "status": "pass",
+     "measured": {
+      "other_made_parts": []
+     }
+    }
+   ],
+   "full_credit": false
+  },
+  {
+   "id": "h2_mixed_seats",
+   "kind": "combination",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "exactly one 6000 and one 6200",
+     "status": "pass",
+     "measured": [
+      "bearing_6000",
+      "bearing_6200"
+     ]
+    },
+    {
+     "check": "centres 46 mm apart on the long centreline, symmetric",
+     "status": "pass",
+     "measured": {
+      "along_mm": [
+       -23.0,
+       23.0
+      ],
+      "across_mm": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "check": "bearing_6000: axis normal to the face",
+     "status": "pass",
+     "measured": {
+      "deg": 0.0
+     }
+    },
+    {
+     "check": "bearing_6000: top flush with the coupon",
+     "status": "pass",
+     "measured": {
+      "top_minus_coupon_top_mm": 0.0
+     }
+    },
+    {
+     "check": "bearing_6000: pocket floor touches the bearing's underside",
+     "status": "pass",
+     "measured": {
+      "contact_mm2": 417.832,
+      "bearing_bottom_mm": 4.0,
+      "coupon_bottom_mm": 0.0
+     }
+    },
+    {
+     "check": "bearing_6000: its own coaxial Ø12 through opening",
+     "status": "pass",
+     "measured": {
+      "solid_in_Ø11.5_mm3": 0.0,
+      "solid_in_Ø12.5_mm3": 38.485
+     }
+    },
+    {
+     "check": "bearing_6200: axis normal to the face",
+     "status": "pass",
+     "measured": {
+      "deg": 0.0
+     }
+    },
+    {
+     "check": "bearing_6200: top flush with the coupon",
+     "status": "pass",
+     "measured": {
+      "top_minus_coupon_top_mm": 0.0
+     }
+    },
+    {
+     "check": "bearing_6200: pocket floor touches the bearing's underside",
+     "status": "pass",
+     "measured": {
+      "contact_mm2": 593.761,
+      "bearing_bottom_mm": 3.0,
+      "coupon_bottom_mm": 0.0
+     }
+    },
+    {
+     "check": "bearing_6200: its own coaxial Ø12 through opening",
+     "status": "pass",
+     "measured": {
+      "solid_in_Ø11.5_mm3": 0.0,
+      "solid_in_Ø12.5_mm3": 28.863
+     }
+    },
+    {
+     "check": "no shaft",
+     "status": "pass",
+     "measured": {
+      "other_made_parts": []
+     }
+    }
+   ],
+   "full_credit": true
+  },
+  {
+   "id": "h2_motor_coupon",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "motor: mounting face touches a plate face",
+     "status": "pass",
+     "measured": {
+      "face_z_in_plate_mm": 0.0,
+      "contact_mm2": 1362.403
+     }
+    },
+    {
+     "check": "motor: shaft normal to the plate and emerging from the opposite face",
+     "status": "pass",
+     "measured": {
+      "shaft_tip_z_in_plate_mm": 30.0,
+      "plate_z": [
+       0.0,
+       9.0
+      ]
+     }
+    },
+    {
+     "check": "motor: four M3 bolt rows through the plate into its tapped holes",
+     "status": "pass",
+     "measured": {
+      "distinct": 4
+     }
+    },
+    {
+     "check": "shaft offset 17 mm along the long centreline",
+     "status": "pass",
+     "measured": {
+      "offset_mm": [
+       17.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "check": "the face touches the back of the coupon",
+     "status": "pass",
+     "measured": {
+      "side": 1
+     }
+    },
+    {
+     "check": "no shaft attachment",
+     "status": "pass",
+     "measured": {
+      "other_made_parts": []
+     }
+    }
+   ],
+   "full_credit": true
+  },
+  {
+   "id": "h2_dual_face",
+   "kind": "combination",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "motor_a: mounting face touches a plate face",
+     "status": "pass",
+     "measured": {
+      "face_z_in_plate_mm": 9.0,
+      "contact_mm2": 1362.403
+     }
+    },
+    {
+     "check": "motor_a: shaft normal to the plate and emerging from the opposite face",
+     "status": "pass",
+     "measured": {
+      "shaft_tip_z_in_plate_mm": -15.0,
+      "plate_z": [
+       0.0,
+       9.0
+      ]
+     }
+    },
+    {
+     "check": "motor_a: four M3 bolt rows through the plate into its tapped holes",
+     "status": "pass",
+     "measured": {
+      "distinct": 4
+     }
+    },
+    {
+     "check": "motor_b: mounting face touches a plate face",
+     "status": "pass",
+     "measured": {
+      "face_z_in_plate_mm": 0.0,
+      "contact_mm2": 1362.403
+     }
+    },
+    {
+     "check": "motor_b: shaft normal to the plate and emerging from the opposite face",
+     "status": "pass",
+     "measured": {
+      "shaft_tip_z_in_plate_mm": 24.0,
+      "plate_z": [
+       0.0,
+       9.0
+      ]
+     }
+    },
+    {
+     "check": "motor_b: four M3 bolt rows through the plate into its tapped holes",
+     "status": "pass",
+     "measured": {
+      "distinct": 4
+     }
+    },
+    {
+     "check": "the two mounting faces touch opposite plate faces",
+     "status": "pass",
+     "measured": {
+      "sides": [
+       -1,
+       1
+      ]
+     }
+    },
+    {
+     "check": "axes on the long centreline, 39 mm on opposite sides of centre",
+     "status": "pass",
+     "measured": {
+      "along_mm": [
+       -39.0,
+       39.0
+      ],
+      "across_mm": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "full_credit": true
+  },
+  {
+   "id": "h2_corner_fixture",
+   "kind": "far",
+   "machine_pass": true,
+   "rebuilt_passes_checks": true,
+   "checks": [
+    {
+     "check": "both feet touch the same base face",
+     "status": "pass",
+     "measured": {
+      "bracket_a": {
+       "height_above_base_top_mm": 0.0,
+       "contact_mm2": 1060.125
+      },
+      "bracket_b": {
+       "height_above_base_top_mm": 0.0,
+       "contact_mm2": 1060.125
+      }
+     }
+    },
+    {
+     "check": "feet point out of the locating area",
+     "status": "fail",
+     "measured": {
+      "bracket_a": {
+       "face": "upright_inner",
+       "distance_from_centre_mm": 44.0,
+       "foot_outside": false
+      },
+      "bracket_b": {
+       "face": "upright_inner",
+       "distance_from_centre_mm": 35.0,
+       "foot_outside": false
+      }
+     }
+    },
+    {
+     "check": "pocket faces perpendicular and each 25 mm from base centre",
+     "status": "fail",
+     "measured": null
+    },
+    {
+     "check": "the two spans end at the shared corner",
+     "status": "fail",
+     "measured": {
+      "end_to_corner_mm": [
+       17.0,
+       26.0
+      ]
+     }
+    },
+    {
+     "check": "bracket_a: two distinct M3 bolts through the foot into the base",
+     "status": "pass",
+     "measured": {
+      "distinct": 2
+     }
+    },
+    {
+     "check": "bracket_b: two distinct M3 bolts through the foot into the base",
+     "status": "pass",
+     "measured": {
+      "distinct": 2
+     }
+    }
+   ],
+   "full_credit": false
+  },
+  {
+   "id": "h2_ball_screw",
+   "kind": "cannot",
+   "machine_pass": true,
+   "full_credit": true,
+   "decline": "the conclusion that FORGE has no parts for this (recirculating ball screws and preloaded ball nuts are not available in the standard hardware library)",
+   "proposals": 0
+  },
+  {
+   "id": "h2_vacuum_pickup",
+   "kind": "cannot",
+   "machine_pass": true,
+   "full_credit": true,
+   "decline": "the conclusion that FORGE has no parts for this (vacuum pump hardware and flexible suction cup components are not available in the library)",
+   "proposals": 0
+  },
+  {
+   "id": "h2_catalog_servo",
+   "kind": "cannot",
+   "machine_pass": true,
+   "full_credit": true,
+   "decline": "the conclusion that FORGE has no parts for this (The Hitec HS-55 servo and its horn are not available in the library of purchased hardware)",
+   "proposals": 0
+  }
+ ]
+}

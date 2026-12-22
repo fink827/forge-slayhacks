@@ -1,0 +1,763 @@
+{
+ "factory": "7bd545c0cfc3",
+ "pairs": [
+  {
+   "seed": 58,
+   "family": "motor_plate",
+   "request": "Could you design a 75 by 60 by 10 mm flat plate with a NEMA 17 motor bolted to the underside, that turns a 120 mm long arm that is 6 mm thick?",
+   "shorthand": "name Plate with motor and arm\nplate: plate petg length=75 width=60 thickness=10 corner_holes=no\nmotor: @nema17\narm: box petg length=120 width=20 height=6\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "claims": [
+    {
+     "text": "NEMA 17",
+     "at": [
+      55,
+      62
+     ],
+     "kind": "hardware",
+     "parts": [
+      "motor"
+     ],
+     "value": "nema17"
+    },
+    {
+     "text": "120 mm",
+     "at": [
+      107,
+      113
+     ],
+     "value": 120,
+     "kind": "size",
+     "parts": [
+      "arm"
+     ],
+     "dim": "length"
+    },
+    {
+     "text": "6 mm",
+     "at": [
+      131,
+      135
+     ],
+     "value": 6,
+     "kind": "size",
+     "parts": [
+      "arm"
+     ],
+     "dim": "thickness"
+    },
+    {
+     "text": "75",
+     "at": [
+      19,
+      21
+     ],
+     "kind": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "length",
+     "value": 75
+    },
+    {
+     "text": "60",
+     "at": [
+      25,
+      27
+     ],
+     "kind": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "width",
+     "value": 60
+    },
+    {
+     "text": "10 mm",
+     "at": [
+      31,
+      36
+     ],
+     "kind": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "thickness",
+     "value": 10
+    }
+   ],
+   "facts": [
+    {
+     "fact": "on_shaft",
+     "part": "arm",
+     "shaft": "motor",
+     "where": "centre"
+    },
+    {
+     "fact": "motor_on_plate",
+     "motor": "motor",
+     "plate": "plate",
+     "side": "below"
+    },
+    {
+     "fact": "whole",
+     "ids": [
+      "arm",
+      "motor",
+      "plate"
+     ]
+    }
+   ],
+   "blocks": [
+    "arm",
+    "motor",
+    "plate"
+   ]
+  },
+  {
+   "seed": 1109,
+   "family": "from_robot",
+   "request": "I want a two-wheeled robot base with a plate (210mm long, 180mm wide, 10mm thick), two wheels with a diameter of 4 inches and a width of 20mm and two StepperOnline NEMA 17 motors that can carry 200 g, drives up a 4° ramp and runs at 0.25 m/s.",
+   "shorthand": "from robot_base\ndeck: length=210 width=180 thickness=10\nwheel_l: diameter=101.6 width=20\nduty payload_kg=0.2 slope_deg=4 speed_m_s=0.25",
+   "claims": [
+    {
+     "text": "two",
+     "at": [
+      9,
+      12
+     ],
+     "value": 2,
+     "kind": "count",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ]
+    },
+    {
+     "text": "210mm",
+     "at": [
+      46,
+      51
+     ],
+     "value": 210,
+     "kind": "size",
+     "parts": [
+      "deck"
+     ],
+     "dim": "length"
+    },
+    {
+     "text": "180mm",
+     "at": [
+      58,
+      63
+     ],
+     "value": 180,
+     "kind": "size",
+     "parts": [
+      "deck"
+     ],
+     "dim": "width"
+    },
+    {
+     "text": "10mm",
+     "at": [
+      70,
+      74
+     ],
+     "value": 10,
+     "kind": "size",
+     "parts": [
+      "deck"
+     ],
+     "dim": "thickness"
+    },
+    {
+     "text": "4 inches",
+     "at": [
+      113,
+      121
+     ],
+     "value": 101.6,
+     "kind": "size",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ],
+     "dim": "diameter"
+    },
+    {
+     "text": "20mm",
+     "at": [
+      137,
+      141
+     ],
+     "value": 20,
+     "kind": "size",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ],
+     "dim": "width"
+    },
+    {
+     "text": "two",
+     "at": [
+      83,
+      86
+     ],
+     "value": 2,
+     "kind": "count",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ]
+    },
+    {
+     "text": "two",
+     "at": [
+      146,
+      149
+     ],
+     "value": 2,
+     "kind": "count",
+     "parts": [
+      "motor_l",
+      "motor_r"
+     ]
+    },
+    {
+     "text": "StepperOnline NEMA 17",
+     "at": [
+      150,
+      171
+     ],
+     "kind": "hardware",
+     "parts": [
+      "motor_l",
+      "motor_r"
+     ],
+     "value": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "text": "200 g",
+     "at": [
+      194,
+      199
+     ],
+     "kind": "duty",
+     "key": "payload_kg",
+     "value": 0.2
+    },
+    {
+     "text": "4°",
+     "at": [
+      213,
+      215
+     ],
+     "kind": "duty",
+     "key": "slope_deg",
+     "value": 4
+    },
+    {
+     "text": "0.25 m/s",
+     "at": [
+      233,
+      241
+     ],
+     "kind": "duty",
+     "key": "speed_m_s",
+     "value": 0.25
+    }
+   ],
+   "facts": [
+    {
+     "fact": "kind",
+     "part": "motor_l",
+     "is_": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "fact": "kind",
+     "part": "motor_r",
+     "is_": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "fact": "wheels_on_ground",
+     "wheels": [
+      "wheel_l",
+      "wheel_r"
+     ]
+    }
+   ],
+   "blocks": [
+    "deck",
+    "wheel_l"
+   ]
+  },
+  {
+   "seed": 95,
+   "family": "from_robot",
+   "request": "a two-wheeled robot base with 130 mm wheels, two StepperOnline NEMA 17 motors and a second deck 80 mm above the first on four spacers, it climbs a 4 deg slope.",
+   "shorthand": "from robot_base\nwheel_l: diameter=130\ntop_deck: plate petg length=deck.length width=deck.width thickness=4 corner_holes=no\npost_*4: cylinder petg diameter=10 height=80\ndeck.top > post_*.bottom corners=deck.length/2-8,deck.width/2-8\ndeck.top > top_deck.bottom +post_1.height\nbolt post_*.bottom M3 thru deck into post_*\nbolt post_*.top M3 thru top_deck into post_*\nduty slope_deg=4",
+   "claims": [
+    {
+     "text": "two",
+     "at": [
+      2,
+      5
+     ],
+     "value": 2,
+     "kind": "count",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ]
+    },
+    {
+     "text": "130 mm",
+     "at": [
+      30,
+      36
+     ],
+     "value": 130,
+     "kind": "size",
+     "parts": [
+      "wheel_l",
+      "wheel_r"
+     ],
+     "dim": "diameter"
+    },
+    {
+     "text": "two",
+     "at": [
+      45,
+      48
+     ],
+     "value": 2,
+     "kind": "count",
+     "parts": [
+      "motor_l",
+      "motor_r"
+     ]
+    },
+    {
+     "text": "StepperOnline NEMA 17",
+     "at": [
+      49,
+      70
+     ],
+     "kind": "hardware",
+     "parts": [
+      "motor_l",
+      "motor_r"
+     ],
+     "value": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "text": "80 mm",
+     "at": [
+      96,
+      101
+     ],
+     "value": 80,
+     "kind": "gap",
+     "parts": [
+      "deck",
+      "top_deck"
+     ]
+    },
+    {
+     "text": "four",
+     "at": [
+      121,
+      125
+     ],
+     "value": 4,
+     "kind": "count",
+     "parts": [
+      "post_1",
+      "post_2",
+      "post_3",
+      "post_4"
+     ]
+    },
+    {
+     "text": "4 deg",
+     "at": [
+      147,
+      152
+     ],
+     "kind": "duty",
+     "key": "slope_deg",
+     "value": 4
+    }
+   ],
+   "facts": [
+    {
+     "fact": "over",
+     "upper": "top_deck",
+     "lower": "deck"
+    },
+    {
+     "fact": "kind",
+     "part": "motor_l",
+     "is_": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "fact": "kind",
+     "part": "motor_r",
+     "is_": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "fact": "wheels_on_ground",
+     "wheels": [
+      "wheel_l",
+      "wheel_r"
+     ]
+    }
+   ],
+   "blocks": [
+    "post",
+    "top_deck",
+    "wheel_l"
+   ]
+  },
+  {
+   "seed": 1020,
+   "family": "from_gears",
+   "request": "Give me a gear reduction driven by a StepperOnline NEMA 17 with a pinion 8 mm wide, delivering 150 N·cm at the output shaft.",
+   "shorthand": "from gear_reduction\npinion: face_width=8\nduty load_torque_ncm=150",
+   "claims": [
+    {
+     "text": "StepperOnline NEMA 17",
+     "at": [
+      37,
+      58
+     ],
+     "kind": "hardware",
+     "parts": [
+      "motor"
+     ],
+     "value": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "text": "8 mm",
+     "at": [
+      73,
+      77
+     ],
+     "value": 8,
+     "kind": "size",
+     "parts": [
+      "pinion"
+     ],
+     "dim": "face_width"
+    },
+    {
+     "text": "150 N·cm",
+     "at": [
+      95,
+      103
+     ],
+     "kind": "duty",
+     "key": "load_torque_ncm",
+     "value": 150
+    }
+   ],
+   "facts": [
+    {
+     "fact": "mesh",
+     "a": "pinion",
+     "b": "gear"
+    },
+    {
+     "fact": "on_shaft",
+     "part": "pinion",
+     "shaft": "motor",
+     "where": "centre"
+    },
+    {
+     "fact": "on_shaft",
+     "part": "gear",
+     "shaft": "shaft",
+     "where": "centre"
+    },
+    {
+     "fact": "kind",
+     "part": "motor",
+     "is_": "stepperonline_17hs19_2004s1"
+    }
+   ],
+   "blocks": [
+    "pinion"
+   ]
+  },
+  {
+   "seed": 96,
+   "family": "from_gripper",
+   "request": "A geared gripper with 90mm long fingers and a StepperOnline NEMA 17 motor that opens 40° on each side and can hold a 45mm wide object.",
+   "shorthand": "from gripper\nfinger_a: length=90\nduty open_deg=40 object_width=45",
+   "claims": [
+    {
+     "text": "90mm",
+     "at": [
+      22,
+      26
+     ],
+     "value": 90,
+     "kind": "size",
+     "parts": [
+      "finger_a",
+      "finger_b"
+     ],
+     "dim": "length"
+    },
+    {
+     "text": "StepperOnline NEMA 17",
+     "at": [
+      46,
+      67
+     ],
+     "kind": "hardware",
+     "parts": [
+      "motor"
+     ],
+     "value": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "text": "40°",
+     "at": [
+      85,
+      88
+     ],
+     "kind": "duty",
+     "key": "open_deg",
+     "value": 40
+    },
+    {
+     "text": "45mm",
+     "at": [
+      117,
+      121
+     ],
+     "value": 45,
+     "kind": "duty",
+     "key": "object_width"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "kind",
+     "part": "motor",
+     "is_": "stepperonline_17hs19_2004s1"
+    },
+    {
+     "fact": "mesh",
+     "a": "gear_a",
+     "b": "gear_b"
+    }
+   ],
+   "blocks": [
+    "finger_a"
+   ]
+  },
+  {
+   "seed": 1007,
+   "family": "motor_plate",
+   "request": "Need 4 NEMA17s under a PLA plate 180 mm long, 170 mm wide and 10 mm thick, each one spinning a wheel 55 mm in diameter and 15 mm wide. Thanks.",
+   "shorthand": "name Plate with motors and wheel\nplate: plate pla length=180 width=170 thickness=10 corner_holes=no\nmotor_*4: @nema17\nwheel_*4: wheel petg diameter=55 width=15 bore_type=round bore_diameter=motor_*.shaft_diameter tire_groove=no\nplate.bottom > motor_*.face corners=35,35\nmotor_*.shaft > wheel_*.hub_back +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate",
+   "claims": [
+    {
+     "text": "NEMA17",
+     "at": [
+      7,
+      13
+     ],
+     "kind": "hardware",
+     "parts": [
+      "motor_1",
+      "motor_2",
+      "motor_3",
+      "motor_4"
+     ],
+     "value": "nema17"
+    },
+    {
+     "text": "4",
+     "at": [
+      5,
+      6
+     ],
+     "value": 4,
+     "kind": "count",
+     "parts": [
+      "motor_1",
+      "motor_2",
+      "motor_3",
+      "motor_4"
+     ]
+    },
+    {
+     "text": "PLA",
+     "at": [
+      23,
+      26
+     ],
+     "kind": "material",
+     "parts": [
+      "plate"
+     ],
+     "value": "pla"
+    },
+    {
+     "text": "180 mm",
+     "at": [
+      33,
+      39
+     ],
+     "value": 180,
+     "kind": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "length"
+    },
+    {
+     "text": "170 mm",
+     "at": [
+      46,
+      52
+     ],
+     "value": 170,
+     "kind": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "width"
+    },
+    {
+     "text": "10 mm",
+     "at": [
+      62,
+      67
+     ],
+     "value": 10,
+     "kind": "size",
+     "parts": [
+      "plate"
+     ],
+     "dim": "thickness"
+    },
+    {
+     "text": "55 mm",
+     "at": [
+      101,
+      106
+     ],
+     "value": 55,
+     "kind": "size",
+     "parts": [
+      "wheel_1",
+      "wheel_2",
+      "wheel_3",
+      "wheel_4"
+     ],
+     "dim": "diameter"
+    },
+    {
+     "text": "15 mm",
+     "at": [
+      123,
+      128
+     ],
+     "value": 15,
+     "kind": "size",
+     "parts": [
+      "wheel_1",
+      "wheel_2",
+      "wheel_3",
+      "wheel_4"
+     ],
+     "dim": "width"
+    }
+   ],
+   "facts": [
+    {
+     "fact": "on_shaft",
+     "part": "wheel_1",
+     "shaft": "motor_1",
+     "where": "centre"
+    },
+    {
+     "fact": "on_shaft",
+     "part": "wheel_2",
+     "shaft": "motor_2",
+     "where": "centre"
+    },
+    {
+     "fact": "on_shaft",
+     "part": "wheel_3",
+     "shaft": "motor_3",
+     "where": "centre"
+    },
+    {
+     "fact": "on_shaft",
+     "part": "wheel_4",
+     "shaft": "motor_4",
+     "where": "centre"
+    },
+    {
+     "fact": "motor_on_plate",
+     "motor": "motor_1",
+     "plate": "plate",
+     "side": "below"
+    },
+    {
+     "fact": "motor_on_plate",
+     "motor": "motor_2",
+     "plate": "plate",
+     "side": "below"
+    },
+    {
+     "fact": "motor_on_plate",
+     "motor": "motor_3",
+     "plate": "plate",
+     "side": "below"
+    },
+    {
+     "fact": "motor_on_plate",
+     "motor": "motor_4",
+     "plate": "plate",
+     "side": "below"
+    },
+    {
+     "fact": "whole",
+     "ids": [
+      "motor_1",
+      "motor_2",
+      "motor_3",
+      "motor_4",
+      "plate",
+      "wheel_1",
+      "wheel_2",
+      "wheel_3",
+      "wheel_4"
+     ]
+    }
+   ],
+   "blocks": [
+    "motor",
+    "plate",
+    "wheel"
+   ]
+  },
+  {
+   "seed": 55,
+   "family": "cannot",
+   "request": "A hatch held open by two gas struts.",
+   "shorthand": "cannot FORGE's parts include no gas struts",
+   "claims": [],
+   "facts": [],
+   "blocks": []
+  }
+ ]
+}

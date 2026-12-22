@@ -1,0 +1,1380 @@
+{
+ "factory": "7bd545c0cfc3",
+ "examples": [
+  {
+   "id": "58",
+   "title": "Motor and arm",
+   "request": "Could you design a 75 by 60 by 10 mm flat plate with a NEMA 17 motor bolted to the underside, that turns a 120 mm long arm that is 6 mm thick?",
+   "shorthand": "name Plate with motor and arm\nplate: plate petg length=75 width=60 thickness=10 corner_holes=no\nmotor: @nema17\narm: box petg length=120 width=20 height=6\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+   "kept": true,
+   "declined": false,
+   "numbers": [
+    [
+     19,
+     21
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     31,
+     36
+    ],
+    [
+     55,
+     62
+    ],
+    [
+     107,
+     113
+    ],
+    [
+     131,
+     135
+    ]
+   ],
+   "size_mm": [
+    120.0,
+    60.0,
+    64.0
+   ],
+   "parts": [
+    {
+     "id": "plate",
+     "label": "Plate"
+    },
+    {
+     "id": "motor",
+     "label": "Motor"
+    },
+    {
+     "id": "arm",
+     "label": "Arm"
+    },
+    {
+     "id": "screw_1",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_2",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_3",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_4",
+     "label": "ISO 4762 M3×12"
+    }
+   ],
+   "measured": [
+    {
+     "what": "Plate, length",
+     "asked": "75",
+     "found": "75 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Plate, width",
+     "asked": "60",
+     "found": "60 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Plate, thickness",
+     "asked": "10 mm",
+     "found": "10 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Motor",
+     "asked": "NEMA 17",
+     "found": "NEMA 17 stepper motor",
+     "how": "placed"
+    },
+    {
+     "what": "Arm, length",
+     "asked": "120 mm",
+     "found": "120 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Arm, thickness",
+     "asked": "6 mm",
+     "found": "6 mm",
+     "how": "measured"
+    }
+   ],
+   "checks": [
+    {
+     "id": "mates",
+     "title": "Mates",
+     "status": "pass",
+     "plain": "All 2 mates hold."
+    },
+    {
+     "id": "interference",
+     "title": "Interference between parts",
+     "status": "pass",
+     "plain": "No two parts overlap."
+    },
+    {
+     "id": "fasteners",
+     "title": "Fasteners",
+     "status": "warn",
+     "plain": "4 of 4 screw joints hold, with a remark. The first: Motor screw 1: 2.0 mm of thread is 0.67 × d; the rule of thumb is 1 × d."
+    }
+   ],
+   "why": [],
+   "focus": []
+  },
+  {
+   "id": "1109",
+   "title": "Robot base, wide wheels",
+   "request": "I want a two-wheeled robot base with a plate (210mm long, 180mm wide, 10mm thick), two wheels with a diameter of 4 inches and a width of 20mm and two StepperOnline NEMA 17 motors that can carry 200 g, drives up a 4° ramp and runs at 0.25 m/s.",
+   "shorthand": "from robot_base\ndeck: length=210 width=180 thickness=10\nwheel_l: diameter=101.6 width=20\nduty payload_kg=0.2 slope_deg=4 speed_m_s=0.25",
+   "kept": false,
+   "declined": false,
+   "numbers": [
+    [
+     9,
+     12
+    ],
+    [
+     46,
+     51
+    ],
+    [
+     58,
+     63
+    ],
+    [
+     70,
+     74
+    ],
+    [
+     83,
+     86
+    ],
+    [
+     113,
+     121
+    ],
+    [
+     137,
+     141
+    ],
+    [
+     146,
+     149
+    ],
+    [
+     150,
+     171
+    ],
+    [
+     194,
+     199
+    ],
+    [
+     213,
+     215
+    ],
+    [
+     233,
+     241
+    ]
+   ],
+   "size_mm": [
+    210.0,
+    220.0,
+    101.6
+   ],
+   "parts": [
+    {
+     "id": "deck",
+     "label": "Deck"
+    },
+    {
+     "id": "skid_front",
+     "label": "Front skid"
+    },
+    {
+     "id": "skid_rear",
+     "label": "Rear skid"
+    },
+    {
+     "id": "bracket_l",
+     "label": "Left motor bracket"
+    },
+    {
+     "id": "motor_l",
+     "label": "Left motor"
+    },
+    {
+     "id": "wheel_l",
+     "label": "Left wheel"
+    },
+    {
+     "id": "bracket_r",
+     "label": "Right motor bracket"
+    },
+    {
+     "id": "motor_r",
+     "label": "Right motor"
+    },
+    {
+     "id": "wheel_r",
+     "label": "Right wheel"
+    },
+    {
+     "id": "screw_1",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_2",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_3",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_4",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_5",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_6",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_7",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_8",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_9",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_10",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_11",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_12",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_13",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_14",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_15",
+     "label": "ISO 4026 M3×6"
+    },
+    {
+     "id": "screw_16",
+     "label": "ISO 4026 M3×6"
+    }
+   ],
+   "measured": [],
+   "checks": [
+    {
+     "id": "mates",
+     "title": "Mates",
+     "status": "pass",
+     "plain": "All 8 mates hold."
+    },
+    {
+     "id": "interference",
+     "title": "Interference between parts",
+     "status": "fail",
+     "plain": "10 pairs of parts overlap. wheel_l hits screw_3 as it turns, and 7 more like it."
+    },
+    {
+     "id": "fasteners",
+     "title": "Fasteners",
+     "status": "pass",
+     "plain": "All 16 screw joints have material under the head and behind the thread; thread length is judged by a rule of thumb."
+    },
+    {
+     "id": "ground",
+     "title": "Ground contact",
+     "status": "pass",
+     "plain": "The 2 wheels stand on one plane; nothing else reaches below it."
+    },
+    {
+     "id": "coupling",
+     "title": "Wheels on their shafts",
+     "status": "pass",
+     "plain": "Each wheel's D-shaped bore sits on the flat of its motor's shaft, as drawn."
+    },
+    {
+     "id": "stability",
+     "title": "Tipping",
+     "status": "pass",
+     "plain": "It tips only beyond a 58.5° slope; the duty asks for 4°."
+    },
+    {
+     "id": "drive",
+     "title": "Drive torque",
+     "status": "pass",
+     "plain": "At this speed each motor has 6.6 times the torque its wheel needs; 2 times is asked."
+    },
+    {
+     "id": "retention",
+     "title": "Held along the axis",
+     "status": "pass",
+     "plain": "All 2 parts that sit on an axis are held both ways."
+    },
+    {
+     "id": "flat_torque",
+     "title": "Torque through the flats",
+     "status": "warn",
+     "plain": "By a first-order estimate, the flat in Left wheel has a safety factor of 0.45; 2 or more is asked. Use a metal hub or a clamping hub pinned or screwed to the part, or a stronger material."
+    }
+   ],
+   "why": [
+    {
+     "check": "Interference between parts",
+     "detail": "10 pairs of parts overlap: wheel_l and screw_3 by 63.16 mm³; wheel_l and screw_4 by 63.16 mm³; wheel_l and screw_5 by 63.16 mm³. wheel_l hits screw_3 as it turns (by 5.50 mm); wheel_l hits screw_4 as it turns (by 5.50 mm); wheel_l hits screw_5 as it turns (by 5.50 mm)."
+    }
+   ],
+   "focus": [
+    "motor_l",
+    "motor_r",
+    "screw_10",
+    "screw_11",
+    "screw_12",
+    "screw_3",
+    "screw_4",
+    "screw_5",
+    "screw_6",
+    "screw_9",
+    "wheel_l",
+    "wheel_r"
+   ]
+  },
+  {
+   "id": "95",
+   "title": "Robot base, two decks",
+   "request": "a two-wheeled robot base with 130 mm wheels, two StepperOnline NEMA 17 motors and a second deck 80 mm above the first on four spacers, it climbs a 4 deg slope.",
+   "shorthand": "from robot_base\nwheel_l: diameter=130\ntop_deck: plate petg length=deck.length width=deck.width thickness=4 corner_holes=no\npost_*4: cylinder petg diameter=10 height=80\ndeck.top > post_*.bottom corners=deck.length/2-8,deck.width/2-8\ndeck.top > top_deck.bottom +post_1.height\nbolt post_*.bottom M3 thru deck into post_*\nbolt post_*.top M3 thru top_deck into post_*\nduty slope_deg=4",
+   "kept": true,
+   "declined": false,
+   "numbers": [
+    [
+     2,
+     5
+    ],
+    [
+     30,
+     36
+    ],
+    [
+     45,
+     48
+    ],
+    [
+     49,
+     70
+    ],
+    [
+     96,
+     101
+    ],
+    [
+     121,
+     125
+    ],
+    [
+     147,
+     152
+    ]
+   ],
+   "size_mm": [
+    170.0,
+    160.0,
+    130.0
+   ],
+   "parts": [
+    {
+     "id": "deck",
+     "label": "Deck"
+    },
+    {
+     "id": "skid_front",
+     "label": "Front skid"
+    },
+    {
+     "id": "skid_rear",
+     "label": "Rear skid"
+    },
+    {
+     "id": "bracket_l",
+     "label": "Left motor bracket"
+    },
+    {
+     "id": "motor_l",
+     "label": "Left motor"
+    },
+    {
+     "id": "wheel_l",
+     "label": "Left wheel"
+    },
+    {
+     "id": "bracket_r",
+     "label": "Right motor bracket"
+    },
+    {
+     "id": "motor_r",
+     "label": "Right motor"
+    },
+    {
+     "id": "wheel_r",
+     "label": "Right wheel"
+    },
+    {
+     "id": "top_deck",
+     "label": "Top deck"
+    },
+    {
+     "id": "post_1",
+     "label": "Post 1"
+    },
+    {
+     "id": "post_2",
+     "label": "Post 2"
+    },
+    {
+     "id": "post_3",
+     "label": "Post 3"
+    },
+    {
+     "id": "post_4",
+     "label": "Post 4"
+    },
+    {
+     "id": "screw_1",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_2",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_3",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_4",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_5",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_6",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_7",
+     "label": "ISO 4762 M3×10"
+    },
+    {
+     "id": "screw_8",
+     "label": "ISO 4762 M3×10"
+    },
+    {
+     "id": "screw_9",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_10",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_11",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_12",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_13",
+     "label": "ISO 4762 M3×10"
+    },
+    {
+     "id": "screw_14",
+     "label": "ISO 4762 M3×10"
+    },
+    {
+     "id": "screw_15",
+     "label": "ISO 4026 M3×6"
+    },
+    {
+     "id": "screw_16",
+     "label": "ISO 4026 M3×6"
+    },
+    {
+     "id": "screw_17",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_18",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_19",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_20",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_21",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_22",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_23",
+     "label": "ISO 4762 M3×20"
+    },
+    {
+     "id": "screw_24",
+     "label": "ISO 4762 M3×20"
+    }
+   ],
+   "measured": [
+    {
+     "what": "Wheels",
+     "asked": "two",
+     "found": "2",
+     "how": "counted"
+    },
+    {
+     "what": "Wheels, diameter",
+     "asked": "130 mm",
+     "found": "130 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Motors",
+     "asked": "two",
+     "found": "2",
+     "how": "counted"
+    },
+    {
+     "what": "Motors",
+     "asked": "StepperOnline NEMA 17",
+     "found": "2 × StepperOnline 17HS19-2004S1 stepper motor",
+     "how": "placed"
+    },
+    {
+     "what": "Gap, deck to top deck",
+     "asked": "80 mm",
+     "found": "80 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Posts",
+     "asked": "four",
+     "found": "4",
+     "how": "counted"
+    },
+    {
+     "what": "Slope",
+     "asked": "4 deg",
+     "found": "4°",
+     "how": "used in the checks"
+    }
+   ],
+   "checks": [
+    {
+     "id": "mates",
+     "title": "Mates",
+     "status": "pass",
+     "plain": "All 13 mates hold."
+    },
+    {
+     "id": "interference",
+     "title": "Interference between parts",
+     "status": "pass",
+     "plain": "No two parts overlap, and nothing fixed is in the way of the parts that turn."
+    },
+    {
+     "id": "fasteners",
+     "title": "Fasteners",
+     "status": "pass",
+     "plain": "All 24 screw joints have material under the head and behind the thread; thread length is judged by a rule of thumb."
+    },
+    {
+     "id": "ground",
+     "title": "Ground contact",
+     "status": "pass",
+     "plain": "The 2 wheels stand on one plane; nothing else reaches below it."
+    },
+    {
+     "id": "coupling",
+     "title": "Wheels on their shafts",
+     "status": "pass",
+     "plain": "Each wheel's D-shaped bore sits on the flat of its motor's shaft, as drawn."
+    },
+    {
+     "id": "stability",
+     "title": "Tipping",
+     "status": "pass",
+     "plain": "It tips only beyond a 36.4° slope; the duty asks for 4°."
+    },
+    {
+     "id": "drive",
+     "title": "Drive torque",
+     "status": "pass",
+     "plain": "At this speed each motor has 3.7 times the torque its wheel needs; 2 times is asked."
+    },
+    {
+     "id": "retention",
+     "title": "Held along the axis",
+     "status": "pass",
+     "plain": "All 2 parts that sit on an axis are held both ways."
+    },
+    {
+     "id": "flat_torque",
+     "title": "Torque through the flats",
+     "status": "warn",
+     "plain": "By a first-order estimate, the flat in Left wheel has a safety factor of 0.41; 2 or more is asked. Use a metal hub or a clamping hub pinned or screwed to the part, or a stronger material."
+    }
+   ],
+   "why": [],
+   "focus": []
+  },
+  {
+   "id": "1020",
+   "title": "Gearbox for a heavy load",
+   "request": "Give me a gear reduction driven by a StepperOnline NEMA 17 with a pinion 8 mm wide, delivering 150 N·cm at the output shaft.",
+   "shorthand": "from gear_reduction\npinion: face_width=8\nduty load_torque_ncm=150",
+   "kept": false,
+   "declined": false,
+   "numbers": [
+    [
+     37,
+     58
+    ],
+    [
+     73,
+     77
+    ],
+    [
+     95,
+     103
+    ]
+   ],
+   "size_mm": [
+    120.0,
+    84.0,
+    93.0
+   ],
+   "parts": [
+    {
+     "id": "back",
+     "label": "Back plate"
+    },
+    {
+     "id": "front",
+     "label": "Front plate"
+    },
+    {
+     "id": "motor",
+     "label": "Motor"
+    },
+    {
+     "id": "pinion",
+     "label": "Pinion"
+    },
+    {
+     "id": "gear",
+     "label": "Output gear"
+    },
+    {
+     "id": "bearing_back",
+     "label": "Back bearing"
+    },
+    {
+     "id": "bearing_front",
+     "label": "Front bearing"
+    },
+    {
+     "id": "sleeve",
+     "label": "Spacer sleeve"
+    },
+    {
+     "id": "shaft",
+     "label": "Output shaft"
+    },
+    {
+     "id": "spacer_1",
+     "label": "Spacer 1"
+    },
+    {
+     "id": "spacer_2",
+     "label": "Spacer 2"
+    },
+    {
+     "id": "spacer_3",
+     "label": "Spacer 3"
+    },
+    {
+     "id": "spacer_4",
+     "label": "Spacer 4"
+    },
+    {
+     "id": "screw_1",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_2",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_3",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_4",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_5",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_6",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_7",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_8",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_9",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_10",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_11",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_12",
+     "label": "ISO 4762 M3×12"
+    }
+   ],
+   "measured": [],
+   "checks": [
+    {
+     "id": "mates",
+     "title": "Mates",
+     "status": "pass",
+     "plain": "All 12 mates hold."
+    },
+    {
+     "id": "interference",
+     "title": "Interference between parts",
+     "status": "pass",
+     "plain": "No two parts overlap, and nothing fixed is in the way of the parts that turn."
+    },
+    {
+     "id": "fasteners",
+     "title": "Fasteners",
+     "status": "pass",
+     "plain": "All 12 screw joints have material under the head and behind the thread; thread length is judged by a rule of thumb."
+    },
+    {
+     "id": "mesh",
+     "title": "Gear mesh",
+     "status": "pass",
+     "plain": "The gears mesh: 18 and 45 teeth, a ratio of 2.5 : 1."
+    },
+    {
+     "id": "coupling",
+     "title": "Gears on their shafts",
+     "status": "pass",
+     "plain": "The flats of the shafts sit in the gears' bores, so the shapes carry the torque."
+    },
+    {
+     "id": "drive",
+     "title": "Output torque",
+     "status": "fail",
+     "plain": "At standstill the output has 0.9 times the torque the load needs: not enough."
+    },
+    {
+     "id": "teeth",
+     "title": "Tooth strength",
+     "status": "warn",
+     "plain": "The weakest gear tooth has a safety factor of 1.6; 2 or more is asked."
+    },
+    {
+     "id": "retention",
+     "title": "Held along the axis",
+     "status": "warn",
+     "plain": "shaft is free toward bearing_back (−z): only friction in the fit holds it."
+    },
+    {
+     "id": "shaft_stress",
+     "title": "Shaft stress",
+     "status": "pass",
+     "plain": "At its worst section Output shaft has a safety factor of 2.31; 2 or more is asked."
+    },
+    {
+     "id": "bearing_load",
+     "title": "Bearing load",
+     "status": "pass",
+     "plain": "The most loaded bearing, Back bearing, has a safety factor of 8.17; 2 or more is asked."
+    },
+    {
+     "id": "flat_torque",
+     "title": "Torque through the flats",
+     "status": "warn",
+     "plain": "By a first-order estimate, the flat in Output gear has a safety factor of 0.27; 2 or more is asked. Use a metal hub or a clamping hub pinned or screwed to the part, or a stronger material."
+    },
+    {
+     "id": "motor_shaft_load",
+     "title": "Motor shaft load",
+     "status": "unknown",
+     "plain": "Not checked: the maker's limit on the sideways load of the motor's shaft is not in FORGE's library. The pinion pushes on it with 46.5 N: read the limit from the motor's sheet."
+    }
+   ],
+   "why": [
+    {
+     "check": "Output torque",
+     "detail": "The load needs 150 N·cm at the output. The motor holds 59 N·cm; through 18 : 45 teeth that is 132.8 N·cm, 0.9 times the load: at the assumed mesh efficiency of 0.9 the motor cannot hold the load."
+    }
+   ],
+   "focus": [
+    "gear",
+    "motor",
+    "pinion"
+   ]
+  },
+  {
+   "id": "96",
+   "title": "Gripper",
+   "request": "A geared gripper with 90mm long fingers and a StepperOnline NEMA 17 motor that opens 40° on each side and can hold a 45mm wide object.",
+   "shorthand": "from gripper\nfinger_a: length=90\nduty open_deg=40 object_width=45",
+   "kept": true,
+   "declined": false,
+   "numbers": [
+    [
+     22,
+     26
+    ],
+    [
+     46,
+     67
+    ],
+    [
+     85,
+     88
+    ],
+    [
+     117,
+     121
+    ]
+   ],
+   "size_mm": [
+    126.0,
+    127.0,
+    85.0
+   ],
+   "parts": [
+    {
+     "id": "back",
+     "label": "Back plate"
+    },
+    {
+     "id": "front",
+     "label": "Front plate"
+    },
+    {
+     "id": "motor",
+     "label": "Motor"
+    },
+    {
+     "id": "gear_a",
+     "label": "Drive gear"
+    },
+    {
+     "id": "gear_b",
+     "label": "Driven gear"
+    },
+    {
+     "id": "bearing_back",
+     "label": "Back bearing"
+    },
+    {
+     "id": "bearing_front",
+     "label": "Front bearing"
+    },
+    {
+     "id": "shaft",
+     "label": "Pivot shaft"
+    },
+    {
+     "id": "finger_a",
+     "label": "Finger A"
+    },
+    {
+     "id": "finger_b",
+     "label": "Finger B"
+    },
+    {
+     "id": "spacer_1",
+     "label": "Spacer 1"
+    },
+    {
+     "id": "spacer_2",
+     "label": "Spacer 2"
+    },
+    {
+     "id": "spacer_3",
+     "label": "Spacer 3"
+    },
+    {
+     "id": "spacer_4",
+     "label": "Spacer 4"
+    },
+    {
+     "id": "screw_1",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_2",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_3",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_4",
+     "label": "ISO 4762 M3×8"
+    },
+    {
+     "id": "screw_5",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_6",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_7",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_8",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_9",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_10",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_11",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_12",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_13",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_14",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_15",
+     "label": "ISO 4762 M3×16"
+    },
+    {
+     "id": "screw_16",
+     "label": "ISO 4762 M3×16"
+    }
+   ],
+   "measured": [
+    {
+     "what": "Fingers, length",
+     "asked": "90mm",
+     "found": "90 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Motor",
+     "asked": "StepperOnline NEMA 17",
+     "found": "StepperOnline 17HS19-2004S1 stepper motor",
+     "how": "placed"
+    },
+    {
+     "what": "Opens by",
+     "asked": "40°",
+     "found": "40°",
+     "how": "used in the checks"
+    },
+    {
+     "what": "Object width",
+     "asked": "45mm",
+     "found": "45 mm",
+     "how": "used in the checks"
+    }
+   ],
+   "checks": [
+    {
+     "id": "mates",
+     "title": "Mates",
+     "status": "pass",
+     "plain": "All 13 mates hold."
+    },
+    {
+     "id": "interference",
+     "title": "Interference between parts",
+     "status": "pass",
+     "plain": "No two parts overlap."
+    },
+    {
+     "id": "fasteners",
+     "title": "Fasteners",
+     "status": "pass",
+     "plain": "All 16 screw joints have material under the head and behind the thread; thread length is judged by a rule of thumb."
+    },
+    {
+     "id": "mesh",
+     "title": "Gear mesh",
+     "status": "pass",
+     "plain": "The gears mesh: 31 and 31 teeth, a ratio of 1 : 1."
+    },
+    {
+     "id": "coupling",
+     "title": "Gear on the motor, fingers on the gears",
+     "status": "pass",
+     "plain": "The drive gear sits on the flat of the motor's shaft, and each finger is screwed to its gear."
+    },
+    {
+     "id": "travel",
+     "title": "Way open",
+     "status": "pass",
+     "plain": "The fingers open to 40° without hitting anything, checked at 10°, 20°, 30°, 40°."
+    },
+    {
+     "id": "jaw",
+     "title": "Jaw opening",
+     "status": "pass",
+     "plain": "The fingers open from 8.75 mm to 109.88 mm; the 45 mm object fits."
+    },
+    {
+     "id": "grip",
+     "title": "Grip force",
+     "status": "pass",
+     "plain": "Each finger presses with 3.29 N, 2.01 times what holding 0.1 kg needs; at least 2 times is asked."
+    },
+    {
+     "id": "teeth",
+     "title": "Tooth strength",
+     "status": "pass",
+     "plain": "The weakest gear tooth has a safety factor of 5.3; 2 or more is asked."
+    },
+    {
+     "id": "retention",
+     "title": "Held along the axis",
+     "status": "pass",
+     "plain": "All 5 parts that sit on an axis are held both ways."
+    },
+    {
+     "id": "shaft_stress",
+     "title": "Shaft stress",
+     "status": "pass",
+     "plain": "At its worst section Pivot shaft has a safety factor of 7.71; 2 or more is asked."
+    },
+    {
+     "id": "bearing_load",
+     "title": "Bearing load",
+     "status": "pass",
+     "plain": "The most loaded bearing, Back bearing, has a safety factor of 10.57; 2 or more is asked."
+    },
+    {
+     "id": "flat_torque",
+     "title": "Torque through the flats",
+     "status": "warn",
+     "plain": "By a first-order estimate, the flat in Drive gear has a safety factor of 0.48; 2 or more is asked. Use a metal hub or a clamping hub pinned or screwed to the part, or a stronger material."
+    }
+   ],
+   "why": [],
+   "focus": []
+  },
+  {
+   "id": "1007",
+   "title": "Four motors, four wheels",
+   "request": "Need 4 NEMA17s under a PLA plate 180 mm long, 170 mm wide and 10 mm thick, each one spinning a wheel 55 mm in diameter and 15 mm wide. Thanks.",
+   "shorthand": "name Plate with motors and wheel\nplate: plate pla length=180 width=170 thickness=10 corner_holes=no\nmotor_*4: @nema17\nwheel_*4: wheel petg diameter=55 width=15 bore_type=round bore_diameter=motor_*.shaft_diameter tire_groove=no\nplate.bottom > motor_*.face corners=35,35\nmotor_*.shaft > wheel_*.hub_back +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate",
+   "kept": true,
+   "declined": false,
+   "numbers": [
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     23,
+     26
+    ],
+    [
+     33,
+     39
+    ],
+    [
+     46,
+     52
+    ],
+    [
+     62,
+     67
+    ],
+    [
+     101,
+     106
+    ],
+    [
+     123,
+     128
+    ]
+   ],
+   "size_mm": [
+    180.0,
+    170.0,
+    69.0
+   ],
+   "parts": [
+    {
+     "id": "plate",
+     "label": "Plate"
+    },
+    {
+     "id": "motor_1",
+     "label": "Motor 1"
+    },
+    {
+     "id": "motor_2",
+     "label": "Motor 2"
+    },
+    {
+     "id": "motor_3",
+     "label": "Motor 3"
+    },
+    {
+     "id": "motor_4",
+     "label": "Motor 4"
+    },
+    {
+     "id": "wheel_1",
+     "label": "Wheel 1"
+    },
+    {
+     "id": "wheel_2",
+     "label": "Wheel 2"
+    },
+    {
+     "id": "wheel_3",
+     "label": "Wheel 3"
+    },
+    {
+     "id": "wheel_4",
+     "label": "Wheel 4"
+    },
+    {
+     "id": "screw_1",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_2",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_3",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_4",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_5",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_6",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_7",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_8",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_9",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_10",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_11",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_12",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_13",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_14",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_15",
+     "label": "ISO 4762 M3×12"
+    },
+    {
+     "id": "screw_16",
+     "label": "ISO 4762 M3×12"
+    }
+   ],
+   "measured": [
+    {
+     "what": "Motors",
+     "asked": "4",
+     "found": "4",
+     "how": "counted"
+    },
+    {
+     "what": "Motors",
+     "asked": "NEMA17",
+     "found": "4 × NEMA 17 stepper motor",
+     "how": "placed"
+    },
+    {
+     "what": "Plate, material",
+     "asked": "PLA",
+     "found": "PLA",
+     "how": "set"
+    },
+    {
+     "what": "Plate, length",
+     "asked": "180 mm",
+     "found": "180 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Plate, width",
+     "asked": "170 mm",
+     "found": "170 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Plate, thickness",
+     "asked": "10 mm",
+     "found": "10 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Wheels, diameter",
+     "asked": "55 mm",
+     "found": "55 mm",
+     "how": "measured"
+    },
+    {
+     "what": "Wheels, width",
+     "asked": "15 mm",
+     "found": "15 mm",
+     "how": "measured"
+    }
+   ],
+   "checks": [
+    {
+     "id": "mates",
+     "title": "Mates",
+     "status": "pass",
+     "plain": "All 8 mates hold."
+    },
+    {
+     "id": "interference",
+     "title": "Interference between parts",
+     "status": "pass",
+     "plain": "No two parts overlap."
+    },
+    {
+     "id": "fasteners",
+     "title": "Fasteners",
+     "status": "warn",
+     "plain": "16 of 16 screw joints hold, with a remark. The first: Motor 1 screw 1: 2.0 mm of thread is 0.67 × d; the rule of thumb is 1 × d."
+    }
+   ],
+   "why": [],
+   "focus": []
+  },
+  {
+   "id": "55",
+   "title": "Hatch on gas struts",
+   "request": "A hatch held open by two gas struts.",
+   "shorthand": "cannot FORGE's parts include no gas struts",
+   "kept": true,
+   "declined": true
+  }
+ ]
+}

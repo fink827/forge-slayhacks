@@ -1,0 +1,86 @@
+{
+ "brief_id": "t20-bracket-stiff",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 20,
+  "load": {
+   "load_kg": 3,
+   "max_deflection_mm": 0.2
+  }
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://localhost:3000/s/PDeY3bF6AJxQSBz-9bzcJQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG L-Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 30.0,
+   "upright_height": 30.0,
+   "width": 25.0,
+   "thickness": 5.8,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": false,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 20 g",
+    "measured": "9.59 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 9.589083797972076,
+    "limit": 20
+   },
+   {
+    "requirement": "load.max_deflection_mm",
+    "wanted": "≤ 0.2 mm under 29.4 N (≈ 3.00 kg)",
+    "measured": "0.197 mm",
+    "passed": true,
+    "how": "largest displacement of the fine-mesh FEA (28,847 10-node quadratic tetrahedrons, 1.86 mm). Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 0.19730225561259146,
+    "limit": 0.2
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,441 @@
+{
+ "id": "dev_shaft_bearings",
+ "kind": "far",
+ "request": "An 8 mm shaft, 120 mm long, turning in two 608 ball bearings, each bearing in its own upright support, both supports screwed to one base plate.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 57703,
+ "seconds": 41.0,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 2 pairs of parts overlap: support_right and bearing_right by 253.62 mm³; bearing_left and screw_1 by 5.77 mm³"
+   ],
+   "advice": [
+    "support_right and bearing_right overlap by 253.6 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 9 and \"reverse\": false (that leaves a 2.0 mm lip).",
+    "bearing_left and screw_1 overlap by 5.8 mm³: screw_1 is the screw of the joint 'Left support screw 1'. To clear the screw and its head: move bearing_left 4.0 mm toward +z: make support_left.upright_height 8.0 mm larger (bearing_left sits at its mid-height); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+   ],
+   "parts": 6
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Bearing seat in right support': a seat 9 mm deep leaves no lip in support_right, which is 8 mm thick there."
+   ],
+   "advice": [
+    "Make support_right thicker than the seat is deep, or the seat's `depth` at most 7."
+   ],
+   "parts": 6
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: support_right and bearing_right by 169.08 mm³"
+   ],
+   "advice": [
+    "support_right and bearing_right overlap by 169.1 mm³: the seat does not match where bearing_right sits: in the joint at bearing_right.outer set \"depth\": 6 and \"reverse\": true (that leaves a 2.0 mm lip)."
+   ],
+   "parts": 6
+  },
+  {
+   "n": 4,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 6
+  }
+ ],
+ "notes": [
+  "Fixed the right bearing seat depth and reverse parameters to match the bearing placement."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 5 mates hold. 3 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 2 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (41 pairs checked). 4 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "Left support screw 1: 4.0 mm of thread is 1.33 × d; the rule of thumb is 1.5 × d; Left support screw 2: 4.0 mm of thread is 1.33 × d; the rule of thumb is 1.5 × d; Right support screw 1: 4.0 mm of thread is 1.33 × d; the rule of thumb is 1.5 × d; Right support screw 2: 4.0 mm of thread is 1.33 × d; the rule of thumb is 1.5 × d. Screws: 4 × ISO 4762 M3×12. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "shaft is free away from bearing_left (+x); shaft is free toward bearing_left (−x) (the first stop is bearing_left → support_left, after 8.5 mm); bearing_left is free toward shaft (+x); bearing_left is free away from shaft (−x) (the first stop is support_left, after 5.0 mm); bearing_right is free toward support_right (+x). Only friction in the fit holds a free part. bearing_right away from support_right (−x): held by support_right after 0.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Shaft Assembly",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base Plate",
+    "material": "petg",
+    "params": {
+     "length": 140.0,
+     "width": 60.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "support_left",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Left Support",
+    "material": "petg",
+    "params": {
+     "base_length": 40.0,
+     "upright_height": 38.0,
+     "width": 30.0,
+     "thickness": 8.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "support_right",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Right Support",
+    "material": "petg",
+    "params": {
+     "base_length": 40.0,
+     "upright_height": 38.0,
+     "width": 30.0,
+     "thickness": 8.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bearing_left",
+    "template": null,
+    "hardware": "bearing_608",
+    "name": "Left Bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "bearing_right",
+    "template": null,
+    "hardware": "bearing_608",
+    "name": "Right Bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "hardware": null,
+    "name": "Shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 120.0,
+     "diameter": 8.0,
+     "inner_diameter": 20.0
+    },
+    "features": [
+     {
+      "op": "revolve",
+      "mode": "add",
+      "profile": [
+       [
+        "=shaft.diameter / 2",
+        "=bearing_left.width + 10"
+       ],
+       [
+        "=shaft.diameter / 2 + 3",
+        "=bearing_left.width + 10"
+       ],
+       [
+        "=shaft.diameter / 2 + 3",
+        "=bearing_left.width + 15"
+       ],
+       [
+        "=shaft.diameter / 2",
+        "=bearing_left.width + 15"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "set": "support_right.width",
+    "to": "support_left.width",
+    "why": "Both supports have the same width"
+   },
+   {
+    "set": "support_right.upright_height",
+    "to": "support_left.upright_height",
+    "why": "Both supports have the same height"
+   },
+   {
+    "set": "support_left.hole_diameter",
+    "to": "3.4",
+    "why": "ISO 273 clearance for M3"
+   },
+   {
+    "set": "support_right.hole_diameter",
+    "to": "3.4",
+    "why": "ISO 273 clearance for M3"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "support_left.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-40",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left support on the base plate"
+   },
+   {
+    "a": "base.top",
+    "b": "support_right.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "40",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right support on the base plate"
+   },
+   {
+    "a": "support_left.upright_inner",
+    "b": "bearing_left.side_b",
+    "kind": "against",
+    "offset": "-1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left bearing pressed into left support"
+   },
+   {
+    "a": "support_right.upright_inner",
+    "b": "bearing_right.side_a",
+    "kind": "against",
+    "offset": "1 - bearing_right.width",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right bearing pressed into right support"
+   },
+   {
+    "a": "bearing_left.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-10",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Shaft through left bearing"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "support_left.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "support_left"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left support screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "support_left.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "support_left"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left support screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "support_right.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "support_right"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right support screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "support_right.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "support_right"
+    ],
+    "into": "base",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right support screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_left.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "support_left"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": "bearing_left.width - 1",
+    "opening": "bearing_left.outer_diameter - 2.6",
+    "title": "Bearing seat in left support"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_right.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "support_right"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": 6.0,
+    "opening": "bearing_right.outer_diameter - 2.6",
+    "title": "Bearing seat in right support"
+   }
+  ],
+  "duty": null
+ },
+ "rules": "new"
+}

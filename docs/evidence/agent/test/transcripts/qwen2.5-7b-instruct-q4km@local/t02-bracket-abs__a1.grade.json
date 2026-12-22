@@ -1,0 +1,169 @@
+{
+ "brief_id": "t02-bracket-abs",
+ "attempt": 1,
+ "label": "qwen2.5-7b-instruct-q4km@local",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "abs",
+  "max_mass_g": 7,
+  "load": {
+   "load_kg": 3,
+   "min_safety_factor": 3
+  }
+ },
+ "numbers": {
+  "stated": 18,
+  "found_in_tool_results": 18,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "4.00 mm",
+    "value": 4.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "following requirements:  - **Plate thickness**: 4.00 mm (pass) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.85 mm",
+    "value": 12.85,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "4.00 mm (pass) - **Hole-to-side-edge distance**: 12.85 mm (pass) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "80.0 mm³",
+    "value": 80.0,
+    "decimals": 1,
+    "unit": "mm³",
+    "context": "**Upright section modulus**: I = 160.0 mm⁴, Z = 80.0 mm³ (per leg,",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.00 mm",
+    "value": 4.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "gusset) (info) - **Measured minimum wall**: min 4.00 mm, 5th pct 4.00",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.00 mm",
+    "value": 4.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Measured minimum wall**: min 4.00 mm, 5th pct 4.00 mm, median 4.00",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.00 mm",
+    "value": 4.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "wall**: min 4.00 mm, 5th pct 4.00 mm, median 4.00 mm (pass) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.003 %",
+    "value": 0.003,
+    "decimals": 3,
+    "unit": "%",
+    "context": "mesh volume differs from exact B-rep volume by 0.003% (pass)  The",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "exact B-rep volume by 0.003% (pass)  The part is 40.0 mm × 30.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "volume by 0.003% (pass)  The part is 40.0 mm × 30.0 mm × 40.0 mm,",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "0.003% (pass)  The part is 40.0 mm × 30.0 mm × 40.0 mm, with a",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.932 cm³",
+    "value": 8.932,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "is 40.0 mm × 30.0 mm × 40.0 mm, with a volume of 8.932 cm³ and a mass of",
+    "found": "tool_result"
+   },
+   {
+    "text": "9.29 g",
+    "value": 9.29,
+    "decimals": 2,
+    "unit": "g",
+    "context": "mm, with a volume of 8.932 cm³ and a mass of 9.29 g. The thinnest",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.0 mm",
+    "value": 4.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "cm³ and a mass of 9.29 g. The thinnest wall is 4.0 mm, which is",
+    "found": "tool_result"
+   },
+   {
+    "text": "3 kg",
+    "value": 3.0,
+    "decimals": 0,
+    "unit": "kg",
+    "context": "check results show that the bracket can hold the 3 kg load with a",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "meets the following specifications: - **Size**: 40.0 mm × 30.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "following specifications: - **Size**: 40.0 mm × 30.0 mm × 40.0 mm -",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "specifications: - **Size**: 40.0 mm × 30.0 mm × 40.0 mm - **Mass**:",
+    "found": "tool_result"
+   },
+   {
+    "text": "9.29 g",
+    "value": 9.29,
+    "decimals": 2,
+    "unit": "g",
+    "context": "40.0 mm × 30.0 mm × 40.0 mm - **Mass**: 9.29 g -",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": null,
+ "outcome": "no_design",
+ "reason": "save_design never returned a saved design in this run"
+}

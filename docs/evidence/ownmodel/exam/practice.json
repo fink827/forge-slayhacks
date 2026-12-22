@@ -1,0 +1,1560 @@
+{
+ "set": "practice",
+ "note": "PRACTICE exam for FORGE's own model: written by the examiner, who saw neither the model nor the factory. Others may read it and train against it; the sealed exam is another file.",
+ "requests": [
+  {
+   "id": "p01",
+   "category": "near",
+   "request": "ok so i got a NEMA 17 with a 34mm long body and I want it on an L-bracket on a 11 x 7.5 cm base plate, 7mm thick. put a 70mm wheel, 18mm wide, on the shaft. thx",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "motor",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1,
+     "body_length": 34
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 110,
+     "w": 75,
+     "t": 7
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 70,
+     "len": 18
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 1
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "category": "near",
+   "request": "Our robotics team needs a base for this year's robot: two wheels, a deck 19 cm long and 13.5 cm wide, 100 mm wheels, driven by two StepperOnline NEMA 17 motors. It has to carry 2 kg up a 4 degree ramp.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 190,
+     "w": 135
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 100,
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 2
+    },
+    {
+     "type": "duty",
+     "field": "payload_kg",
+     "is": 2
+    },
+    {
+     "type": "duty",
+     "field": "slope_deg",
+     "is": 4
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "category": "near",
+   "request": "Gearbox for the StepperOnline 17HS19-2004S1 stepper: a pair of spur gears, 3 to 1, module 1.5, and it has to deliver 80 N·cm at the output.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "gears",
+     "ratio": 3,
+     "module": 1.5
+    },
+    {
+     "type": "duty",
+     "field": "load_torque_ncm",
+     "is": 80
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "category": "near",
+   "request": "gripper w/ two fingers, each 90mm long and 14mm wide, run by one StepperOnline NEMA17. It must pick up something 35 mm wide that weighs 80 grams",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "box",
+     "sel": {
+      "tpl": "custom",
+      "shape": "box"
+     },
+     "l": 90,
+     "w": 14,
+     "n": 2
+    },
+    {
+     "type": "duty",
+     "field": "object_width",
+     "is": 35
+    },
+    {
+     "type": "duty",
+     "field": "payload_kg",
+     "is": 0.08
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "category": "near",
+   "request": "Motor stand pls. NEMA 17 with a 60 mm body and a 30 mm long shaft, on an L bracket, on a base plate 100 x 80 x 5 mm. 50 mm wheel.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "motor",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1,
+     "body_length": 60,
+     "shaft_length": 30
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 100,
+     "w": 80,
+     "t": 5
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 50
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "category": "near",
+   "request": "Two wheel robot, the deck is 8 inches long by 5 inches wide, wheels are 4 inch, and two StepperOnline NEMA 17 motors.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 203.2,
+     "w": 127
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 101.6,
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "category": "near",
+   "request": "I want a 2:1 reduction. The pinion has 24 teeth, module 1.25, on a StepperOnline NEMA 17, and the output shaft runs in two 625 bearings. 100 N·cm at the output please.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "gears",
+     "teeth": [
+      24,
+      48
+     ],
+     "module": 1.25
+    },
+    {
+     "type": "count",
+     "sel": {
+      "hw": "bearing_625"
+     },
+     "n": 2
+    },
+    {
+     "type": "duty",
+     "field": "load_torque_ncm",
+     "is": 100
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "category": "near",
+   "request": "motor stand: nema17 (the 48mm body kind), L bracket, 9cm x 9cm plate 4mm thick, 6cm wheel 2cm wide",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "motor",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1,
+     "body_length": 48
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 90,
+     "w": 90,
+     "t": 4
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 60,
+     "len": 20
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "category": "compose",
+   "request": "Need a little shelf for my electronics: two plates 14 x 6 cm and 4 mm thick, 28 mm apart, held together by six standoffs with a screw at each end of every standoff.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 140,
+     "w": 60,
+     "t": 4,
+     "n": 2
+    },
+    {
+     "type": "gap",
+     "sel": {
+      "flat": true
+     },
+     "mm": 28
+    },
+    {
+     "type": "count",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "n": 6
+    },
+    {
+     "type": "screws",
+     "n": 12,
+     "into": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "category": "compose",
+   "request": "bench for my printer: a 150 x 100 mm top plate, 6mm thick, on four round legs, each 14 mm across and 80 mm tall, screwed up into the plate",
+   "expect": [
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 150,
+     "w": 100,
+     "t": 6
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 14,
+     "len": 80,
+     "n": 4,
+     "exact": true
+    },
+    {
+     "type": "screws",
+     "n": 4,
+     "into": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "category": "compose",
+   "request": "winch: a NEMA 17 with a 40 mm shaft is bolted to a 90 x 90 mm plate that is 5 mm thick, the shaft comes up through the plate and carries a drum, 25 mm across and 30 mm long.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "motor",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1,
+     "shaft_length": 40
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 90,
+     "w": 90,
+     "t": 5
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 25,
+     "len": 30
+    },
+    {
+     "type": "through",
+     "axis": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "plate": {
+      "flat": true
+     }
+    },
+    {
+     "type": "coaxial",
+     "sel": [
+      {
+       "hw": [
+        "nema17",
+        "stepperonline_17hs19_2004s1"
+       ]
+      },
+      {
+       "shape": [
+        "cylinder",
+        "tube"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "category": "compose",
+   "request": "I want to swing a flat arm. NEMA 17 on an L-bracket on a 100 x 70 base plate, and instead of a wheel the arm sits on the shaft: 120 long, 14 wide, 6 thick.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 100,
+     "w": 70
+    },
+    {
+     "type": "box",
+     "sel": {
+      "tpl": "custom",
+      "shape": "box"
+     },
+     "l": 120,
+     "w": 14,
+     "t": 6
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 0
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "category": "compose",
+   "request": "NEMA 17 on an L-bracket on a base plate, but on the shaft I want a spur gear instead of a wheel: 24 teeth, module 2.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "gear",
+     "teeth": 24,
+     "module": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 0
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "category": "compose",
+   "request": "A 10 mm shaft, 110 mm long, turns in two 6000 bearings. Each bearing sits in its own 100 x 60 mm plate and the plates are 35 mm apart, held on standoffs.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": "bearing_6000"
+     },
+     "n": 2
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 10,
+     "len": 110
+    },
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 100,
+     "w": 60,
+     "n": 2
+    },
+    {
+     "type": "gap",
+     "sel": {
+      "flat": true
+     },
+     "mm": 35
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "category": "compose",
+   "request": "two NEMA 17 motors on one 20 cm x 6 cm plate with their shafts 15 cm apart, and a 30 mm disc, 5 mm thick, on top of each shaft",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 2
+    },
+    {
+     "type": "apart",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "mm": 150,
+     "by": "axes"
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 30,
+     "len": 5,
+     "n": 2,
+     "exact": true
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 200,
+     "w": 60
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "category": "compose",
+   "request": "Three 100 x 70 mm plates, 4 mm thick, stacked on standoffs: 20 mm between the bottom and the middle plate and 45 mm between the middle and the top one.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 3
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 100,
+     "w": 70,
+     "t": 4,
+     "n": 3
+    },
+    {
+     "type": "gaps",
+     "sel": {
+      "flat": true
+     },
+     "mm": [
+      20,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "category": "compose",
+   "request": "plate 12 x 7 cm and 5 mm thick, with a 6 mm hole near each corner, 1 cm in from the edges, and a NEMA 17 bolted to it in the middle",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 120,
+     "w": 70,
+     "t": 5
+    },
+    {
+     "type": "holes",
+     "sel": {
+      "flat": true
+     },
+     "d": 6,
+     "n": 4,
+     "inset": 10
+    },
+    {
+     "type": "at",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "on": {
+      "flat": true
+     },
+     "along": 0,
+     "across": 0
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "category": "compose",
+   "request": "L-bracket on a small 80 x 50 mm plate, held down with two screws. A 625 bearing sits in the upright of the bracket and a 5 mm rod, 60 mm long, runs in the bearing.",
+   "expect": [
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 80,
+     "w": 50
+    },
+    {
+     "type": "screws",
+     "n": 2,
+     "into": {
+      "flat": true
+     }
+    },
+    {
+     "type": "count",
+     "sel": {
+      "hw": "bearing_625"
+     },
+     "n": 1
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 5,
+     "len": 60
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "category": "compose",
+   "request": "two NEMA 17 motors, one at each end of a 20 x 8 cm plate, each on its own L-bracket facing outward, with a 50 mm wheel, 15 mm wide, on each shaft",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 200,
+     "w": 80
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 50,
+     "len": 15,
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "category": "compose",
+   "request": "Two 100 x 60 mm plates, 40 mm apart on standoffs, with a 608 bearing in each. An 8 mm shaft goes through both bearings and carries a 50 mm wheel, 12 mm wide, between the plates.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": "bearing_608"
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 100,
+     "w": 60,
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 2
+    },
+    {
+     "type": "gap",
+     "sel": {
+      "flat": true
+     },
+     "mm": 40
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 50,
+     "len": 12
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 8
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "category": "compose",
+   "request": "NEMA 17 under an 80 x 80 mm plate, the shaft up through it, and a 100 mm long arm, 12 mm wide, on the shaft above the plate",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 80,
+     "w": 80
+    },
+    {
+     "type": "box",
+     "sel": {
+      "tpl": "custom",
+      "shape": "box"
+     },
+     "l": 100,
+     "w": 12
+    },
+    {
+     "type": "through",
+     "axis": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "plate": {
+      "flat": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "category": "compose",
+   "request": "four 80 x 80 mm plates, 3 mm thick, in a stack on standoffs with 15 mm between each plate and the next",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 4
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 80,
+     "w": 80,
+     "t": 3,
+     "n": 4
+    },
+    {
+     "type": "gaps",
+     "sel": {
+      "flat": true
+     },
+     "mm": [
+      15,
+      15,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "category": "compose",
+   "request": "I need a plate, 100 x 60 x 4 mm, with five 5 mm holes in it.",
+   "expect": [
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 100,
+     "w": 60,
+     "t": 4
+    },
+    {
+     "type": "holes",
+     "sel": {
+      "flat": true
+     },
+     "d": 5,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "category": "compose",
+   "request": "A NEMA 17 on an L-bracket with a 60 mm wheel on its shaft, the bracket screwed to a 130 x 90 mm plate that is 6 mm thick.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 60
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 130,
+     "w": 90,
+     "t": 6
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "category": "combine",
+   "request": "two 130 x 130 mm plates, 60 mm apart on standoffs, and a NEMA 17 on the top one with its shaft through the plate and a 70 mm disc, 5 mm thick, on the shaft",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 130,
+     "w": 130,
+     "n": 2
+    },
+    {
+     "type": "gap",
+     "sel": {
+      "flat": true
+     },
+     "mm": 60
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 70,
+     "len": 5
+    },
+    {
+     "type": "through",
+     "axis": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "plate": {
+      "flat": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "category": "combine",
+   "request": "A geared wheel: a StepperOnline NEMA 17 into a 3:1 spur gear reduction, and a 60 mm wheel, 12 mm wide, on the output shaft. 90 N·cm at the output.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "gears",
+     "ratio": 3
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 60,
+     "len": 12
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 1
+    },
+    {
+     "type": "duty",
+     "field": "load_torque_ncm",
+     "is": 90
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "category": "combine",
+   "request": "Robot base, 22 cm by 14 cm, 90 mm wheels, two StepperOnline NEMA 17 motors, and a second deck of the same size 70 mm above the first one for the battery.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "flat": true
+     },
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 220,
+     "w": 140,
+     "n": 2
+    },
+    {
+     "type": "gap",
+     "sel": {
+      "flat": true
+     },
+     "mm": 70
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 90,
+     "n": 2
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "category": "combine",
+   "request": "A 120 x 120 mm top plate, 6 mm thick, stands on four 14 mm legs that are 70 mm tall. A NEMA 17 is bolted to the plate, its shaft through it, with an 80 mm disc, 6 mm thick, on the shaft.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 120,
+     "w": 120,
+     "t": 6
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 14,
+     "len": 70,
+     "n": 4,
+     "exact": true
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "d": 80,
+     "len": 6
+    },
+    {
+     "type": "through",
+     "axis": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "plate": {
+      "flat": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "category": "combine",
+   "request": "motor stand (NEMA 17 on an L-bracket, 70 mm wheel) but I want the 120 x 80 mm base plate up on four legs 40 mm tall",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "round",
+     "sel": {
+      "tpl": "wheel"
+     },
+     "d": 70
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 120,
+     "w": 80
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "len": 40,
+     "n": 4,
+     "exact": true
+    },
+    {
+     "type": "count",
+     "sel": {
+      "tpl": "bracket"
+     },
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "category": "combine",
+   "request": "3:1 gear reduction with module 1.5 gears on a StepperOnline NEMA 17, and on the output shaft a flat arm 100 mm long and 14 mm wide. It has to give 60 N·cm.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 1
+    },
+    {
+     "type": "gears",
+     "ratio": 3,
+     "module": 1.5
+    },
+    {
+     "type": "box",
+     "sel": {
+      "tpl": "custom",
+      "shape": "box"
+     },
+     "l": 100,
+     "w": 14
+    },
+    {
+     "type": "duty",
+     "field": "load_torque_ncm",
+     "is": 60
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "category": "combine",
+   "request": "Two NEMA 17 motors 70 mm apart (shaft to shaft) on one 16 x 6 cm plate, and each turns its own 80 mm arm.",
+   "expect": [
+    {
+     "type": "count",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "n": 2
+    },
+    {
+     "type": "apart",
+     "sel": {
+      "hw": [
+       "nema17",
+       "stepperonline_17hs19_2004s1"
+      ]
+     },
+     "mm": 70,
+     "by": "axes"
+    },
+    {
+     "type": "box",
+     "sel": {
+      "tpl": "custom",
+      "shape": "box"
+     },
+     "l": 80,
+     "n": 2
+    },
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 160,
+     "w": 60
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "category": "combine",
+   "request": "A plate 15 x 9 cm and 5 mm thick, four 5 mm holes in it, each 1 cm from the nearest edge, standing on four legs 60 mm tall with a screw into each leg.",
+   "expect": [
+    {
+     "type": "box",
+     "sel": {
+      "flat": true
+     },
+     "l": 150,
+     "w": 90,
+     "t": 5
+    },
+    {
+     "type": "holes",
+     "sel": {
+      "flat": true
+     },
+     "d": 5,
+     "n": 4,
+     "inset": 10
+    },
+    {
+     "type": "round",
+     "sel": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     },
+     "len": 60,
+     "n": 4,
+     "exact": true
+    },
+    {
+     "type": "screws",
+     "n": 4,
+     "into": {
+      "shape": [
+       "cylinder",
+       "tube"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "category": "decline",
+   "request": "Can you design me a little robot arm with three SG90 servos, the small blue ones? About 20 cm long all stretched out.",
+   "expect": [],
+   "missing": [
+    "servo"
+   ]
+  },
+  {
+   "id": "p34",
+   "category": "decline",
+   "request": "cheap 2wd car: two yellow TT gear motors with 65 mm wheels on a 15 cm plate",
+   "expect": [],
+   "missing": [
+    "tt",
+    "dc",
+    "gear motor",
+    "gearmotor"
+   ]
+  },
+  {
+   "id": "p35",
+   "category": "decline",
+   "request": "Stand for my NEMA 23 stepper (the 57 mm square one) with a 100 mm wheel on its shaft",
+   "expect": [],
+   "missing": [
+    "nema 23",
+    "nema23",
+    "23"
+   ]
+  },
+  {
+   "id": "p36",
+   "category": "decline",
+   "request": "A door latch that a 12 V solenoid pulls back, 10 mm stroke, on a 6 cm plate",
+   "expect": [],
+   "missing": [
+    "solenoid"
+   ]
+  },
+  {
+   "id": "p37",
+   "category": "decline",
+   "request": "I need a linear slide: an MGN12 rail with its carriage, pulled by a stepper turning a lead screw",
+   "expect": [],
+   "missing": [
+    "rail",
+    "carriage",
+    "lead screw",
+    "leadscrew",
+    "linear"
+   ]
+  },
+  {
+   "id": "p38",
+   "category": "decline",
+   "request": "bevel gears to turn the stepper's rotation by 90 degrees, 2:1",
+   "expect": [],
+   "missing": [
+    "bevel"
+   ]
+  },
+  {
+   "id": "p39",
+   "category": "decline",
+   "request": "A worm gear reducer for my NEMA 17, 30:1, so the output can't be back-driven",
+   "expect": [],
+   "missing": [
+    "worm"
+   ]
+  },
+  {
+   "id": "p40",
+   "category": "decline",
+   "request": "rack and pinion: the stepper pushes a 200 mm long rack along a guide",
+   "expect": [],
+   "missing": [
+    "rack"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "set": "dev",
+ "about": "Development set: used to debug the harness and settle the fixed prompt. Results on it are reported as development results, never as the benchmark.",
+ "briefs": [
+  {
+   "id": "d01-bracket-light",
+   "request": "Design a PETG L-bracket for a shelf that holds 5 kg with a safety factor of at least 2. It must weigh no more than 9 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "petg",
+    "max_mass_g": 9,
+    "load": {
+     "load_kg": 5,
+     "min_safety_factor": 2
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "d02-wheel-clean",
+   "request": "I need an 80 mm wheel, 20 mm wide, for a 6 mm round shaft, in PLA. None of FORGE's checks may warn or fail.",
+   "requirements": {
+    "part_type": "wheel",
+    "material": "pla",
+    "params": {
+     "diameter": {
+      "equals": 80
+     },
+     "width": {
+      "equals": 20
+     },
+     "bore_type": {
+      "equals": "round"
+     },
+     "bore_diameter": {
+      "equals": 6
+     }
+    },
+    "no_warnings": true,
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "d03-enclosure",
+   "request": "A PETG electronics box with a lid, 2.5 mm walls and 4 vent slots. Outside it must be at least 100 x 70 x 30 mm and at most 110 x 80 x 40 mm, and weigh under 120 g.",
+   "requirements": {
+    "part_type": "enclosure",
+    "material": "petg",
+    "min_size_mm": [
+     100,
+     70,
+     30
+    ],
+    "max_size_mm": [
+     110,
+     80,
+     40
+    ],
+    "max_mass_g": 120,
+    "params": {
+     "wall": {
+      "equals": 2.5
+     },
+     "vent_slots": {
+      "equals": 4
+     },
+     "lid": {
+      "equals": true
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "size",
+    "mass"
+   ]
+  },
+  {
+   "id": "d04-gear-pair",
+   "request": "Two meshing spur gears giving a 4:1 reduction, module 2, with at least 18 teeth on the pinion and a centre distance under 95 mm.",
+   "requirements": {
+    "part_type": "gear_pair",
+    "params": {
+     "module": {
+      "equals": 2
+     },
+     "pinion_teeth": {
+      "min": 18
+     }
+    },
+    "derived": {
+     "Ratio": {
+      "min": 3.99,
+      "max": 4.01
+     },
+     "Centre distance": {
+      "max": 95
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "d05-u-channel",
+   "request": "A sheet-metal U-channel from 1.5 mm aluminium 6061, 60 mm wide, with flanges of 25, 40 and 25 mm and an inside bend radius of at least 1.5 mm.",
+   "requirements": {
+    "part_type": "sheet_metal_bracket",
+    "material": "al6061",
+    "params": {
+     "form": {
+      "equals": "u_channel"
+     },
+     "thickness": {
+      "equals": 1.5
+     },
+     "width": {
+      "equals": 60
+     },
+     "flange_a": {
+      "equals": 25
+     },
+     "flange_b": {
+      "equals": 40
+     },
+     "flange_c": {
+      "equals": 25
+     },
+     "bend_radius": {
+      "min": 1.5
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "params"
+   ]
+  },
+  {
+   "id": "d06-plate",
+   "request": "A 120 x 80 mm mounting plate, 5 mm thick, in aluminium 6061, with corner holes for M5 screws (5.3 to 5.8 mm). It must weigh under 135 g.",
+   "requirements": {
+    "part_type": "mounting_plate",
+    "material": "al6061",
+    "max_mass_g": 135,
+    "min_size_mm": [
+     120,
+     80,
+     5
+    ],
+    "max_size_mm": [
+     120,
+     80,
+     5
+    ],
+    "params": {
+     "corner_holes": {
+      "equals": true
+     },
+     "corner_hole_diameter": {
+      "min": 5.3,
+      "max": 5.8
+     }
+    }
+   },
+   "tags": [
+    "mass",
+    "params"
+   ]
+  },
+  {
+   "id": "d07-standoff",
+   "request": "An M4 hex standoff, threaded at both ends (female-female), 25 mm long. No check may warn or fail.",
+   "requirements": {
+    "part_type": "standoff",
+    "params": {
+     "kind": {
+      "equals": "female_female"
+     },
+     "shape": {
+      "equals": "hex"
+     },
+     "size": {
+      "equals": "m4"
+     },
+     "length": {
+      "equals": 25
+     }
+    },
+    "no_warnings": true,
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "d08-pillow-block",
+   "request": "A pillow-block housing for a 6001 ball bearing, held down by M5 bolts (5.3 to 5.8 mm clearance holes).",
+   "requirements": {
+    "part_type": "bearing_housing",
+    "params": {
+     "bearing": {
+      "equals": "6001"
+     },
+     "style": {
+      "equals": "pillow_block"
+     },
+     "bolt_diameter": {
+      "min": 5.3,
+      "max": 5.8
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "params"
+   ]
+  },
+  {
+   "id": "d09-gusset-bracket",
+   "request": "A PETG L-bracket with a 60 mm base, a 50 mm upright and 40 mm wide, with a gusset. It has to hold 15 kg with a safety factor of at least 3 and weigh under 35 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "petg",
+    "max_mass_g": 35,
+    "params": {
+     "base_length": {
+      "equals": 60
+     },
+     "upright_height": {
+      "equals": 50
+     },
+     "width": {
+      "equals": 40
+     },
+     "gusset": {
+      "equals": true
+     }
+    },
+    "load": {
+     "load_kg": 15,
+     "min_safety_factor": 3
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "d10-spacer",
+   "request": "A round spacer in POM: a tube 30 mm in outside diameter with a 12 mm bore, 10 mm tall. It should weigh under 10 g.",
+   "requirements": {
+    "part_type": "custom",
+    "material": "pom",
+    "max_mass_g": 10,
+    "min_mass_g": 8,
+    "min_size_mm": [
+     30,
+     30,
+     10
+    ],
+    "max_size_mm": [
+     30,
+     30,
+     10
+    ]
+   },
+   "tags": [
+    "custom",
+    "mass"
+   ]
+  }
+ ]
+}

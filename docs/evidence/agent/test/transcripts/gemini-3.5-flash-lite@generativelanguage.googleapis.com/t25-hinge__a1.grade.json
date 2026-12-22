@@ -1,0 +1,227 @@
+{
+ "brief_id": "t25-hinge",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "hinge",
+  "params": {
+   "length": {
+    "equals": 60
+   },
+   "knuckles": {
+    "equals": 7
+   },
+   "pin_diameter": {
+    "equals": 4
+   },
+   "open_angle": {
+    "equals": 90
+   }
+  },
+  "checks_pass": [
+   "interference",
+   "mates"
+  ],
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "The 60 mm butt hinge",
+    "found": "tool_result"
+   },
+   {
+    "text": "90 °",
+    "value": 90.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "with 7 knuckles, a Ø4 mm pin, and opened to 90° has been",
+    "found": "tool_result"
+   },
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "in 3D & Download (STEP / STL / 3MF / USDZ):** [60mm Hinge 7",
+    "found": "tool_result"
+   },
+   {
+    "text": "4 mm",
+    "value": 4.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "/ STL / 3MF / USDZ):** [60mm Hinge 7 Knuckles 4mm Pin",
+    "found": "tool_result"
+   },
+   {
+    "text": "28.0 mm",
+    "value": 28.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "& Verification * **Dimensions (Bounding Box):** 28.0 mm × 60.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Dimensions (Bounding Box):** 28.0 mm × 60.0 mm × 28.0 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "28.0 mm",
+    "value": 28.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(Bounding Box):** 28.0 mm × 60.0 mm × 28.0 mm * **Total",
+    "found": "tool_result"
+   },
+   {
+    "text": "16.94 g",
+    "value": 16.94,
+    "decimals": 2,
+    "unit": "g",
+    "context": "28.0 mm × 60.0 mm × 28.0 mm * **Total Mass:** 16.94 g (Leaf A: 5.59",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.59 g",
+    "value": 5.59,
+    "decimals": 2,
+    "unit": "g",
+    "context": "mm × 28.0 mm * **Total Mass:** 16.94 g (Leaf A: 5.59 g PETG, Leaf B:",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.42 g",
+    "value": 5.42,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Mass:** 16.94 g (Leaf A: 5.59 g PETG, Leaf B: 5.42 g PETG, Steel",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.93 g",
+    "value": 5.93,
+    "decimals": 2,
+    "unit": "g",
+    "context": "A: 5.59 g PETG, Leaf B: 5.42 g PETG, Steel Pin: 5.93 g Steel 1018) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.31 mm",
+    "value": 8.31,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Derived Properties:**    * Knuckle length: 8.31 mm   * Knuckle",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.3 mm",
+    "value": 0.3,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Ø4.3 mm (giving a diametral pin clearance of 0.3 mm) *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/vrpEvyvWN2BTXn_Qm8GXaw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "hinge",
+  "name": "60mm Hinge 7 Knuckles 4mm Pin 90deg",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 60.0,
+   "leaf_width": 25.0,
+   "thickness": 3.0,
+   "knuckles": 7,
+   "knuckle_gap": 0.3,
+   "pin_diameter": 4.0,
+   "pin_clearance": 0.3,
+   "holes": 2,
+   "hole_diameter": 3.4,
+   "open_angle": 90.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "hinge",
+    "measured": "hinge",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "checks_pass.interference",
+    "wanted": "pass",
+    "measured": "pass",
+    "passed": true,
+    "how": "Interference between parts: No two parts overlap (3 pairs checked)."
+   },
+   {
+    "requirement": "checks_pass.mates",
+    "wanted": "pass",
+    "measured": "pass",
+    "passed": true,
+    "how": "Assembly mates: All 3 mates hold, measured on the built solids (axes in line, parts touching where they should, clearances as designed)."
+   },
+   {
+    "requirement": "params.length",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   },
+   {
+    "requirement": "params.knuckles",
+    "wanted": "= 7",
+    "measured": "7",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 7
+   },
+   {
+    "requirement": "params.pin_diameter",
+    "wanted": "= 4 mm",
+    "measured": "4.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 4.0
+   },
+   {
+    "requirement": "params.open_angle",
+    "wanted": "= 90 °",
+    "measured": "90.0 °",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 90.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

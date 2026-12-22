@@ -1,0 +1,19 @@
+{
+ "n": 1,
+ "answer": "from gear_reduction\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nshaft: height=back.height+spacer_1.height+front.height+16\narm: box petg length=100 width=14 height=10\nshaft.axis > arm.bottom +back.height+spacer_1.height+front.height+4\npass shaft.axis thru arm c=0.1\nduty load_torque_ncm=60",
+ "kind": "spec",
+ "reason": "",
+ "error": "",
+ "built": true,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "sound": true,
+ "stop": true,
+ "grade": {
+  "pass": true,
+  "declined": false,
+  "why": []
+ },
+ "seconds": 29.3
+}

@@ -1,0 +1,259 @@
+{
+ "brief_id": "t10-enclosure-small",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "enclosure",
+  "material": "abs",
+  "max_size_mm": [
+   60,
+   40,
+   30
+  ],
+  "min_size_mm": [
+   60,
+   40,
+   10
+  ],
+  "max_mass_g": 25,
+  "params": {
+   "wall": {
+    "equals": 1.6
+   },
+   "bosses": {
+    "equals": false
+   },
+   "lid": {
+    "equals": true
+   }
+  }
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Overall Dimensions (Bounding Box):** 60.0 × 40.0 × 27.6 mm (meets the",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Overall Dimensions (Bounding Box):** 60.0 × 40.0 × 27.6 mm (meets the",
+    "found": "tool_result"
+   },
+   {
+    "text": "27.6 mm",
+    "value": 27.6,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Overall Dimensions (Bounding Box):** 60.0 × 40.0 × 27.6 mm (meets the",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "(meets the requirement of being no taller than 30 mm) * **Wall",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.6 mm",
+    "value": 1.6,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "taller than 30 mm) * **Wall Thickness:** Exactly 1.6 mm throughout",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.04 g",
+    "value": 1.04,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(uniform side walls) * **Material:** ABS (1.04 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "16.67 g",
+    "value": 16.67,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Material:** ABS (1.04 g/cm³) * **Total Mass:** 16.67 g (well under",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 g",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "g/cm³) * **Total Mass:** 16.67 g (well under the 25 g limit; Base:",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.24 g",
+    "value": 12.24,
+    "decimals": 2,
+    "unit": "g",
+    "context": "16.67 g (well under the 25 g limit; Base: 12.24 g, Lid: 4.43",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.43 g",
+    "value": 4.43,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(well under the 25 g limit; Base: 12.24 g, Lid: 4.43 g) * **Screw",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.6 mm",
+    "value": 1.6,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "None (as requested) * **Lid:** Includes a 1.6 mm thick lid",
+    "found": "tool_result"
+   },
+   {
+    "text": "2 mm",
+    "value": 2.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Includes a 1.6 mm thick lid with a locating lip (2 mm height, 0.2",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.2 mm",
+    "value": 0.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm thick lid with a locating lip (2 mm height, 0.2 mm fit",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/jF02myEPbSaLZvzc8tkK3g",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "enclosure",
+  "name": "Small ABS Box with Lid",
+  "material": "abs",
+  "units": "mm",
+  "params": {
+   "length": 60.0,
+   "width": 40.0,
+   "height": 25.0,
+   "wall": 1.6,
+   "floor": 2.0,
+   "corner_radius": 3.0,
+   "bosses": false,
+   "boss_diameter": 6.5,
+   "screw_hole_diameter": 2.5,
+   "lid": true,
+   "lid_thickness": 1.6,
+   "lid_lip": 2.0,
+   "fit_clearance": 0.2,
+   "vent_slots": 0,
+   "vent_slot_width": 2.0,
+   "cable_hole_diameter": 0.0,
+   "edge_fillet": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "enclosure",
+    "measured": "enclosure",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "abs (ABS)",
+    "measured": "abs (ABS)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 25 g",
+    "measured": "16.67 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise) (sum of the parts of the assembly, each × its quantity)",
+    "value": 16.67028695413944,
+    "limit": 25
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 60 × 40 × 30 mm (largest first)",
+    "measured": "60.00 × 40.00 × 27.60 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     60.0,
+     40.0,
+     27.6
+    ],
+    "limit": [
+     60.0,
+     40.0,
+     30.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 60 × 40 × 10 mm (largest first)",
+    "measured": "60.00 × 40.00 × 27.60 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     60.0,
+     40.0,
+     27.6
+    ],
+    "limit": [
+     60.0,
+     40.0,
+     10.0
+    ]
+   },
+   {
+    "requirement": "params.wall",
+    "wanted": "= 1.6 mm",
+    "measured": "1.6 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 1.6
+   },
+   {
+    "requirement": "params.bosses",
+    "wanted": "= False",
+    "measured": "False",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": false
+   },
+   {
+    "requirement": "params.lid",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   }
+  ]
+ },
+ "outcome": "passed"
+}

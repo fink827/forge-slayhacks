@@ -1,0 +1,444 @@
+{
+ "id": "dev_two_plates",
+ "kind": "far",
+ "request": "Two 100 × 80 mm plates held 40 mm apart by four standoffs, with screws through both plates into the standoffs.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 26076,
+ "seconds": 17.3,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Bottom screw standoff 1': standoff_1 has no material behind lower_plate.corner_1 for the screw to thread into.",
+    "The joint 'Top screw standoff 1': standoff_1 has no material behind upper_plate.corner_1 for the screw to thread into.",
+    "The joint 'Bottom screw standoff 2': standoff_2 has no material behind lower_plate.corner_2 for the screw to thread into.",
+    "The joint 'Top screw standoff 2': standoff_2 has no material behind upper_plate.corner_2 for the screw to thread into.",
+    "The joint 'Bottom screw standoff 3': standoff_3 has no material behind lower_plate.corner_3 for the screw to thread into.",
+    "The joint 'Top screw standoff 3': standoff_3 has no material behind upper_plate.corner_3 for the screw to thread into.",
+    "The joint 'Bottom screw standoff 4': standoff_4 has no material behind lower_plate.corner_4 for the screw to thread into.",
+    "The joint 'Top screw standoff 4': standoff_4 has no material behind upper_plate.corner_4 for the screw to thread into."
+   ],
+   "advice": [
+    "The screw's thread starts at the origin of lower_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+    "The screw's thread starts at the origin of upper_plate.corner_1 and runs against its z, and standoff_1 is not there. Put `at` on the face of standoff_1 that touches the clamped part (for a spacer `standoff_1.top` or `standoff_1.bottom`), so the screw is where standoff_1 is.",
+    "The screw's thread starts at the origin of lower_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is.",
+    "The screw's thread starts at the origin of upper_plate.corner_2 and runs against its z, and standoff_2 is not there. Put `at` on the face of standoff_2 that touches the clamped part (for a spacer `standoff_2.top` or `standoff_2.bottom`), so the screw is where standoff_2 is."
+   ],
+   "parts": 6
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 6
+  }
+ ],
+ "notes": [
+  "Two mounting plates of 100 x 80 mm are connected by four 40 mm high cylindrical standoffs at their corner holes.",
+  "M3 bolts secure both plates into each standoff from top and bottom, referenced correctly from the standoff faces."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 5 mates hold. 4 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 1 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (83 pairs checked). 8 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 8 × ISO 4762 M3×20. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Two plates with standoffs",
+  "units": "mm",
+  "ground": "lower_plate",
+  "parts": [
+   {
+    "id": "lower_plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Lower plate",
+    "material": "petg",
+    "params": {
+     "length": 100.0,
+     "width": 80.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "upper_plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Upper plate",
+    "material": "petg",
+    "params": {
+     "length": 100.0,
+     "width": 80.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "standoff_1",
+    "template": "custom",
+    "hardware": null,
+    "name": "Standoff 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 40.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "standoff_2",
+    "template": "custom",
+    "hardware": null,
+    "name": "Standoff 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 40.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "standoff_3",
+    "template": "custom",
+    "hardware": null,
+    "name": "Standoff 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 40.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "standoff_4",
+    "template": "custom",
+    "hardware": null,
+    "name": "Standoff 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 40.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "standoff_2.height",
+    "to": "standoff_1.height",
+    "why": "all standoffs are the same height"
+   },
+   {
+    "set": "standoff_3.height",
+    "to": "standoff_1.height",
+    "why": "all standoffs are the same height"
+   },
+   {
+    "set": "standoff_4.height",
+    "to": "standoff_1.height",
+    "why": "all standoffs are the same height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "lower_plate.top",
+    "b": "standoff_1.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-44",
+    "dy": "-24",
+    "angle": 0.0,
+    "title": "Standoff 1 on lower plate corner 1"
+   },
+   {
+    "a": "lower_plate.top",
+    "b": "standoff_2.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-44",
+    "dy": "24",
+    "angle": 0.0,
+    "title": "Standoff 2 on lower plate corner 2"
+   },
+   {
+    "a": "lower_plate.top",
+    "b": "standoff_3.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "44",
+    "dy": "-24",
+    "angle": 0.0,
+    "title": "Standoff 3 on lower plate corner 3"
+   },
+   {
+    "a": "lower_plate.top",
+    "b": "standoff_4.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "44",
+    "dy": "24",
+    "angle": 0.0,
+    "title": "Standoff 4 on lower plate corner 4"
+   },
+   {
+    "a": "lower_plate.top",
+    "b": "upper_plate.bottom",
+    "kind": "against",
+    "offset": "standoff_1.height",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Upper plate held above lower plate by standoffs"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "standoff_1.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "lower_plate"
+    ],
+    "into": "standoff_1",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom screw standoff 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_1.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "upper_plate"
+    ],
+    "into": "standoff_1",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top screw standoff 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_2.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "lower_plate"
+    ],
+    "into": "standoff_2",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom screw standoff 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_2.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "upper_plate"
+    ],
+    "into": "standoff_2",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top screw standoff 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_3.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "lower_plate"
+    ],
+    "into": "standoff_3",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom screw standoff 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_3.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "upper_plate"
+    ],
+    "into": "standoff_3",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top screw standoff 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_4.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "lower_plate"
+    ],
+    "into": "standoff_4",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Bottom screw standoff 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "standoff_4.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "upper_plate"
+    ],
+    "into": "standoff_4",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Top screw standoff 4"
+   }
+  ],
+  "duty": null
+ },
+ "rules": "old"
+}

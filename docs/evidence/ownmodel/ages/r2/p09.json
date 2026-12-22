@@ -1,0 +1,19 @@
+{
+ "n": 1,
+ "answer": "name Two plates\nlower: plate petg length=140 width=60 thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=4 corner_holes=no\npost_*6: cylinder petg diameter=10 height=28\nlower.top > post_*.bottom at=upper.length/2-8,upper.width/2-8;0,upper.width/2-8;-(upper.length/2-8),upper.width/2-8;upper.length/2-8,-(upper.width/2-8);0,-(upper.width/2-8);-(upper.length/2-8),-(upper.width/2-8)\nlower.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*",
+ "kind": "spec",
+ "reason": "",
+ "error": "",
+ "built": true,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "sound": true,
+ "stop": true,
+ "grade": {
+  "pass": true,
+  "declined": false,
+  "why": []
+ },
+ "seconds": 43.2
+}

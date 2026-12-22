@@ -1,0 +1,25 @@
+{
+ "brief_id": "d01-bracket-light",
+ "attempt": 1,
+ "label": "qwen2.5-7b-instruct-q4km@local",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 9,
+  "load": {
+   "load_kg": 5,
+   "min_safety_factor": 2
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": null,
+ "outcome": "no_design",
+ "reason": "save_design never returned a saved design in this run"
+}

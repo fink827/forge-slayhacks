@@ -1,0 +1,3307 @@
+{
+ "c01": [
+  {
+   "quote": "Two 100 × 80 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 4,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 28,
+   "asked": "40 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 43,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c02": [
+  {
+   "quote": "two plates",
+   "at": 7,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 mm by 80 mm",
+   "at": 19,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "4 mm thick",
+   "at": 39,
+   "asked": "4 mm",
+   "measured": "4 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "10 mm",
+   "at": 62,
+   "asked": "10 mm",
+   "measured": "40 mm",
+   "status": "not compared",
+   "thing": "4 × Standoff: height",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "40 mm tall between",
+   "at": 78,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what the gap is between can't be told"
+  }
+ ],
+ "c03": [
+  {
+   "quote": "Two 10 cm by 8 cm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "10 cm by 8 cm",
+   "at": 4,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "4 cm apart",
+   "at": 26,
+   "asked": "4 cm (40 mm)",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 41,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c04": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "4 by 3 inches",
+   "at": 11,
+   "asked": "101.6 × 76.2 mm",
+   "measured": "100 × 80 mm",
+   "status": "differs",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "1.5 inches apart",
+   "at": 26,
+   "asked": "1.5 in (38.1 mm)",
+   "measured": "40 mm",
+   "status": "differs",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 52,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c05": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "98 × 82 mm",
+   "at": 17,
+   "asked": "98 × 82 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "41 mm apart",
+   "at": 37,
+   "asked": "41 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 58,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c06": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 by 86 mm",
+   "at": 19,
+   "asked": "100 × 86 mm",
+   "measured": "100 × 80 mm",
+   "status": "differs",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "45 mm apart",
+   "at": 44,
+   "asked": "45 mm",
+   "measured": "40 mm",
+   "status": "not compared",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": "measured another way (middle to middle, or over the outside) it could be this number"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 59,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c07": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 11,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "4 mm thick",
+   "at": 36,
+   "asked": "4 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a limit or a range, not one value"
+  },
+  {
+   "quote": "45 mm",
+   "at": 61,
+   "asked": "45 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the request rules something out here; FORGE does not read that"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 77,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c08": [
+  {
+   "quote": "Two 100 × 80 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 4,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "5 mm thick",
+   "at": 32,
+   "asked": "5 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a limit or a range, not one value"
+  },
+  {
+   "quote": "30 mm",
+   "at": 57,
+   "asked": "30 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the request rules something out here; FORGE does not read that"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 78,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c09": [
+  {
+   "quote": "Two 100 × 80 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 4,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 24,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 39,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "four M3 screws",
+   "at": 72,
+   "asked": "4 × M3",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the request rules something out here; FORGE does not read that"
+  }
+ ],
+ "c10": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 12,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "30",
+   "at": 40,
+   "asked": "30",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what is counted can't be told"
+  },
+  {
+   "quote": "45 mm",
+   "at": 47,
+   "asked": "45 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a range, not one value"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 62,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c11": [
+  {
+   "quote": "Two 80 × 100 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "80 × 100 mm",
+   "at": 4,
+   "asked": "80 × 100 mm",
+   "measured": "80 × 100 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 24,
+   "asked": "40 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 45,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c12": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "80 mm long",
+   "at": 11,
+   "asked": "80 mm",
+   "measured": "100 mm",
+   "status": "not compared",
+   "thing": "Lower plate, Upper plate: length",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "100 mm wide",
+   "at": 26,
+   "asked": "100 mm",
+   "measured": "80 mm",
+   "status": "not compared",
+   "thing": "Lower plate, Upper plate: width",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 39,
+   "asked": "40 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 52,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c13": [
+  {
+   "quote": "Two 100 × 80 plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80",
+   "at": 4,
+   "asked": "100 × 80 mm (no unit given; read as mm)",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "5 mm thick",
+   "at": 26,
+   "asked": "5 mm",
+   "measured": "4 mm",
+   "status": "differs",
+   "thing": "Lower plate, Upper plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 48,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "40 mm tall",
+   "at": 64,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c14": [
+  {
+   "quote": "Two 100 × 80 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 4,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 26,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "40 mm high",
+   "at": 42,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c15": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 11,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 24,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "40 mm tall",
+   "at": 39,
+   "asked": "40 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "4 × Standoff: height",
+   "why": ""
+  },
+  {
+   "quote": "M3 × 10 screws",
+   "at": 62,
+   "asked": "M3 × 10",
+   "measured": "ISO 4762 M3×20",
+   "status": "differs",
+   "thing": "Screws of this size",
+   "why": ""
+  }
+ ],
+ "c16": [
+  {
+   "quote": "two 100 × 80 mm plates",
+   "at": 11,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 15,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 35,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 50,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "75 mm wide",
+   "at": 82,
+   "asked": "75 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “phone”"
+  }
+ ],
+ "c17": [
+  {
+   "quote": "Two 100 × 80 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 80 mm",
+   "at": 4,
+   "asked": "100 × 80 mm",
+   "measured": "100 × 80 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 24,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 39,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "M3 screws",
+   "at": 62,
+   "asked": "M3",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the request rules something out here; FORGE does not read that"
+  }
+ ],
+ "c18": [
+  {
+   "quote": "Two 120 × 90 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "120 × 90 mm",
+   "at": 4,
+   "asked": "120 × 90 mm",
+   "measured": "120 × 90 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "5 mm thick",
+   "at": 24,
+   "asked": "5 mm",
+   "measured": "5 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "four 8 mm standoffs",
+   "at": 41,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "8 mm",
+   "at": 46,
+   "asked": "8 mm",
+   "measured": "30 mm",
+   "status": "not compared",
+   "thing": "4 × Standoff: height",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "104 mm apart",
+   "at": 61,
+   "asked": "104 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "more than one kind of part could be meant"
+  },
+  {
+   "quote": "74 mm across",
+   "at": 95,
+   "asked": "74 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c19": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "120 × 90 mm",
+   "at": 11,
+   "asked": "120 × 90 mm",
+   "measured": "120 × 90 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 28,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "104 mm between",
+   "at": 67,
+   "asked": "104 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "for round parts this could be the gap or the distance between centres"
+  }
+ ],
+ "c20": [
+  {
+   "quote": "Two 120.0 × 90.0 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "120.0 × 90.0 mm",
+   "at": 4,
+   "asked": "120 × 90 mm",
+   "measured": "120 × 90 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "5.0 mm thick",
+   "at": 28,
+   "asked": "5 mm",
+   "measured": "5 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "30.8 mm apart",
+   "at": 42,
+   "asked": "30.8 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 60,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c21": [
+  {
+   "quote": "Two 120 × 90 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "120 × 90 mm",
+   "at": 4,
+   "asked": "120 × 90 mm",
+   "measured": "120 × 90 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "30.4 mm apart",
+   "at": 24,
+   "asked": "30.4 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 42,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c22": [
+  {
+   "quote": "Two plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 mm long",
+   "at": 12,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: length",
+   "why": ""
+  },
+  {
+   "quote": "40 mm wide",
+   "at": 28,
+   "asked": "40 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: width",
+   "why": ""
+  },
+  {
+   "quote": "40 mm apart",
+   "at": 45,
+   "asked": "40 mm",
+   "measured": "47 mm",
+   "status": "differs",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four standoffs",
+   "at": 60,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  }
+ ],
+ "c23": [
+  {
+   "quote": "Two 100 × 40 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 40 mm",
+   "at": 4,
+   "asked": "100 × 40 mm",
+   "measured": "100 × 40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "47 mm apart",
+   "at": 23,
+   "asked": "47 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "four standoffs",
+   "at": 38,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "8 mm",
+   "at": 59,
+   "asked": "8 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “hole”"
+  },
+  {
+   "quote": "90 mm apart",
+   "at": 86,
+   "asked": "90 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "more than one kind of part could be meant"
+  }
+ ],
+ "c24": [
+  {
+   "quote": "Two 100 × 40 mm plates",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate",
+   "why": ""
+  },
+  {
+   "quote": "100 × 40 mm",
+   "at": 4,
+   "asked": "100 × 40 mm",
+   "measured": "100 × 40 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: size",
+   "why": ""
+  },
+  {
+   "quote": "47 mm apart",
+   "at": 23,
+   "asked": "47 mm",
+   "measured": "47 mm",
+   "status": "matches",
+   "thing": "Lower plate, Upper plate: clear gap between them",
+   "why": ""
+  },
+  {
+   "quote": "four 8 mm standoffs",
+   "at": 36,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Standoff",
+   "why": ""
+  },
+  {
+   "quote": "8 mm",
+   "at": 41,
+   "asked": "8 mm",
+   "measured": "47 mm",
+   "status": "not compared",
+   "thing": "4 × Standoff: height",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "5 mm",
+   "at": 57,
+   "asked": "5 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “hole”"
+  },
+  {
+   "quote": "84 mm between",
+   "at": 87,
+   "asked": "84 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  }
+ ],
+ "c25": [
+  {
+   "quote": "NEMA 17 motor",
+   "at": 17,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "60 mm long",
+   "at": 38,
+   "asked": "60 mm",
+   "measured": "60 mm",
+   "status": "matches",
+   "thing": "Motor: body length",
+   "why": ""
+  },
+  {
+   "quote": "120 × 80 mm",
+   "at": 83,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "80 mm",
+   "at": 115,
+   "asked": "80 mm",
+   "measured": "80 mm",
+   "status": "matches",
+   "thing": "Wheel: diameter",
+   "why": ""
+  }
+ ],
+ "c26": [
+  {
+   "quote": "NEMA 17 motor",
+   "at": 2,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "120 × 80 mm",
+   "at": 37,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "80 mm wide",
+   "at": 68,
+   "asked": "80 mm",
+   "measured": "15 mm",
+   "status": "not compared",
+   "thing": "Wheel: width",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  }
+ ],
+ "c27": [
+  {
+   "quote": "120 × 80 mm",
+   "at": 2,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "4 mm thick",
+   "at": 26,
+   "asked": "4 mm",
+   "measured": "4 mm",
+   "status": "matches",
+   "thing": "Motor bracket: thickness",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17 motor",
+   "at": 48,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "100 mm",
+   "at": 68,
+   "asked": "100 mm",
+   "measured": "80 mm",
+   "status": "differs",
+   "thing": "Wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "5 mm",
+   "at": 88,
+   "asked": "5 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “shaft”"
+  }
+ ],
+ "c28": [
+  {
+   "quote": "NEMA 17 motor",
+   "at": 2,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "42 mm",
+   "at": 17,
+   "asked": "42 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “square”"
+  },
+  {
+   "quote": "46 mm wide",
+   "at": 44,
+   "asked": "46 mm",
+   "measured": "46.3 mm",
+   "status": "matches",
+   "thing": "Motor bracket: width",
+   "why": ""
+  },
+  {
+   "quote": "90 × 70 mm",
+   "at": 61,
+   "asked": "90 × 70 mm",
+   "measured": "90 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "60 mm",
+   "at": 84,
+   "asked": "60 mm",
+   "measured": "60 mm",
+   "status": "matches",
+   "thing": "Wheel: diameter",
+   "why": ""
+  }
+ ],
+ "c29": [
+  {
+   "quote": "NEMA 17 motor",
+   "at": 2,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "38 mm",
+   "at": 23,
+   "asked": "38 mm",
+   "measured": "40 mm",
+   "status": "differs",
+   "thing": "Motor: body length",
+   "why": ""
+  },
+  {
+   "quote": "24 mm",
+   "at": 40,
+   "asked": "24 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “shaft”"
+  },
+  {
+   "quote": "90 × 70 mm",
+   "at": 57,
+   "asked": "90 × 70 mm",
+   "measured": "90 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "60 mm",
+   "at": 81,
+   "asked": "60 mm",
+   "measured": "60 mm",
+   "status": "matches",
+   "thing": "Wheel: diameter",
+   "why": ""
+  }
+ ],
+ "c30": [
+  {
+   "quote": "8 mm",
+   "at": 3,
+   "asked": "8 mm",
+   "measured": "8 mm",
+   "status": "matches",
+   "thing": "Shaft: diameter",
+   "why": ""
+  },
+  {
+   "quote": "120 mm long",
+   "at": 15,
+   "asked": "120 mm",
+   "measured": "120 mm",
+   "status": "matches",
+   "thing": "Shaft: length",
+   "why": ""
+  },
+  {
+   "quote": "two 608 ball bearings",
+   "at": 39,
+   "asked": "2 × ball bearing 608",
+   "measured": "2 × Ball bearing 608",
+   "status": "matches",
+   "thing": "Bearings",
+   "why": ""
+  },
+  {
+   "quote": "one base plate",
+   "at": 128,
+   "asked": "1",
+   "measured": "1",
+   "status": "matches",
+   "thing": "Base Plate",
+   "why": ""
+  }
+ ],
+ "c31": [
+  {
+   "quote": "120 mm",
+   "at": 2,
+   "asked": "120 mm",
+   "measured": "8 mm",
+   "status": "not compared",
+   "thing": "Shaft: diameter",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "two 608 bearings",
+   "at": 18,
+   "asked": "2 × ball bearing 608",
+   "measured": "2 × Ball bearing 608",
+   "status": "matches",
+   "thing": "Bearings",
+   "why": ""
+  },
+  {
+   "quote": "8 mm",
+   "at": 36,
+   "asked": "8 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a bought part's own size; FORGE compares the type, not this"
+  },
+  {
+   "quote": "22 mm",
+   "at": 51,
+   "asked": "22 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a size FORGE does not look up (inside sizes, holes, spacings)"
+  },
+  {
+   "quote": "150 × 80 mm",
+   "at": 78,
+   "asked": "150 × 80 mm",
+   "measured": "150 × 80 mm",
+   "status": "matches",
+   "thing": "Base Plate: size",
+   "why": ""
+  }
+ ],
+ "c32": [
+  {
+   "quote": "120 mm",
+   "at": 2,
+   "asked": "120 mm",
+   "measured": "8 mm",
+   "status": "not compared",
+   "thing": "Shaft: diameter",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "two 608 bearings",
+   "at": 18,
+   "asked": "2 × ball bearing 608",
+   "measured": "2 × Ball bearing 608",
+   "status": "matches",
+   "thing": "Bearings",
+   "why": ""
+  },
+  {
+   "quote": "22 mm",
+   "at": 42,
+   "asked": "22 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "8 mm",
+   "at": 70,
+   "asked": "8 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a size FORGE does not look up (inside sizes, holes, spacings)"
+  }
+ ],
+ "c33": [
+  {
+   "quote": "Two 608 bearings",
+   "at": 0,
+   "asked": "2 × ball bearing 608",
+   "measured": "2 × Ball bearing 608",
+   "status": "matches",
+   "thing": "Bearings",
+   "why": ""
+  },
+  {
+   "quote": "120 mm",
+   "at": 22,
+   "asked": "120 mm",
+   "measured": "8 mm",
+   "status": "not compared",
+   "thing": "Shaft: diameter",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "118 mm clear gap between",
+   "at": 42,
+   "asked": "118 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "for round parts this could be the gap or the distance between centres"
+  }
+ ],
+ "c34": [
+  {
+   "quote": "Two 608 bearings",
+   "at": 0,
+   "asked": "2 × ball bearing 608",
+   "measured": "2 × Ball bearing 608",
+   "status": "matches",
+   "thing": "Bearings",
+   "why": ""
+  },
+  {
+   "quote": "120 mm",
+   "at": 22,
+   "asked": "120 mm",
+   "measured": "8 mm",
+   "status": "not compared",
+   "thing": "Shaft: diameter",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "118 mm apart",
+   "at": 36,
+   "asked": "118 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "150 × 80",
+   "at": 72,
+   "asked": "150 × 80 mm (no unit given; read as mm)",
+   "measured": "150 × 80 mm",
+   "status": "matches",
+   "thing": "Base Plate: size",
+   "why": ""
+  }
+ ],
+ "c35": [
+  {
+   "quote": "100 mm",
+   "at": 2,
+   "asked": "100 mm",
+   "measured": "8 mm",
+   "status": "differs",
+   "thing": "Shaft: diameter",
+   "why": ""
+  },
+  {
+   "quote": "two 625 bearings",
+   "at": 26,
+   "asked": "2 × ball bearing 625",
+   "measured": "2 × Ball bearing 608",
+   "status": "differs",
+   "thing": "Bearings",
+   "why": ""
+  },
+  {
+   "quote": "8 mm thick",
+   "at": 74,
+   "asked": "8 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "150 × 80",
+   "at": 86,
+   "asked": "150 × 80 mm (no unit given; read as mm)",
+   "measured": "150 × 80 mm",
+   "status": "matches",
+   "thing": "Base Plate: size",
+   "why": ""
+  }
+ ],
+ "c36": [
+  {
+   "quote": "4 : 1",
+   "at": 2,
+   "asked": "4 : 1",
+   "measured": "4 : 1 (72 and 18 teeth)",
+   "status": "matches",
+   "thing": "Gear ratio",
+   "why": ""
+  },
+  {
+   "quote": "StepperOnline NEMA 17 motor",
+   "at": 34,
+   "asked": "1 × StepperOnline 17HS19-2004S1 motor",
+   "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "100 N·cm",
+   "at": 76,
+   "asked": "100 N·cm",
+   "measured": "100 N·cm",
+   "status": "matches",
+   "thing": "Output torque the checks used",
+   "why": ""
+  }
+ ],
+ "c37": [
+  {
+   "quote": "3:1",
+   "at": 2,
+   "asked": "3 : 1",
+   "measured": "4 : 1 (72 and 18 teeth)",
+   "status": "differs",
+   "thing": "Gear ratio",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17 motor",
+   "at": 32,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "1 N·m",
+   "at": 66,
+   "asked": "1 N·m",
+   "measured": "1 N·m",
+   "status": "matches",
+   "thing": "Output torque the checks used",
+   "why": ""
+  }
+ ],
+ "c38": [
+  {
+   "quote": "18-tooth",
+   "at": 3,
+   "asked": "18 teeth",
+   "measured": "18",
+   "status": "matches",
+   "thing": "Pinion: teeth",
+   "why": ""
+  },
+  {
+   "quote": "72-tooth",
+   "at": 29,
+   "asked": "72 teeth",
+   "measured": "72",
+   "status": "matches",
+   "thing": "Output gear: teeth",
+   "why": ""
+  },
+  {
+   "quote": "module 1.5",
+   "at": 44,
+   "asked": "module 1.5",
+   "measured": "1.5",
+   "status": "matches",
+   "thing": "Gears: module",
+   "why": ""
+  },
+  {
+   "quote": "67.5 mm",
+   "at": 72,
+   "asked": "67.5 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance whose two ends aren't named"
+  },
+  {
+   "quote": "two plates",
+   "at": 89,
+   "asked": "2",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a limit or a range, not one value"
+  },
+  {
+   "quote": "20 mm apart",
+   "at": 100,
+   "asked": "20 mm",
+   "measured": "20 mm",
+   "status": "matches",
+   "thing": "Back plate, Front plate: clear gap between them",
+   "why": ""
+  }
+ ],
+ "c39": [
+  {
+   "quote": "20-tooth",
+   "at": 2,
+   "asked": "20 teeth",
+   "measured": "18",
+   "status": "differs",
+   "thing": "Pinion: teeth",
+   "why": ""
+  },
+  {
+   "quote": "72-tooth",
+   "at": 28,
+   "asked": "72 teeth",
+   "measured": "72",
+   "status": "matches",
+   "thing": "Output gear: teeth",
+   "why": ""
+  },
+  {
+   "quote": "module 2",
+   "at": 43,
+   "asked": "module 2",
+   "measured": "1.5",
+   "status": "differs",
+   "thing": "Gears: module",
+   "why": ""
+  },
+  {
+   "quote": "70 mm apart",
+   "at": 61,
+   "asked": "70 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  }
+ ],
+ "c40": [
+  {
+   "quote": "30 mm",
+   "at": 23,
+   "asked": "30 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "which size of the pinion is meant isn't said"
+  },
+  {
+   "quote": "111 mm",
+   "at": 42,
+   "asked": "111 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "which size of the gear is meant isn't said"
+  },
+  {
+   "quote": "4:1",
+   "at": 62,
+   "asked": "4 : 1",
+   "measured": "4 : 1 (72 and 18 teeth)",
+   "status": "matches",
+   "thing": "Gear ratio",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17 motor",
+   "at": 79,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  }
+ ],
+ "c41": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "200 mm long",
+   "at": 23,
+   "asked": "200 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "140 mm wide",
+   "at": 39,
+   "asked": "140 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "100 mm",
+   "at": 56,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "two StepperOnline NEMA 17 motors",
+   "at": 71,
+   "asked": "2 × StepperOnline 17HS19-2004S1 motor",
+   "measured": "2 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "1.5 kg",
+   "at": 114,
+   "asked": "1.5 kg",
+   "measured": "1.5 kg",
+   "status": "matches",
+   "thing": "Load the checks used",
+   "why": ""
+  },
+  {
+   "quote": "6 degree",
+   "at": 126,
+   "asked": "6°",
+   "measured": "6°",
+   "status": "matches",
+   "thing": "Slope the checks used",
+   "why": ""
+  }
+ ],
+ "c42": [
+  {
+   "quote": "200 mm long",
+   "at": 27,
+   "asked": "200 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "180 mm wide",
+   "at": 43,
+   "asked": "180 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "100 mm",
+   "at": 90,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "1.5 kg",
+   "at": 114,
+   "asked": "1.5 kg",
+   "measured": "1.5 kg",
+   "status": "matches",
+   "thing": "Load the checks used",
+   "why": ""
+  }
+ ],
+ "c43": [
+  {
+   "quote": "200 mm long",
+   "at": 13,
+   "asked": "200 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "140 mm wide",
+   "at": 29,
+   "asked": "140 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "100 mm",
+   "at": 46,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "3 kg",
+   "at": 70,
+   "asked": "3 kg",
+   "measured": "1.5 kg",
+   "status": "differs",
+   "thing": "Load the checks used",
+   "why": ""
+  },
+  {
+   "quote": "10 degree",
+   "at": 80,
+   "asked": "10°",
+   "measured": "6°",
+   "status": "differs",
+   "thing": "Slope the checks used",
+   "why": ""
+  }
+ ],
+ "c44": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "200 × 140 mm",
+   "at": 19,
+   "asked": "200 × 140 mm",
+   "measured": "200 × 140 mm",
+   "status": "matches",
+   "thing": "Deck: size",
+   "why": ""
+  },
+  {
+   "quote": "100 mm",
+   "at": 38,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "1500 g",
+   "at": 62,
+   "asked": "1500 g",
+   "measured": "1500 g",
+   "status": "matches",
+   "thing": "Load the checks used",
+   "why": ""
+  },
+  {
+   "quote": "6°",
+   "at": 74,
+   "asked": "6°",
+   "measured": "6°",
+   "status": "matches",
+   "thing": "Slope the checks used",
+   "why": ""
+  }
+ ],
+ "c45": [
+  {
+   "quote": "Two-wheel",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "100 mm",
+   "at": 20,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "15 mm wide",
+   "at": 35,
+   "asked": "15 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "150 mm between",
+   "at": 52,
+   "asked": "150 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "for round parts this could be the gap or the distance between centres"
+  },
+  {
+   "quote": "6 mm",
+   "at": 84,
+   "asked": "6 mm",
+   "measured": "6 mm",
+   "status": "matches",
+   "thing": "Deck: thickness",
+   "why": ""
+  }
+ ],
+ "c46": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "100 mm",
+   "at": 23,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "150 mm",
+   "at": 58,
+   "asked": "150 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “track”"
+  }
+ ],
+ "c47": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "200 mm long",
+   "at": 25,
+   "asked": "200 mm",
+   "measured": "200 mm",
+   "status": "matches",
+   "thing": "Deck: length",
+   "why": ""
+  }
+ ],
+ "c48": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "200 mm long",
+   "at": 25,
+   "asked": "200 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "140 mm wide",
+   "at": 38,
+   "asked": "140 mm",
+   "measured": "140 mm",
+   "status": "matches",
+   "thing": "Deck: width",
+   "why": ""
+  }
+ ],
+ "c49": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "100-mm",
+   "at": 23,
+   "asked": "100",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “mm”"
+  },
+  {
+   "quote": "200-mm",
+   "at": 43,
+   "asked": "200",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “mm”"
+  },
+  {
+   "quote": "6-mm",
+   "at": 61,
+   "asked": "6",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “mm”"
+  }
+ ],
+ "c50": [
+  {
+   "quote": "two-wheel",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel",
+   "why": ""
+  },
+  {
+   "quote": "200 mm long",
+   "at": 18,
+   "asked": "200 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "it could be the whole machine or its main part"
+  },
+  {
+   "quote": "100 mm",
+   "at": 31,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Left wheel, Right wheel: diameter",
+   "why": ""
+  },
+  {
+   "quote": "12 V battery",
+   "at": 59,
+   "asked": "12",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what is counted can't be told"
+  },
+  {
+   "quote": "250 mm",
+   "at": 96,
+   "asked": "250 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “door”"
+  }
+ ],
+ "c51": [
+  {
+   "quote": "two-finger",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Finger A, Finger B",
+   "why": ""
+  },
+  {
+   "quote": "100 mm long",
+   "at": 26,
+   "asked": "100 mm",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Finger A, Finger B: length",
+   "why": ""
+  },
+  {
+   "quote": "one StepperOnline NEMA 17",
+   "at": 57,
+   "asked": "1 × StepperOnline 17HS19-2004S1 motor",
+   "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "50 mm",
+   "at": 113,
+   "asked": "50 mm",
+   "measured": "50 mm",
+   "status": "matches",
+   "thing": "Width of the object to grip",
+   "why": ""
+  },
+  {
+   "quote": "150 g",
+   "at": 135,
+   "asked": "150 g",
+   "measured": "150 g",
+   "status": "matches",
+   "thing": "Mass of the object to grip",
+   "why": ""
+  }
+ ],
+ "c52": [
+  {
+   "quote": "Two-finger",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Finger A, Finger B",
+   "why": ""
+  },
+  {
+   "quote": "80 mm",
+   "at": 24,
+   "asked": "80 mm",
+   "measured": "100 mm",
+   "status": "differs",
+   "thing": "Finger A, Finger B: length",
+   "why": ""
+  },
+  {
+   "quote": "12 mm wide",
+   "at": 44,
+   "asked": "12 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "6 mm thick",
+   "at": 59,
+   "asked": "6 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "70 mm",
+   "at": 77,
+   "asked": "70 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “part”"
+  }
+ ],
+ "c53": [
+  {
+   "quote": "10 cm",
+   "at": 15,
+   "asked": "10 cm (100 mm)",
+   "measured": "100 mm",
+   "status": "matches",
+   "thing": "Finger A, Finger B: length",
+   "why": ""
+  },
+  {
+   "quote": "50 mm",
+   "at": 35,
+   "asked": "50 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "0.15 kg",
+   "at": 42,
+   "asked": "0.15 kg",
+   "measured": "0.15 kg",
+   "status": "matches",
+   "thing": "Mass of the object to grip",
+   "why": ""
+  },
+  {
+   "quote": "30 degrees",
+   "at": 74,
+   "asked": "30°",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "FORGE compares an angle only when it is the slope to climb"
+  }
+ ],
+ "c54": [
+  {
+   "quote": "two-finger",
+   "at": 2,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "Finger A, Finger B",
+   "why": ""
+  },
+  {
+   "quote": "two",
+   "at": 26,
+   "asked": "2",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what is counted can't be told"
+  },
+  {
+   "quote": "31-tooth",
+   "at": 30,
+   "asked": "31 teeth",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "which gear is meant can't be told"
+  },
+  {
+   "quote": "module 2",
+   "at": 48,
+   "asked": "module 2",
+   "measured": "1.5",
+   "status": "differs",
+   "thing": "Gears: module",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17",
+   "at": 70,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  }
+ ],
+ "c55": [
+  {
+   "quote": "NEMA 17 motor",
+   "at": 2,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "100 × 100 mm",
+   "at": 24,
+   "asked": "100 × 100 mm",
+   "measured": "100 × 100 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "90 mm long",
+   "at": 108,
+   "asked": "90 mm",
+   "measured": "90 mm",
+   "status": "matches",
+   "thing": "Arm: length",
+   "why": ""
+  }
+ ],
+ "c56": [
+  {
+   "quote": "NEMA 17",
+   "at": 2,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "100 mm",
+   "at": 18,
+   "asked": "100 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "which size of the plate is meant isn't said"
+  },
+  {
+   "quote": "6 mm thick",
+   "at": 39,
+   "asked": "6 mm",
+   "measured": "6 mm",
+   "status": "matches",
+   "thing": "Plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "90 mm long",
+   "at": 76,
+   "asked": "90 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “shaft”"
+  },
+  {
+   "quote": "15 mm wide",
+   "at": 88,
+   "asked": "15 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "10 mm thick",
+   "at": 103,
+   "asked": "10 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c57": [
+  {
+   "quote": "100 × 100 mm",
+   "at": 16,
+   "asked": "100 × 100 mm",
+   "measured": "100 × 100 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "90 mm",
+   "at": 73,
+   "asked": "90 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c58": [
+  {
+   "quote": "60 mm",
+   "at": 2,
+   "asked": "60 mm",
+   "measured": "60 mm",
+   "status": "matches",
+   "thing": "Disc: diameter",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17 motor",
+   "at": 31,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "80 × 80 mm",
+   "at": 54,
+   "asked": "80 × 80 mm",
+   "measured": "80 × 80 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  }
+ ],
+ "c59": [
+  {
+   "quote": "Ø20 mm",
+   "at": 2,
+   "asked": "20 mm",
+   "measured": "60 mm",
+   "status": "not compared",
+   "thing": "Disc: diameter",
+   "why": "another size of the same part is this number, so which one is meant is not certain"
+  },
+  {
+   "quote": "6 mm thick",
+   "at": 15,
+   "asked": "6 mm",
+   "measured": "6 mm",
+   "status": "matches",
+   "thing": "Disc: thickness",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17 motor",
+   "at": 32,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  },
+  {
+   "quote": "80 mm",
+   "at": 55,
+   "asked": "80 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "which size of the plate is meant isn't said"
+  }
+ ],
+ "c60": [
+  {
+   "quote": "three quarters",
+   "at": 7,
+   "asked": "3",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “quarter”"
+  },
+  {
+   "quote": "80 mm",
+   "at": 37,
+   "asked": "80 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "which size of the plate is meant isn't said"
+  },
+  {
+   "quote": "50 g",
+   "at": 81,
+   "asked": "50 g",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the checks of this machine use no load like this"
+  },
+  {
+   "quote": "NEMA 17 motor",
+   "at": 92,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  }
+ ],
+ "c61": [
+  {
+   "quote": "Ø60",
+   "at": 2,
+   "asked": "60 mm (no unit given; read as mm)",
+   "measured": "60 mm",
+   "status": "matches",
+   "thing": "Disc: diameter",
+   "why": ""
+  },
+  {
+   "quote": "6 mm thick",
+   "at": 12,
+   "asked": "6 mm",
+   "measured": "6 mm",
+   "status": "matches",
+   "thing": "Disc: thickness",
+   "why": ""
+  },
+  {
+   "quote": "4 mm",
+   "at": 33,
+   "asked": "4 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a position, not a size"
+  },
+  {
+   "quote": "80 × 80",
+   "at": 47,
+   "asked": "80 × 80 mm (no unit given; read as mm)",
+   "measured": "80 × 80 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "NEMA 17",
+   "at": 66,
+   "asked": "1 × NEMA 17 motor",
+   "measured": "1 × NEMA 17 stepper motor",
+   "status": "matches",
+   "thing": "Motors",
+   "why": ""
+  }
+ ],
+ "c62": [
+  {
+   "quote": "150 × 100 mm",
+   "at": 2,
+   "asked": "150 × 100 mm",
+   "measured": "150 × 100 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "6 mm thick",
+   "at": 22,
+   "asked": "6 mm",
+   "measured": "6 mm",
+   "status": "matches",
+   "thing": "Plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "four blocks",
+   "at": 46,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Block",
+   "why": ""
+  },
+  {
+   "quote": "20 × 20 mm",
+   "at": 59,
+   "asked": "20 × 20 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "25 mm tall",
+   "at": 74,
+   "asked": "25 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c63": [
+  {
+   "quote": "150 × 100",
+   "at": 2,
+   "asked": "150 × 100 mm (no unit given; read as mm)",
+   "measured": "150 × 100 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four blocks",
+   "at": 21,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Block",
+   "why": ""
+  },
+  {
+   "quote": "15 mm",
+   "at": 34,
+   "asked": "15 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “square”"
+  },
+  {
+   "quote": "25 mm tall",
+   "at": 51,
+   "asked": "25 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c64": [
+  {
+   "quote": "four blocks",
+   "at": 11,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Block",
+   "why": ""
+  },
+  {
+   "quote": "110 mm apart",
+   "at": 24,
+   "asked": "110 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the parts don't face each other across one gap"
+  },
+  {
+   "quote": "60 mm apart",
+   "at": 58,
+   "asked": "60 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the parts don't face each other across one gap"
+  }
+ ],
+ "c65": [
+  {
+   "quote": "four blocks",
+   "at": 11,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Block",
+   "why": ""
+  },
+  {
+   "quote": "110 mm between",
+   "at": 46,
+   "asked": "110 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what the gap is between can't be told"
+  }
+ ],
+ "c66": [
+  {
+   "quote": "150 × 100 mm",
+   "at": 2,
+   "asked": "150 × 100 mm",
+   "measured": "150 × 100 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four blocks",
+   "at": 24,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Block",
+   "why": ""
+  },
+  {
+   "quote": "25 mm",
+   "at": 52,
+   "asked": "25 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a position, not a size"
+  },
+  {
+   "quote": "31 mm high",
+   "at": 83,
+   "asked": "31 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c67": [
+  {
+   "quote": "150 × 100",
+   "at": 2,
+   "asked": "150 × 100 mm (no unit given; read as mm)",
+   "measured": "150 × 100 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four blocks",
+   "at": 21,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Block",
+   "why": ""
+  },
+  {
+   "quote": "M4 screws",
+   "at": 46,
+   "asked": "M4",
+   "measured": "4 × M4",
+   "status": "matches",
+   "thing": "Screws in the machine",
+   "why": ""
+  },
+  {
+   "quote": "M3",
+   "at": 60,
+   "asked": "M3",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "the request rules something out here; FORGE does not read that"
+  }
+ ],
+ "c68": [
+  {
+   "quote": "Two L-brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "30 mm wide",
+   "at": 16,
+   "asked": "30 mm",
+   "measured": "30 mm",
+   "status": "matches",
+   "thing": "2 × Bracket: width",
+   "why": ""
+  },
+  {
+   "quote": "40 mm long",
+   "at": 31,
+   "asked": "40 mm",
+   "measured": "40 mm",
+   "status": "matches",
+   "thing": "2 × Bracket: length",
+   "why": ""
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 56,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  }
+ ],
+ "c69": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "50 mm tall",
+   "at": 13,
+   "asked": "50 mm",
+   "measured": "50 mm and 70 mm",
+   "status": "not compared",
+   "thing": "2 × Bracket: height",
+   "why": "1 of the 2 parts it could be has this size"
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 29,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  }
+ ],
+ "c70": [
+  {
+   "quote": "50 mm tall",
+   "at": 2,
+   "asked": "50 mm",
+   "measured": "50 mm",
+   "status": "matches",
+   "thing": "2 × Bracket: height (1 of 2)",
+   "why": ""
+  },
+  {
+   "quote": "70 mm tall",
+   "at": 27,
+   "asked": "70 mm",
+   "measured": "70 mm",
+   "status": "matches",
+   "thing": "2 × Bracket: height (1 of 2)",
+   "why": ""
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 51,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  }
+ ],
+ "c71": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "two 3.4 mm holes",
+   "at": 24,
+   "asked": "2",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a number for each of several parts"
+  },
+  {
+   "quote": "3.4 mm",
+   "at": 28,
+   "asked": "3.4 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “hole”"
+  },
+  {
+   "quote": "18 mm apart",
+   "at": 54,
+   "asked": "18 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 72,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  }
+ ],
+ "c72": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "4 mm",
+   "at": 18,
+   "asked": "4 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “hole”"
+  },
+  {
+   "quote": "25 mm apart",
+   "at": 42,
+   "asked": "25 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 60,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  }
+ ],
+ "c73": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 18,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "80 mm apart",
+   "at": 36,
+   "asked": "80 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  },
+  {
+   "quote": "40 mm gap between",
+   "at": 72,
+   "asked": "40 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a distance between centres or holes"
+  }
+ ],
+ "c74": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 18,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "80 mm gap between",
+   "at": 43,
+   "asked": "80 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what the gap is between can't be told"
+  }
+ ],
+ "c75": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "140 × 70 mm",
+   "at": 18,
+   "asked": "140 × 70 mm",
+   "measured": "140 × 70 mm",
+   "status": "matches",
+   "thing": "Base: size",
+   "why": ""
+  },
+  {
+   "quote": "four M3 × 10 screws",
+   "at": 49,
+   "asked": "4 × M3 × 10",
+   "measured": "4 × M3",
+   "status": "matches",
+   "thing": "Screws in the machine",
+   "why": ""
+  }
+ ],
+ "c76": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "70 mm wide",
+   "at": 52,
+   "asked": "70 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c77": [
+  {
+   "quote": "Two brackets",
+   "at": 0,
+   "asked": "2",
+   "measured": "2",
+   "status": "matches",
+   "thing": "2 × Bracket",
+   "why": ""
+  },
+  {
+   "quote": "three times",
+   "at": 23,
+   "asked": "3",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “time”"
+  },
+  {
+   "quote": "70 mm wide",
+   "at": 52,
+   "asked": "70 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c78": [
+  {
+   "quote": "120-mm",
+   "at": 2,
+   "asked": "120",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “mm”"
+  },
+  {
+   "quote": "80 mm wide",
+   "at": 16,
+   "asked": "80 mm",
+   "measured": "80 mm",
+   "status": "matches",
+   "thing": "Plate: width",
+   "why": ""
+  },
+  {
+   "quote": "4 mm thick",
+   "at": 31,
+   "asked": "4 mm",
+   "measured": "4 mm",
+   "status": "matches",
+   "thing": "Plate: thickness",
+   "why": ""
+  },
+  {
+   "quote": "four round feet",
+   "at": 46,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Foot",
+   "why": ""
+  },
+  {
+   "quote": "12 mm across",
+   "at": 62,
+   "asked": "12 mm",
+   "measured": "12 mm",
+   "status": "matches",
+   "thing": "4 × Foot: diameter",
+   "why": ""
+  },
+  {
+   "quote": "8 mm tall",
+   "at": 79,
+   "asked": "8 mm",
+   "measured": "8 mm",
+   "status": "matches",
+   "thing": "4 × Foot: height",
+   "why": ""
+  }
+ ],
+ "c79": [
+  {
+   "quote": "120 × 80 mm",
+   "at": 2,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four feet",
+   "at": 23,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Foot",
+   "why": ""
+  },
+  {
+   "quote": "15 mm in diameter",
+   "at": 34,
+   "asked": "15 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  },
+  {
+   "quote": "10 mm high",
+   "at": 56,
+   "asked": "10 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c80": [
+  {
+   "quote": "120 × 80 mm",
+   "at": 2,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four feet",
+   "at": 23,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Foot",
+   "why": ""
+  },
+  {
+   "quote": "6 mm",
+   "at": 40,
+   "asked": "6 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a position, not a size"
+  },
+  {
+   "quote": "96 mm by 56 mm",
+   "at": 62,
+   "asked": "96 × 56 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c81": [
+  {
+   "quote": "120 × 80 mm",
+   "at": 2,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four feet",
+   "at": 23,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Foot",
+   "why": ""
+  },
+  {
+   "quote": "12 mm",
+   "at": 49,
+   "asked": "12 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "a position, not a size"
+  },
+  {
+   "quote": "4 mm thick",
+   "at": 70,
+   "asked": "4 mm",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "what this size belongs to can't be told"
+  }
+ ],
+ "c82": [
+  {
+   "quote": "120 × 80 mm",
+   "at": 2,
+   "asked": "120 × 80 mm",
+   "measured": "120 × 80 mm",
+   "status": "matches",
+   "thing": "Plate: size",
+   "why": ""
+  },
+  {
+   "quote": "four feet",
+   "at": 23,
+   "asked": "4",
+   "measured": "4",
+   "status": "matches",
+   "thing": "4 × Foot",
+   "why": ""
+  },
+  {
+   "quote": "M3 screws",
+   "at": 38,
+   "asked": "M3",
+   "measured": "4 × M3",
+   "status": "matches",
+   "thing": "Screws in the machine",
+   "why": ""
+  },
+  {
+   "quote": "2 hours",
+   "at": 62,
+   "asked": "2",
+   "measured": null,
+   "status": "not compared",
+   "thing": "",
+   "why": "no part here is called “hour”"
+  }
+ ]
+}

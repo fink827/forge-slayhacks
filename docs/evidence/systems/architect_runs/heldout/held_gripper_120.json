@@ -1,0 +1,950 @@
+{
+ "id": "held_gripper_120",
+ "kind": "near",
+ "request": "A two-finger gripper with fingers 120 mm long and 15 mm wide, driven by a StepperOnline NEMA 17 through two equal gears, to hold a 60 mm wide object of 50 g.",
+ "date": "2026-12-08",
+ "pass": false,
+ "missed": [
+  "no proposal passed FORGE's checks"
+ ],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 118933,
+ "seconds": 293.9,
+ "stopped_by": "its limit of 6 proposals",
+ "error": null,
+ "declined": null,
+ "waits": [
+  "Waiting 2 s for Google Gemini's rate limit",
+  "Waiting 2 s for Google Gemini's rate limit",
+  "Waiting 4 s for Google Gemini's rate limit",
+  "Waiting 8 s for Google Gemini's rate limit",
+  "Waiting 2 s for Google Gemini's rate limit"
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "FORGE could not build it (CadTimeout)."
+   ],
+   "advice": [],
+   "parts": 14
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 11 pairs of parts overlap: finger_a and finger_b by 6814.73 mm³; gear_a and finger_b by 187.01 mm³; finger_a and spacer_4 by 92.13 mm³",
+    "Fasteners: Finger A screw 1: the thread sits in 0.74 mm of material, not 6.00 mm; Finger A screw 2: the thread sits in 0.74 mm of material, not 6.00 mm; Finger B screw 1: the thread sits in 0.74 mm of material, not 6.00 mm; Finger B screw 2: the thread sits in 0.74 mm of material, not 6.00 mm. Screws: 4 × ISO 4762 M3×10, 4 × ISO 4762 M3×12, 8 × ISO 4762 M3×16. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation.",
+    "Way open: Turning gear_a to 30° is blocked: at 10° spacer_3 and finger_b overlap by 362.27 mm³; at 10° spacer_4 and finger_a overlap by 357.36 mm³; at 10° screw_14 and finger_b overlap by 27.90 mm³. Not checked: the positions between the ones listed; the fingers bending under the grip; what the two screws and the printed flat carry; the grip on anything but two parallel faces; how the motor is driven and whether it loses steps; any stop at the ends of travel.",
+    "Jaw opening: Between the fingers, 10 mm back from their tips: 0.00 mm closed (as built) and 0.00 mm with gear_a turned 30°. The object is 60 mm wide: the fingers do not open that far. The fingers swing, so their faces are parallel only when closed."
+   ],
+   "advice": [
+    "The fingers are too short for a 60 mm object: lengthen them.",
+    "finger_a and finger_b overlap by 6814.7 mm³: move gear_b 5.0 mm toward −z: add -5.0 to `offset` of the mate shaft.axis → gear_b.bore (now back.height + 6); or move finger_b 16.0 mm toward +y: add -16.0 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2); or move finger_b 16.0 mm toward −y: add +16.0 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2).",
+    "gear_a and finger_b overlap by 187.0 mm³: move finger_b 8.0 mm toward −y: add +8.0 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2); or move finger_b 48.0 mm toward +y: add -48.0 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2); or move finger_b 64.5 mm toward +x: add +64.5 to `dx` of the mate finger_b.bottom → gear_b.front (now 40 - finger_b.length / 2).",
+    "finger_a and spacer_4 overlap by 92.1 mm³: move finger_a 3.5 mm toward +y: add +3.5 to `dy` of the mate finger_a.bottom → gear_a.front (now -18 - 2); or move finger_a 13.0 mm toward −x: add +13.0 to `dx` of the mate finger_a.bottom → gear_a.front (now 40 - finger_a.length / 2); or move finger_a 23.5 mm toward −y: add -23.5 to `dy` of the mate finger_a.bottom → gear_a.front (now -18 - 2).",
+    "finger_b and spacer_3 overlap by 92.1 mm³: move finger_b 3.5 mm toward +y: add -3.5 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2); or move finger_b 13.0 mm toward +x: add +13.0 to `dx` of the mate finger_b.bottom → gear_b.front (now 40 - finger_b.length / 2); or move finger_b 23.5 mm toward −y: add +23.5 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2).",
+    "finger_b and spacer_4 overlap by 85.3 mm³: move finger_b 3.5 mm toward +y: add -3.5 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2); or move finger_b 9.0 mm toward −x: make finger_b.length 138.0 (now 120); its mate's offset '40 - finger_b.length / 2' follows; or move finger_b 23.5 mm toward −y: add +23.5 to `dy` of the mate finger_b.bottom → gear_b.front (now 18 + 2).",
+    "finger_a and spacer_3 overlap by 85.3 mm³: move finger_a 3.5 mm toward +y: add +3.5 to `dy` of the mate finger_a.bottom → gear_a.front (now -18 - 2); or move finger_a 9.0 mm toward +x: make finger_a.length 138.0 (now 120); its mate's offset '40 - finger_a.length / 2' follows; or move finger_a 23.5 mm toward −y: add -23.5 to `dy` of the mate finger_a.bottom → gear_a.front (now -18 - 2).",
+    "finger_a and screw_8 overlap by 72.7 mm³: screw_8 is the screw of the joint 'Finger B screw 2'. To clear the screw and its head: move gear_a 8.0 mm toward +z: add +8.0 to `offset` of the mate motor.shaft → gear_a.bore (now back.height + 6); or move finger_a 11.2 mm toward +y: add +11.2 to `dy` of the mate finger_a.bottom → gear_a.front (now -18 - 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "and 4 more; the first ones are the largest."
+   ],
+   "parts": 14
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "gear_b: Unknown parameter 'bore_distance' for Spur / Helical Gear"
+   ],
+   "advice": [],
+   "parts": 14
+  },
+  {
+   "n": 4,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Finger A screw 1': gear_a has no material behind finger_a.bottom for the screw to thread into.",
+    "The joint 'Finger A screw 2': gear_a has no material behind finger_a.bottom for the screw to thread into.",
+    "The joint 'Finger B screw 1': gear_b has no material behind finger_b.bottom for the screw to thread into.",
+    "The joint 'Finger B screw 2': gear_b has no material behind finger_b.bottom for the screw to thread into."
+   ],
+   "advice": [
+    "The screw's thread starts at the origin of finger_a.bottom and runs against its z, and gear_a is not there. Put `at` on the face of gear_a that touches the clamped part (for a spacer `gear_a.top` or `gear_a.bottom`), so the screw is where gear_a is.",
+    "The screw's thread starts at the origin of finger_b.bottom and runs against its z, and gear_b is not there. Put `at` on the face of gear_b that touches the clamped part (for a spacer `gear_b.top` or `gear_b.bottom`), so the screw is where gear_b is."
+   ],
+   "parts": 14
+  },
+  {
+   "n": 5,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Finger A screw 1': finger_a has no material around the screw's axis.",
+    "The joint 'Finger A screw 2': finger_a has no material around the screw's axis.",
+    "The joint 'Finger B screw 1': finger_b has no material around the screw's axis.",
+    "The joint 'Finger B screw 2': finger_b has no material around the screw's axis."
+   ],
+   "advice": [
+    "finger_a is not where the screw's head should sit. At a motor's hole: finger_a does not cover the whole motor face, so make finger_a larger or move the motor further in from its edge. Elsewhere: finger_a is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`).",
+    "finger_b is not where the screw's head should sit. At a motor's hole: finger_b does not cover the whole motor face, so make finger_b larger or move the motor further in from its edge. Elsewhere: finger_b is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 14
+  },
+  {
+   "n": 6,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Finger A screw 1': finger_a has no material around the screw's axis.",
+    "The joint 'Finger A screw 2': finger_a has no material around the screw's axis.",
+    "The joint 'Finger B screw 1': finger_b has no material around the screw's axis.",
+    "The joint 'Finger B screw 2': finger_b has no material around the screw's axis."
+   ],
+   "advice": [
+    "finger_a is not where the screw's head should sit. At a motor's hole: finger_a does not cover the whole motor face, so make finger_a larger or move the motor further in from its edge. Elsewhere: finger_a is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`).",
+    "finger_b is not where the screw's head should sit. At a motor's hole: finger_b does not cover the whole motor face, so make finger_b larger or move the motor further in from its edge. Elsewhere: finger_b is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 14
+  }
+ ],
+ "notes": [
+  "Simplified custom features and ensured robust geometric parameters to prevent CAD timeouts."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 13 mates hold. 10 were measured on the solids (axes in line, clearances, faces touching); the other 3 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "fail",
+   "basis": "measured",
+   "detail": "11 pairs of parts overlap: finger_a and finger_b by 6814.73 mm³; gear_a and finger_b by 187.01 mm³; finger_a and spacer_4 by 92.13 mm³"
+  },
+  {
+   "id": "fasteners",
+   "status": "fail",
+   "basis": "measured",
+   "detail": "Finger A screw 1: the thread sits in 0.74 mm of material, not 6.00 mm; Finger A screw 2: the thread sits in 0.74 mm of material, not 6.00 mm; Finger B screw 1: the thread sits in 0.74 mm of material, not 6.00 mm; Finger B screw 2: the thread sits in 0.74 mm of material, not 6.00 mm. Screws: 4 × ISO 4762 M3×10, 4 × ISO 4762 M3×12, 8 × ISO 4762 M3×16. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "mesh",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "Module 1.5, 24 and 24 teeth: the axes are parallel and 36.000 mm apart (m (z1 + z2) / 2 = 36.000); 6.0 mm of face in mesh; contact ratio 1.60. Ratio 1 : 1. Only 6.0 of 8 mm of the narrower face is in mesh. That no tooth cuts into another is measured under Interference."
+  },
+  {
+   "id": "coupling",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "gear_a: 0.00 mm between the bore's flat and the motor shaft's. Each finger is screwed to its gear, so gear_b only turns on its shaft and no torque passes through that shaft. How much torque the printed flat and the screws carry is not calculated."
+  },
+  {
+   "id": "travel",
+   "status": "fail",
+   "basis": "measured",
+   "detail": "Turning gear_a to 30° is blocked: at 10° spacer_3 and finger_b overlap by 362.27 mm³; at 10° spacer_4 and finger_a overlap by 357.36 mm³; at 10° screw_14 and finger_b overlap by 27.90 mm³. Not checked: the positions between the ones listed; the fingers bending under the grip; what the two screws and the printed flat carry; the grip on anything but two parallel faces; how the motor is driven and whether it loses steps; any stop at the ends of travel."
+  },
+  {
+   "id": "jaw",
+   "status": "fail",
+   "basis": "measured",
+   "detail": "Between the fingers, 10 mm back from their tips: 0.00 mm closed (as built) and 0.00 mm with gear_a turned 30°. The object is 60 mm wide: the fingers do not open that far. The fingers swing, so their faces are parallel only when closed."
+  },
+  {
+   "id": "grip",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "The motor holds 59 N·cm. With the fingers pressing 17.5 and 17.5 mm from their gears' axes (measured), each puts at most 15.97 N on the object. Holding 0.05 kg by friction needs 0.82 N from each: the motor has 19.5 times that (at least 2× is asked of a stepper)."
+  },
+  {
+   "id": "teeth",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "With the motor's whole holding torque going through the mesh (finger A free, finger B blocked) the tooth-root bending stress is 10.8 MPa in gear_a (PETG, safety factor 4.6) and 10.8 MPa in gear_b (PETG, safety factor 4.6). A factor of 2 or more is asked."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "gear_a is free toward motor (−z) (the first stop is motor, after 3.0 mm); shaft is free away from bearing_back (+z); shaft is free toward bearing_back (−z); bearing_back is free toward shaft (+z) (the first stop is gear_b → finger_a → front, after 6.0 mm); gear_b is free toward shaft (+z) (the first stop is finger_a → front, after 3.0 mm); gear_b is free away from shaft (−z) (the first stop is bearing_back → back, after 3.0 mm); bearing_front is free away from front (−z) (the first stop is gear_b → bearing_back → back, after 8.0 mm). Only friction in the fit holds a free part. gear_a away from motor (+z): held by front after 1.00 mm; bearing_back away from shaft (−z): held by back after 0.00 mm; bearing_front toward front (+z): held by front after 0.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Two-finger gripper",
+  "units": "mm",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "hardware": null,
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 140.0,
+     "width": 80.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "hardware": null,
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 140.0,
+     "width": 80.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "gear_a",
+    "template": "spur_gear",
+    "hardware": null,
+    "name": "Drive gear",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 24,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 12.0,
+     "hub_length": 6.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "gear_b",
+    "template": "spur_gear",
+    "hardware": null,
+    "name": "Driven gear",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 24,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "round",
+     "bore_diameter": 6.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 12.0,
+     "hub_length": 6.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bearing_back",
+    "template": null,
+    "hardware": "bearing_626",
+    "name": "Back bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "bearing_front",
+    "template": null,
+    "hardware": "bearing_626",
+    "name": "Front bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "hardware": null,
+    "name": "Pivot shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 45.0,
+     "diameter": 6.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "finger_a",
+    "template": "custom",
+    "hardware": null,
+    "name": "Finger A",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 120.0,
+     "width": 15.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "finger_b",
+    "template": "custom",
+    "hardware": null,
+    "name": "Finger B",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 120.0,
+     "width": 15.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "seat depth for bearing"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "seat depth for bearing"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length",
+    "why": ""
+   },
+   {
+    "set": "front.width",
+    "to": "back.width",
+    "why": ""
+   },
+   {
+    "set": "gear_a.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "fits motor shaft"
+   },
+   {
+    "set": "gear_a.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "d-shaft flat"
+   },
+   {
+    "set": "gear_b.module",
+    "to": "gear_a.module",
+    "why": "same module"
+   },
+   {
+    "set": "gear_b.pressure_angle",
+    "to": "gear_a.pressure_angle",
+    "why": "same pressure angle"
+   },
+   {
+    "set": "gear_b.teeth",
+    "to": "gear_a.teeth",
+    "why": "equal gears"
+   },
+   {
+    "set": "gear_b.face_width",
+    "to": "gear_a.face_width",
+    "why": "same face width"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": ""
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": ""
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": ""
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-18",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor mounted behind back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "gear_a.bore",
+    "kind": "align",
+    "offset": "back.height + 6",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Drive gear on motor shaft"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "offset": "1 - back.height",
+    "dx": "18",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Back bearing in back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Front plate on spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "offset": "-1 - bearing_front.width",
+    "dx": "18",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Front bearing in front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-6",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Pivot shaft through bearings"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear_b.bore",
+    "kind": "align",
+    "offset": "back.height + 6",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": "180",
+    "title": "Driven gear on pivot shaft"
+   },
+   {
+    "a": "finger_a.bottom",
+    "b": "gear_a.front",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "40 - finger_a.length / 2",
+    "dy": "-18 - 2",
+    "angle": 0.0,
+    "title": "Finger A on drive gear"
+   },
+   {
+    "a": "finger_b.bottom",
+    "b": "gear_b.front",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "40 - finger_b.length / 2",
+    "dy": "18 + 2",
+    "angle": 0.0,
+    "title": "Finger B on driven gear"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "55",
+    "dy": "30",
+    "angle": 0.0,
+    "title": "Spacer 1"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-55",
+    "dy": "30",
+    "angle": 0.0,
+    "title": "Spacer 2"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-55",
+    "dy": "-30",
+    "angle": 0.0,
+    "title": "Spacer 3"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "55",
+    "dy": "-30",
+    "angle": 0.0,
+    "title": "Spacer 4"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor pilot clearance through back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor bolt 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor bolt 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor bolt 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor bolt 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": "back.height - 1",
+    "opening": "bearing_back.outer_diameter - 3.0",
+    "title": "Back bearing seat"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "front"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": "front.height - 1",
+    "opening": "bearing_front.outer_diameter - 3.0",
+    "title": "Front bearing seat"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_a.bottom",
+    "dx": "35 - finger_a.length / 2",
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "finger_a"
+    ],
+    "into": "gear_a",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Finger A screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_a.bottom",
+    "dx": "45 - finger_a.length / 2",
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "finger_a"
+    ],
+    "into": "gear_a",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Finger A screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_b.bottom",
+    "dx": "35 - finger_b.length / 2",
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "finger_b"
+    ],
+    "into": "gear_b",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Finger B screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "finger_b.bottom",
+    "dx": "45 - finger_b.length / 2",
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "finger_b"
+    ],
+    "into": "gear_b",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Finger B screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 1 bottom bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 1 top bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 2 bottom bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 2 top bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 3 bottom bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 3 top bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 4 bottom bolt"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Spacer 4 top bolt"
+   }
+  ],
+  "duty": {
+   "kind": "gripper",
+   "motor": "motor",
+   "drive_gear": "gear_a",
+   "driven_gear": "gear_b",
+   "finger_a": "finger_a",
+   "finger_b": "finger_b",
+   "open_deg": 30.0,
+   "contact_from_tip": 10.0,
+   "object_width": 60.0,
+   "payload_kg": 0.05,
+   "friction": 0.3,
+   "efficiency": 0.9
+  }
+ }
+}

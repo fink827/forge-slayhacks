@@ -1,0 +1,121 @@
+{
+ "brief_id": "t08-wheel-travel",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "wheel",
+  "derived": {
+   "Circumference": {
+    "min": 249,
+    "max": 251
+   }
+  }
+ },
+ "numbers": {
+  "stated": 5,
+  "found_in_tool_results": 5,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "79.58 mm",
+    "value": 79.58,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Measurements & Specs * **Outer Diameter:** **79.58 mm**",
+    "found": "tool_result"
+   },
+   {
+    "text": "250.0 mm",
+    "value": 250.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "nominal), yielding an exact circumference of **250.0 mm** (rolling",
+    "found": "tool_result"
+   },
+   {
+    "text": "15.0 mm",
+    "value": 15.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "exactly matching your target). * **Width:** **15.0 mm** *",
+    "found": "tool_result"
+   },
+   {
+    "text": "36.18 g",
+    "value": 36.18,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(density $1.21\\text{ g/cm}^3$) * **Mass:** **36.18 g** (volume",
+    "found": "tool_result"
+   },
+   {
+    "text": "4 mm",
+    "value": 4.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "$29.902\\text{ cm}^3$) * **Hub / Bore:** **4 mm D-shaft**",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/8oHfYO8tADNcNDGeWtH6Vg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "wheel",
+  "name": "Robot Wheel 250mm per rev",
+  "material": "tpu",
+  "units": "mm",
+  "params": {
+   "diameter": 79.577,
+   "width": 15.0,
+   "rim_thickness": 5.0,
+   "web_thickness": 4.0,
+   "web_position": "flush",
+   "hub_diameter": 14.0,
+   "hub_extension": 0.0,
+   "bore_type": "d_shaft",
+   "bore_diameter": 4.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.1,
+   "tire_groove": true,
+   "tire_groove_width": 9.0,
+   "tire_groove_depth": 2.0,
+   "traction_grooves": 0,
+   "traction_groove_width": 1.5,
+   "traction_groove_depth": 1.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 10.0,
+   "mounting_holes": 0,
+   "mounting_hole_diameter": 3.2,
+   "mounting_hole_pcd": 22.0,
+   "edge_fillet": 0.0,
+   "edge_chamfer": 0.0,
+   "include_tire": false,
+   "tire_thickness": 3.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 2,
+  "total": 2,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "wheel",
+    "measured": "wheel",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "derived.Circumference",
+    "wanted": "249 ≤ x ≤ 251",
+    "measured": "250.0 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 250.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,670 @@
+{
+ "request": "A single-stage 3 : 1 spur gear reduction for a NEMA 17 stepper, with the output shaft in two ball bearings, delivering 60 N\u00b7cm at the output.",
+ "date": "2026-12-07",
+ "seconds": 15.5,
+ "events": [
+  {
+   "type": "working",
+   "text": "Waiting for the model's proposal"
+  },
+  {
+   "type": "working",
+   "text": "FORGE is building and checking the proposal"
+  },
+  {
+   "type": "attempt",
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "parts": 12
+  }
+ ],
+ "ok": true,
+ "provider": "Google Gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 11776,
+ "stopped_by": null,
+ "error": null,
+ "notes": [
+  "Configured a 3:1 reduction using an 18-tooth pinion and a 54-tooth gear.",
+  "Output shaft is supported by dual 625 ball bearings mounted in robust front and back plates.",
+  "Correct center distance computed automatically via gear module and tooth count expressions."
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "parts": 12
+  }
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 11 mates hold. 8 were measured on the solids (axes in line, clearances, faces touching); the other 3 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (292 pairs checked). 8 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 8 \u00d7 ISO 4762 M3\u00d712, 4 \u00d7 ISO 4762 M3\u00d78. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "mesh",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Module 1.5, 18 and 54 teeth: the axes are parallel and 54.000 mm apart (m (z1 + z2) / 2 = 54.000); 8.0 mm of face in mesh; contact ratio 1.65. Ratio 3 : 1. That no tooth cuts into another is measured under Interference."
+  },
+  {
+   "id": "coupling",
+   "status": "warn",
+   "basis": "calculated",
+   "detail": "pinion: 0.00 mm between the bore's flat and the motor shaft's; gear has a round bore on shaft: only friction carries the torque to the shaft. It needs a set screw, a pin or adhesive, which FORGE does not model."
+  },
+  {
+   "id": "drive",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "The load needs 60 N\u00b7cm at the output. The motor holds 59 N\u00b7cm; through 18 : 54 teeth that is 159.3 N\u00b7cm, 2.7 times the load (at least 2\u00d7 is asked of a stepper)."
+  },
+  {
+   "id": "teeth",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "At the motor's holding torque the tooth-root bending stress is 11.8 MPa in pinion (PETG, safety factor 4.2) and 8.8 MPa in gear (PETG, safety factor 5.7). A factor of 2 or more is asked."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "3:1 Spur gear reduction",
+  "units": "mm",
+  "ground": "back",
+  "parts": [
+   {
+    "id": "back",
+    "template": "custom",
+    "hardware": null,
+    "name": "Back plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 130.0,
+     "width": 90.0,
+     "height": 5.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "front",
+    "template": "custom",
+    "hardware": null,
+    "name": "Front plate",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 130.0,
+     "width": 90.0,
+     "height": 5.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Motor",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "pinion",
+    "template": "spur_gear",
+    "hardware": null,
+    "name": "Pinion",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 18,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 10.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 0.0,
+     "hub_length": 5.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "gear",
+    "template": "spur_gear",
+    "hardware": null,
+    "name": "Output gear",
+    "material": "petg",
+    "params": {
+     "module": 1.5,
+     "teeth": 54,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 0.0,
+     "hub_length": 5.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "bearing_back",
+    "template": null,
+    "hardware": "bearing_625",
+    "name": "Back bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "bearing_front",
+    "template": null,
+    "hardware": "bearing_625",
+    "name": "Front bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "shaft",
+    "template": "custom",
+    "hardware": null,
+    "name": "Output shaft",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 45.0,
+     "diameter": 5.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_1",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 1",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_2",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 2",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_3",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 3",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "spacer_4",
+    "template": "custom",
+    "hardware": null,
+    "name": "Spacer 4",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "back.height",
+    "to": "bearing_back.width",
+    "why": "the bearing sits flush in the plate"
+   },
+   {
+    "set": "front.height",
+    "to": "bearing_front.width",
+    "why": "the bearing sits flush in the plate"
+   },
+   {
+    "set": "front.length",
+    "to": "back.length",
+    "why": "front plate matches back plate length"
+   },
+   {
+    "set": "front.width",
+    "to": "back.width",
+    "why": "front plate matches back plate width"
+   },
+   {
+    "set": "pinion.bore_diameter",
+    "to": "motor.shaft_diameter",
+    "why": "the pinion sits on the motor shaft"
+   },
+   {
+    "set": "gear.module",
+    "to": "pinion.module",
+    "why": "meshing gears share a module"
+   },
+   {
+    "set": "gear.pressure_angle",
+    "to": "pinion.pressure_angle",
+    "why": "and a pressure angle"
+   },
+   {
+    "set": "gear.face_width",
+    "to": "pinion.face_width - 2",
+    "why": "the pinion is slightly wider than the gear"
+   },
+   {
+    "set": "gear.bore_diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the gear sits on the output shaft"
+   },
+   {
+    "set": "shaft.diameter",
+    "to": "bearing_back.bore_diameter",
+    "why": "the shaft runs in the bearings"
+   },
+   {
+    "set": "spacer_1.height",
+    "to": "motor.shaft_length - back.height + 1",
+    "why": "the motor shaft ends 1 mm short of the front plate"
+   },
+   {
+    "set": "shaft.height",
+    "to": "back.height + spacer_1.height + front.height + 15",
+    "why": "through both bearings, 15 mm out of the front"
+   },
+   {
+    "set": "pinion.flat_depth",
+    "to": "motor.shaft_diameter - motor.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "spacer_2.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_3.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   },
+   {
+    "set": "spacer_4.height",
+    "to": "spacer_1.height",
+    "why": "all four spacers are the same length"
+   }
+  ],
+  "mates": [
+   {
+    "a": "back.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 10",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor behind the back plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "pinion.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - pinion.face_width) / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Pinion on the motor shaft, midway between the plates"
+   },
+   {
+    "a": "back.top",
+    "b": "bearing_back.side_b",
+    "kind": "against",
+    "offset": "-bearing_back.width",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 10",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Back bearing pressed into the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "front.bottom",
+    "kind": "against",
+    "offset": "spacer_1.height",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Front plate over the back plate, on the spacers"
+   },
+   {
+    "a": "front.top",
+    "b": "bearing_front.side_b",
+    "kind": "against",
+    "offset": "-bearing_front.width",
+    "dx": "(pinion.module * (pinion.teeth + gear.teeth) / 2) / 2 - 10",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Front bearing pressed into the front plate"
+   },
+   {
+    "a": "bearing_back.bore",
+    "b": "shaft.axis",
+    "kind": "align",
+    "offset": "-bearing_back.width / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Output shaft through the bearings"
+   },
+   {
+    "a": "shaft.axis",
+    "b": "gear.bore",
+    "kind": "align",
+    "offset": "back.height + (spacer_1.height - gear.face_width) / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": "(1 - mod(gear.teeth, 2)) * 180 / gear.teeth",
+    "title": "Gear on the output shaft, in mesh with the pinion"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_1.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "1 * (back.length / 2 - 8)",
+    "dy": "1 * (back.width / 2 - 8)",
+    "angle": 0.0,
+    "title": "Spacer 1 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_2.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-1 * (back.length / 2 - 8)",
+    "dy": "1 * (back.width / 2 - 8)",
+    "angle": 0.0,
+    "title": "Spacer 2 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_3.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-1 * (back.length / 2 - 8)",
+    "dy": "-1 * (back.width / 2 - 8)",
+    "angle": 0.0,
+    "title": "Spacer 3 on the back plate"
+   },
+   {
+    "a": "back.top",
+    "b": "spacer_4.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "1 * (back.length / 2 - 8)",
+    "dy": "-1 * (back.width / 2 - 8)",
+    "angle": 0.0,
+    "title": "Spacer 4 on the back plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "title": "Motor's pilot boss and shaft through the back plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Motor screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_back.outer",
+    "through": [
+     "back"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "title": "Seat of the back bearing"
+   },
+   {
+    "kind": "pass",
+    "at": "bearing_front.outer",
+    "through": [
+     "front"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "title": "Seat of the front bearing"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.bottom",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 1, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_1.top",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_1",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 1, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.bottom",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 2, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_2.top",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_2",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 2, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.bottom",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 3, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_3.top",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_3",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 3, screw from the front"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.bottom",
+    "through": [
+     "back"
+    ],
+    "into": "spacer_4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 4, screw from the back"
+   },
+   {
+    "kind": "bolt",
+    "at": "spacer_4.top",
+    "through": [
+     "front"
+    ],
+    "into": "spacer_4",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Spacer 4, screw from the front"
+   }
+  ],
+  "duty": {
+   "kind": "gear_drive",
+   "motor": "motor",
+   "pinion": "pinion",
+   "gear": "gear",
+   "output": "shaft",
+   "load_torque_ncm": 60.0,
+   "efficiency": 0.9
+  }
+ }
+}

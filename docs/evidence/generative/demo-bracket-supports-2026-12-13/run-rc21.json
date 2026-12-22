@@ -1,0 +1,38 @@
+{
+ "label": "[revision omitted]",
+ "seconds": 90,
+ "holes": {
+  "total": 4,
+  "kept": 3,
+  "lost": [
+   12
+  ]
+ },
+ "exact_holes": 3,
+ "mass_g": 6.600451802058978,
+ "target_g": 6.8060741086886365,
+ "original_g": 11.343456847814394,
+ "verified_sf_p99": 4.098484042029029,
+ "verified_max_displacement_mm": 2.259348965665792,
+ "original_sf_p99": 5.362147715033082,
+ "fixed_area_ratio": 0.4947496174924315,
+ "fixed_faces": null,
+ "reconnected": null,
+ "reoptimised": null,
+ "compliance": 54.64460049219049,
+ "verify_mesh": {
+  "vertices": 2353,
+  "elements": 7795,
+  "dofs": 43683,
+  "element": "10-node quadratic tetrahedron",
+  "size_mm": 1.796,
+  "surface_remeshed": true,
+  "crease_angle_deg": 60.0,
+  "boundary": "gmsh re-mesh of the exported surface"
+ },
+ "notes": [
+  "1 unconnected piece of the optimised design (0.20 g) carried no load and was removed.",
+  "1 of the part's 4 holes is no longer in the design: the optimiser left the material around it unconnected. Raise the mass target if that hole is needed.",
+  "The optimiser ran its full 102 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.04 % and at most 32 of 9,501 voxels (0.34 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.049)."
+ ]
+}

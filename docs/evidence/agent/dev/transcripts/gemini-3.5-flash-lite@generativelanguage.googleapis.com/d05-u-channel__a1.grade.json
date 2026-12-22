@@ -1,0 +1,305 @@
+{
+ "brief_id": "d05-u-channel",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "sheet_metal_bracket",
+  "material": "al6061",
+  "params": {
+   "form": {
+    "equals": "u_channel"
+   },
+   "thickness": {
+    "equals": 1.5
+   },
+   "width": {
+    "equals": 60
+   },
+   "flange_a": {
+    "equals": 25
+   },
+   "flange_b": {
+    "equals": 40
+   },
+   "flange_c": {
+    "equals": 25
+   },
+   "bend_radius": {
+    "min": 1.5
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 10,
+  "found_in_tool_results": 10,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.5 mm",
+    "value": 1.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Aluminium 6061-T6 * **Wall Thickness**: 1.5 mm * **Web",
+    "found": "tool_result"
+   },
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Wall Thickness**: 1.5 mm * **Web Width**: 60 mm * **Flange",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 mm",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm * **Web Width**: 60 mm * **Flange Lengths**: 25 mm, 60 mm (web),",
+    "found": "tool_result"
+   },
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Width**: 60 mm * **Flange Lengths**: 25 mm, 60 mm (web), and 40",
+    "found": "tool_result"
+   },
+   {
+    "text": "40 mm",
+    "value": 40.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm * **Flange Lengths**: 25 mm, 60 mm (web), and 40 mm * **Inside",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.5 mm",
+    "value": 1.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "60 mm (web), and 40 mm * **Inside Bend Radius**: 1.5 mm * **Mass**:",
+    "found": "tool_result"
+   },
+   {
+    "text": "135.6 g",
+    "value": 135.6,
+    "decimals": 1,
+    "unit": "g",
+    "context": "mm * **Inside Bend Radius**: 1.5 mm * **Mass**: 135.6 g * **Overall",
+    "found": "tool_result"
+   },
+   {
+    "text": "85.75 mm",
+    "value": 85.75,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "mm * **Mass**: 135.6 g * **Overall Dimensions**: 85.75 mm × 65.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "65.0 mm",
+    "value": 65.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "135.6 g * **Overall Dimensions**: 85.75 mm × 65.0 mm × 20.75 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "20.75 mm",
+    "value": 20.75,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "g * **Overall Dimensions**: 85.75 mm × 65.0 mm × 20.75 mm (bounding",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/YY1jGJ9g_xAgqja2Q9s2Hw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "custom",
+  "name": "Sheet-Metal U-Channel",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "base_shape": "box",
+   "length": 50.0,
+   "width": 50.0,
+   "height": 20.0,
+   "diameter": 40.0,
+   "inner_diameter": 20.0
+  },
+  "features": [
+   {
+    "path": [
+     [
+      0,
+      25,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      60,
+      0,
+      0
+     ],
+     [
+      60,
+      40,
+      0
+     ]
+    ],
+    "profile": "rect",
+    "path_type": "polyline",
+    "height": 1.5,
+    "mode": "add",
+    "bend_radius": 1.5,
+    "op": "sweep",
+    "width": 1.5
+   }
+  ]
+ },
+ "check": {
+  "met": 2,
+  "total": 10,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "sheet_metal_bracket",
+    "measured": "custom",
+    "passed": false,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 5 checks of this part"
+   },
+   {
+    "requirement": "params.form",
+    "wanted": "= u_channel",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   },
+   {
+    "requirement": "params.thickness",
+    "wanted": "= 1.5 mm",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 60 mm",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   },
+   {
+    "requirement": "params.flange_a",
+    "wanted": "= 25 mm",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   },
+   {
+    "requirement": "params.flange_b",
+    "wanted": "= 40 mm",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   },
+   {
+    "requirement": "params.flange_c",
+    "wanted": "= 25 mm",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   },
+   {
+    "requirement": "params.bend_radius",
+    "wanted": "≥ 1.5 mm",
+    "measured": "the part is a custom, not a sheet_metal_bracket",
+    "passed": false,
+    "how": "the spec's parameter"
+   }
+  ]
+ },
+ "outcome": "failed",
+ "unmet": [
+  {
+   "requirement": "part_type",
+   "wanted": "sheet_metal_bracket",
+   "measured": "custom",
+   "passed": false,
+   "how": "the spec's part type"
+  },
+  {
+   "requirement": "params.form",
+   "wanted": "= u_channel",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  },
+  {
+   "requirement": "params.thickness",
+   "wanted": "= 1.5 mm",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  },
+  {
+   "requirement": "params.width",
+   "wanted": "= 60 mm",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  },
+  {
+   "requirement": "params.flange_a",
+   "wanted": "= 25 mm",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  },
+  {
+   "requirement": "params.flange_b",
+   "wanted": "= 40 mm",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  },
+  {
+   "requirement": "params.flange_c",
+   "wanted": "= 25 mm",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  },
+  {
+   "requirement": "params.bend_radius",
+   "wanted": "≥ 1.5 mm",
+   "measured": "the part is a custom, not a sheet_metal_bracket",
+   "passed": false,
+   "how": "the spec's parameter"
+  }
+ ]
+}

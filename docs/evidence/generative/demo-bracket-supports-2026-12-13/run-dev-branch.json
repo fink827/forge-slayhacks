@@ -1,0 +1,54 @@
+{
+ "label": "[revision omitted]",
+ "seconds": 93,
+ "holes": {
+  "total": 4,
+  "kept": 4,
+  "lost": []
+ },
+ "exact_holes": 4,
+ "mass_g": 6.918622775701035,
+ "target_g": 6.8060741086886365,
+ "original_g": 11.343456847814394,
+ "verified_sf_p99": 4.125653133954033,
+ "verified_max_displacement_mm": 2.277365512048597,
+ "original_sf_p99": 5.362147715033082,
+ "fixed_area_ratio": 0.9405248132844783,
+ "fixed_faces": [
+  {
+   "face": 11,
+   "area_mm2": 49.93867000830333,
+   "area_original_mm2": 54.02732849121094,
+   "ratio": 0.9243224013274552
+  },
+  {
+   "face": 12,
+   "area_mm2": 51.68942337971362,
+   "area_original_mm2": 54.02732849121094,
+   "ratio": 0.9567273604528188
+  }
+ ],
+ "reconnected": {
+  "count": 1,
+  "kind": [
+   "support"
+  ],
+  "volume_mm3": 80.60879893749565
+ },
+ "reoptimised": null,
+ "compliance": 54.64460049219049,
+ "verify_mesh": {
+  "vertices": 3089,
+  "elements": 10757,
+  "dofs": 58341,
+  "element": "10-node quadratic tetrahedron",
+  "size_mm": 2.968,
+  "surface_remeshed": true,
+  "crease_angle_deg": 40.0,
+  "boundary": "gmsh re-mesh of the exported surface"
+ },
+ "notes": [
+  "The optimiser left 1 of the supports you picked joined to nothing (a fully held face can carry the load alone). A strut as thick as the minimum member was added along the cheapest path to the rest (+0.10 g), so the part is held the way you asked; the verification analyses it with the strut.",
+  "The optimiser ran its full 102 iterations. The design had settled by then: over the last 10 iterations the stiffness measure (compliance) changed by 0.04 % and at most 32 of 9,501 voxels (0.34 %) were still changing by more than 0.01 per iteration (largest change in the last one: 0.049)."
+ ]
+}

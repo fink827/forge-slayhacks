@@ -1,0 +1,219 @@
+{
+ "brief_id": "t14-gears-5to1",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "gear_pair",
+  "max_size_mm": [
+   150,
+   150,
+   150
+  ],
+  "params": {
+   "pinion_teeth": {
+    "min": 18
+   }
+  },
+  "derived": {
+   "Ratio": {
+    "min": 4.99,
+    "max": 5.01
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.2 mm",
+    "value": 1.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Design Summary * **Pinion**: 18 teeth, module 1.2 mm, pitch",
+    "found": "tool_result"
+   },
+   {
+    "text": "21.600 mm",
+    "value": 21.6,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "18 teeth, module 1.2 mm, pitch diameter 21.600 mm, Ø5 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.2 mm",
+    "value": 1.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Ø5 mm D-shaft bore. * **Gear**: 90 teeth, module 1.2 mm, pitch",
+    "found": "tool_result"
+   },
+   {
+    "text": "108.000 mm",
+    "value": 108.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "90 teeth, module 1.2 mm, pitch diameter 108.000 mm, Ø8 mm round",
+    "found": "tool_result"
+   },
+   {
+    "text": "64.800 mm",
+    "value": 64.8,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "bore (5.0000 : 1 ratio). * **Centre Distance**: 64.800 mm. * **Base",
+    "found": "tool_result"
+   },
+   {
+    "text": "144.0 mm",
+    "value": 144.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "the exact centre distance. * **Overall Size**: 144.0 × 122.4 × 15.0 mm (fitting",
+    "found": "tool_result"
+   },
+   {
+    "text": "122.4 mm",
+    "value": 122.4,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "the exact centre distance. * **Overall Size**: 144.0 × 122.4 × 15.0 mm (fitting",
+    "found": "tool_result"
+   },
+   {
+    "text": "15.0 mm",
+    "value": 15.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "the exact centre distance. * **Overall Size**: 144.0 × 122.4 × 15.0 mm (fitting",
+    "found": "tool_result"
+   },
+   {
+    "text": "150 mm",
+    "value": 150.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 122.4 × 15.0 mm (fitting entirely within the 150 mm requirement",
+    "found": "tool_result"
+   },
+   {
+    "text": "187.13 g",
+    "value": 187.13,
+    "decimals": 2,
+    "unit": "g",
+    "context": "in its longest direction). * **Mass**: 187.13 g total",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.69 g",
+    "value": 2.69,
+    "decimals": 2,
+    "unit": "g",
+    "context": "direction). * **Mass**: 187.13 g total (Pinion: 2.69 g, Gear: 73.19",
+    "found": "tool_result"
+   },
+   {
+    "text": "73.19 g",
+    "value": 73.19,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Mass**: 187.13 g total (Pinion: 2.69 g, Gear: 73.19 g, Base plate:",
+    "found": "tool_result"
+   },
+   {
+    "text": "111.26 g",
+    "value": 111.26,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(Pinion: 2.69 g, Gear: 73.19 g, Base plate: 111.26 g). *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/OgQp07rVJjOlj68A4AOhgQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "gear_pair",
+  "name": "5-to-1 Gear Reduction Assembly",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 1.2,
+   "pinion_teeth": 18,
+   "gear_teeth": 90,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 0.0,
+   "face_width": 8.0,
+   "pinion_bore_type": "d_shaft",
+   "pinion_bore": 5.0,
+   "gear_bore_type": "round",
+   "gear_bore": 8.0,
+   "flat_depth": 0.5,
+   "base_plate": true,
+   "plate_thickness": 5.0,
+   "plate_margin": 6.0,
+   "shaft_clearance": 0.2,
+   "gap": 2.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "gear_pair",
+    "measured": "gear_pair",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 150 × 150 × 150 mm (largest first)",
+    "measured": "144.00 × 122.40 × 15.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     144.0,
+     122.4,
+     15.000000100000001
+    ],
+    "limit": [
+     150.0,
+     150.0,
+     150.0
+    ]
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "params.pinion_teeth",
+    "wanted": "≥ 18",
+    "measured": "18",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 18
+   },
+   {
+    "requirement": "derived.Ratio",
+    "wanted": "4.99 ≤ x ≤ 5.01",
+    "measured": "5.0000 : 1",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 5.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

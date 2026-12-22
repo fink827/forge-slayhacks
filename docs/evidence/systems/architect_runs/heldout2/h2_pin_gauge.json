@@ -1,0 +1,134 @@
+{
+ "id": "h2_pin_gauge",
+ "kind": "far",
+ "request": "Model a Ø10 × 46 mm loose gauge pin centered through a 68 × 46 × 12 mm rectangular gauge block. Leave 0.30 mm diametral clearance and center the pin through the thickness so the same length sticks out on either side.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 7705,
+ "seconds": 13.2,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [
+  "Waiting 2 s for Google Gemini's rate limit",
+  "Waiting 4 s for Google Gemini's rate limit"
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 2
+  }
+ ],
+ "notes": [
+  "Custom box for the 68x46x12 mm gauge block.",
+  "Custom cylinder for the 10x46 mm gauge pin.",
+  "Diametral clearance of 0.30 mm via pass joint clearance.",
+  "Pin centered through the 12 mm thickness of the block so equal lengths stick out on either side."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 1 mates hold. 0 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 1 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (1 pairs checked)."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "pin is free away from block (+z); pin is free toward block (−z). Only friction in the fit holds a free part. "
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Gauge Pin and Block",
+  "units": "mm",
+  "ground": "block",
+  "parts": [
+   {
+    "id": "block",
+    "template": "custom",
+    "hardware": null,
+    "name": "Gauge Block",
+    "material": "al6061",
+    "params": {
+     "base_shape": "box",
+     "length": 68.0,
+     "width": 46.0,
+     "height": 12.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "pin",
+    "template": "custom",
+    "hardware": null,
+    "name": "Gauge Pin",
+    "material": "al6061",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 46.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [],
+  "mates": [
+   {
+    "a": "block.top",
+    "b": "pin.axis",
+    "kind": "align",
+    "offset": "-block.height / 2",
+    "dx": "0",
+    "dy": "0",
+    "angle": 0.0,
+    "title": "Pin centered in the block"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "pin.axis",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "block"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Clearance hole for pin through block"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

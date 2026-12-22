@@ -1,0 +1,327 @@
+{
+ "brief_id": "d01-bracket-light",
+ "attempt": 1,
+ "label": "gemini-4-hydrogen@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 9,
+  "load": {
+   "load_kg": 5,
+   "min_safety_factor": 2
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 29,
+  "found_in_tool_results": 29,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Design Parameters - **Material:** PETG (`petg`, 1.27 g/cm³, 50 MPa",
+    "found": "tool_result"
+   },
+   {
+    "text": "50 MPa",
+    "value": 50.0,
+    "decimals": 0,
+    "unit": "MPa",
+    "context": "**Material:** PETG (`petg`, 1.27 g/cm³, 50 MPa tensile",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "strength) - **Overall dimensions (`size_mm`):** 40.0 × 25.0 × 40.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "25.0 mm",
+    "value": 25.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "strength) - **Overall dimensions (`size_mm`):** 40.0 × 25.0 × 40.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "strength) - **Overall dimensions (`size_mm`):** 40.0 × 25.0 × 40.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "40.0 × 25.0 × 40.0 mm (`base_length` = 40.0 mm,",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm (`base_length` = 40.0 mm, `upright_height` = 40.0 mm, `width` =",
+    "found": "tool_result"
+   },
+   {
+    "text": "25.0 mm",
+    "value": 25.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "= 40.0 mm, `upright_height` = 40.0 mm, `width` = 25.0 mm) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.0 mm",
+    "value": 3.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Thickness & corner relief:** `thickness` = 3.0 mm,",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "relief:** `thickness` = 3.0 mm, `bend_radius` = 2.0 mm,",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "3.0 mm, `bend_radius` = 2.0 mm, `edge_fillet` = 2.0 mm - **Gusset:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "22.0 mm",
+    "value": 22.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Gusset:** `gusset` = true, `gusset_size` = 22.0 mm,",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.0 mm",
+    "value": 3.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "`gusset_size` = 22.0 mm, `gusset_thickness` = 3.0 mm - **Mounting",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.05 g",
+    "value": 8.05,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Mass (exact solid, volume × density):** **8.05 g** (6.335 cm³;",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.335 cm³",
+    "value": 6.335,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "(exact solid, volume × density):** **8.05 g** (6.335 cm³; requirement:",
+    "found": "tool_result"
+   },
+   {
+    "text": "9 g",
+    "value": 9.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "**8.05 g** (6.335 cm³; requirement: ≤ 9 g) - **Strength",
+    "found": "tool_result"
+   },
+   {
+    "text": "49.0 N",
+    "value": 49.0,
+    "decimals": 1,
+    "unit": "N",
+    "context": "FEA, 42,592 quadratic tetrahedrons, 49.0 N ≈ 5.00 kg",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.00 kg",
+    "value": 5.0,
+    "decimals": 2,
+    "unit": "kg",
+    "context": "FEA, 42,592 quadratic tetrahedrons, 49.0 N ≈ 5.00 kg load):**   -",
+    "found": "tool_result"
+   },
+   {
+    "text": "50 MPa",
+    "value": 50.0,
+    "decimals": 0,
+    "unit": "MPa",
+    "context": "factor:** **8.07** (requirement: ≥ 2; PETG 50 MPa ÷",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.19 MPa",
+    "value": 6.19,
+    "decimals": 2,
+    "unit": "MPa",
+    "context": "50 MPa ÷ 99th-percentile von Mises stress of 6.19 MPa)   - **Max",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.605 mm",
+    "value": 0.605,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "stress of 6.19 MPa)   - **Max deflection:** **0.605 mm** -",
+    "found": "tool_result"
+   },
+   {
+    "text": "7.7 g",
+    "value": 7.7,
+    "decimals": 1,
+    "unit": "g",
+    "context": "**Print estimate (not a slicer result):** 7.7 g / 2.51 m of",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.51 m",
+    "value": 2.51,
+    "decimals": 2,
+    "unit": "m",
+    "context": "estimate (not a slicer result):** 7.7 g / 2.51 m of filament",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.2 mm",
+    "value": 1.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "g / 2.51 m of filament (assuming 3 perimeters ≈ 1.2 mm shell, 20 %",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 %",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "%",
+    "context": "filament (assuming 3 perimeters ≈ 1.2 mm shell, 20 % infill, 1.75",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.75 mm",
+    "value": 1.75,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "3 perimeters ≈ 1.2 mm shell, 20 % infill, 1.75 mm filament);",
+    "found": "tool_result"
+   },
+   {
+    "text": "969 mm²",
+    "value": 969.0,
+    "decimals": 0,
+    "unit": "mm²",
+    "context": "mm filament); best print orientation `+Z` up (969 mm² bed contact,",
+    "found": "tool_result"
+   },
+   {
+    "text": "32 mm²",
+    "value": 32.0,
+    "decimals": 0,
+    "unit": "mm²",
+    "context": "print orientation `+Z` up (969 mm² bed contact, 32 mm² of >45°",
+    "found": "tool_result"
+   },
+   {
+    "text": "45 °",
+    "value": 45.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "`+Z` up (969 mm² bed contact, 32 mm² of >45° overhang).",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/QZsglwTZuBDjKTXjnMSjgw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG Shelf L-Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 40.0,
+   "upright_height": 40.0,
+   "width": 25.0,
+   "thickness": 3.0,
+   "bend_radius": 2.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 3.0,
+   "gusset_size": 22.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 9 g",
+    "measured": "8.05 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 8.045316988243972,
+    "limit": 9
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 2 under 49.0 N (≈ 5.00 kg)",
+    "measured": "8.07",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (42,592 10-node quadratic tetrahedrons, 1.35 mm): tensile strength of PETG (50 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 8.073283482421047,
+    "limit": 2
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   }
+  ]
+ },
+ "outcome": "passed"
+}

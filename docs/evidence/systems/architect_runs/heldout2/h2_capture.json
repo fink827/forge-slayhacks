@@ -1,0 +1,114 @@
+{
+ "id": "h2_capture",
+ "kind": "combination",
+ "request": "I need a three-piece retaining sandwich: a 106 × 78 × 10 mm lower plate, a Ø68 × 7 mm round mask with a Ø36 mm clear center, and an 82 × 62 × 5 mm top cover. Center all three and clamp them together with four M3 screws through both upper pieces into the lower plate.",
+ "date": "2026-12-09",
+ "pass": false,
+ "missed": [
+  "no proposal passed FORGE's checks"
+ ],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 75915,
+ "seconds": 20.4,
+ "stopped_by": "its limit of 6 proposals",
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw 1': mask has no material around the screw's axis.",
+    "The joint 'Screw 2': mask has no material around the screw's axis.",
+    "The joint 'Screw 3': mask has no material around the screw's axis.",
+    "The joint 'Screw 4': mask has no material around the screw's axis."
+   ],
+   "advice": [
+    "mask is not where the screw's head should sit. At a motor's hole: mask does not cover the whole motor face, so make mask larger or move the motor further in from its edge. Elsewhere: mask is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw 1': mask has no material around the screw's axis.",
+    "The joint 'Screw 2': mask has no material around the screw's axis.",
+    "The joint 'Screw 3': mask has no material around the screw's axis.",
+    "The joint 'Screw 4': mask has no material around the screw's axis."
+   ],
+   "advice": [
+    "mask is not where the screw's head should sit. At a motor's hole: mask does not cover the whole motor face, so make mask larger or move the motor further in from its edge. Elsewhere: mask is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 3,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw 1': top_cover has no material around the screw's axis.",
+    "The joint 'Screw 2': top_cover has no material around the screw's axis.",
+    "The joint 'Screw 3': top_cover has no material around the screw's axis.",
+    "The joint 'Screw 4': top_cover has no material around the screw's axis."
+   ],
+   "advice": [
+    "top_cover is not where the screw's head should sit. At a motor's hole: top_cover does not cover the whole motor face, so make top_cover larger or move the motor further in from its edge. Elsewhere: top_cover is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 4,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw 1': mask has no material around the screw's axis.",
+    "The joint 'Screw 2': mask has no material around the screw's axis.",
+    "The joint 'Screw 3': mask has no material around the screw's axis.",
+    "The joint 'Screw 4': mask has no material around the screw's axis."
+   ],
+   "advice": [
+    "mask is not where the screw's head should sit. At a motor's hole: mask does not cover the whole motor face, so make mask larger or move the motor further in from its edge. Elsewhere: mask is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 5,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw 1': top_cover has no material around the screw's axis.",
+    "The joint 'Screw 2': top_cover has no material around the screw's axis.",
+    "The joint 'Screw 3': top_cover has no material around the screw's axis.",
+    "The joint 'Screw 4': top_cover has no material around the screw's axis."
+   ],
+   "advice": [
+    "top_cover is not where the screw's head should sit. At a motor's hole: top_cover does not cover the whole motor face, so make top_cover larger or move the motor further in from its edge. Elsewhere: top_cover is too small to reach there (make it larger), or it is not on the +z side of the joint's `at` (use another interface or set `reverse`)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 6,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw 1': lower_plate has no material behind top_cover.top for the screw to thread into.",
+    "The joint 'Screw 2': lower_plate has no material behind top_cover.top for the screw to thread into.",
+    "The joint 'Screw 3': lower_plate has no material behind top_cover.top for the screw to thread into.",
+    "The joint 'Screw 4': lower_plate has no material behind top_cover.top for the screw to thread into."
+   ],
+   "advice": [
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at top_cover.top, or put `at` on the face of lower_plate that touches the clamped part (for a spacer `lower_plate.top` or `lower_plate.bottom`), so the screw is where lower_plate is."
+   ],
+   "parts": 3
+  }
+ ],
+ "notes": [],
+ "checks": [],
+ "spec": null,
+ "full_credit": false
+}

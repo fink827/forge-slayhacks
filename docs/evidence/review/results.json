@@ -1,0 +1,1113 @@
+{
+ "summary": {
+  "seed": 20261201,
+  "n_per_template": 30,
+  "templates": 16,
+  "drawn": 480,
+  "accepted": 225,
+  "built": 225,
+  "refused_by_kernel": 0,
+  "crashed": 0,
+  "designs_with_issues": 148,
+  "issues_before": 263,
+  "issues_after_fix_all": 188,
+  "designs_clean_after_fix_all": 27,
+  "fixes_kept": 63,
+  "fixes_kept_measured": 19,
+  "fixes_tried_not_kept": 4,
+  "checks_fixed": 75,
+  "kept_fix_whose_check_does_not_pass": 0,
+  "designs_with_a_check_worse_after_fix_all": 0,
+  "left_decision": 84,
+  "left_no_fix": 104,
+  "decisions_tried": 80,
+  "decisions_kept": 68,
+  "decisions_not_kept": 12,
+  "decisions_kept_but_check_not_passing": 0,
+  "decisions_kept_with_an_unannounced_check_worse": 0,
+  "decisions_crashed": 0,
+  "median_fix_all_seconds": 2.12,
+  "max_fix_all_seconds": 11.91,
+  "wall_seconds": 427.1,
+  "load_average": [
+   17.5,
+   12.4,
+   9.9
+  ]
+ },
+ "per_template": {
+  "wheel": {
+   "drawn": 30,
+   "accepted": 6,
+   "built": 6,
+   "with_issues": 3,
+   "issues_before": 4,
+   "issues_after": 1,
+   "fixes_kept": 3,
+   "not_kept": 0,
+   "decisions_tried": 1,
+   "decisions_kept": 1
+  },
+  "bracket": {
+   "drawn": 30,
+   "accepted": 7,
+   "built": 7,
+   "with_issues": 1,
+   "issues_before": 1,
+   "issues_after": 1,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 1,
+   "decisions_kept": 1
+  },
+  "enclosure": {
+   "drawn": 30,
+   "accepted": 17,
+   "built": 17,
+   "with_issues": 11,
+   "issues_before": 19,
+   "issues_after": 10,
+   "fixes_kept": 6,
+   "not_kept": 0,
+   "decisions_tried": 3,
+   "decisions_kept": 1
+  },
+  "spur_gear": {
+   "drawn": 30,
+   "accepted": 15,
+   "built": 15,
+   "with_issues": 3,
+   "issues_before": 3,
+   "issues_after": 3,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 0,
+   "decisions_kept": 0
+  },
+  "shaft_coupler": {
+   "drawn": 30,
+   "accepted": 10,
+   "built": 10,
+   "with_issues": 5,
+   "issues_before": 8,
+   "issues_after": 3,
+   "fixes_kept": 4,
+   "not_kept": 0,
+   "decisions_tried": 3,
+   "decisions_kept": 2
+  },
+  "mounting_plate": {
+   "drawn": 30,
+   "accepted": 8,
+   "built": 8,
+   "with_issues": 3,
+   "issues_before": 4,
+   "issues_after": 4,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 4,
+   "decisions_kept": 4
+  },
+  "gear_pair": {
+   "drawn": 30,
+   "accepted": 16,
+   "built": 16,
+   "with_issues": 6,
+   "issues_before": 8,
+   "issues_after": 8,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 2,
+   "decisions_kept": 2
+  },
+  "timing_pulley": {
+   "drawn": 30,
+   "accepted": 22,
+   "built": 22,
+   "with_issues": 22,
+   "issues_before": 56,
+   "issues_after": 46,
+   "fixes_kept": 10,
+   "not_kept": 3,
+   "decisions_tried": 21,
+   "decisions_kept": 19
+  },
+  "belt_drive": {
+   "drawn": 30,
+   "accepted": 21,
+   "built": 21,
+   "with_issues": 21,
+   "issues_before": 49,
+   "issues_after": 49,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 6,
+   "decisions_kept": 4
+  },
+  "bearing_housing": {
+   "drawn": 30,
+   "accepted": 15,
+   "built": 15,
+   "with_issues": 11,
+   "issues_before": 15,
+   "issues_after": 4,
+   "fixes_kept": 11,
+   "not_kept": 1,
+   "decisions_tried": 1,
+   "decisions_kept": 1
+  },
+  "motor_mount": {
+   "drawn": 30,
+   "accepted": 8,
+   "built": 8,
+   "with_issues": 3,
+   "issues_before": 3,
+   "issues_after": 0,
+   "fixes_kept": 3,
+   "not_kept": 0,
+   "decisions_tried": 0,
+   "decisions_kept": 0
+  },
+  "sheet_metal_bracket": {
+   "drawn": 30,
+   "accepted": 19,
+   "built": 19,
+   "with_issues": 13,
+   "issues_before": 17,
+   "issues_after": 8,
+   "fixes_kept": 9,
+   "not_kept": 0,
+   "decisions_tried": 7,
+   "decisions_kept": 6
+  },
+  "snap_fit": {
+   "drawn": 30,
+   "accepted": 26,
+   "built": 26,
+   "with_issues": 23,
+   "issues_before": 43,
+   "issues_after": 25,
+   "fixes_kept": 12,
+   "not_kept": 0,
+   "decisions_tried": 11,
+   "decisions_kept": 11
+  },
+  "hinge": {
+   "drawn": 30,
+   "accepted": 16,
+   "built": 16,
+   "with_issues": 16,
+   "issues_before": 22,
+   "issues_after": 22,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 17,
+   "decisions_kept": 14
+  },
+  "standoff": {
+   "drawn": 30,
+   "accepted": 9,
+   "built": 9,
+   "with_issues": 7,
+   "issues_before": 11,
+   "issues_after": 4,
+   "fixes_kept": 5,
+   "not_kept": 0,
+   "decisions_tried": 3,
+   "decisions_kept": 2
+  },
+  "custom": {
+   "drawn": 30,
+   "accepted": 10,
+   "built": 10,
+   "with_issues": 0,
+   "issues_before": 0,
+   "issues_after": 0,
+   "fixes_kept": 0,
+   "not_kept": 0,
+   "decisions_tried": 0,
+   "decisions_kept": 0
+  }
+ },
+ "not_kept": {
+  "enclosure.min_radius (decision): warn": 2,
+  "shaft_coupler.min_radius (decision): warn": 1,
+  "timing_pulley.wall_raycast: fail": 1,
+  "timing_pulley.hub_wall: worse": 1,
+  "timing_pulley.min_radius (decision): warn": 2,
+  "timing_pulley.wall_raycast: warn": 1,
+  "belt_drive.teeth_mesh (decision): worse": 1,
+  "belt_drive.small (decision): worse": 1,
+  "bearing_housing.wall_raycast: warn": 1,
+  "sheet_metal_bracket.hole_bend_end (decision): worse": 1,
+  "hinge.knuckle_bearing (decision): worse": 3,
+  "standoff.wall_raycast (decision): warn": 1
+ },
+ "left": {
+  "wheel.min_radius (decision)": 1,
+  "bracket.edge_dist (decision)": 1,
+  "enclosure.min_radius (none)": 7,
+  "enclosure.min_radius (decision)": 3,
+  "spur_gear.wall_raycast (none)": 3,
+  "shaft_coupler.min_radius (decision)": 3,
+  "mounting_plate.edge (decision)": 3,
+  "mounting_plate.min_radius (decision)": 1,
+  "gear_pair.wall_raycast (none)": 6,
+  "gear_pair.tooth (decision)": 2,
+  "timing_pulley.wall_raycast (none)": 11,
+  "timing_pulley.min_radius (none)": 7,
+  "timing_pulley.teeth (decision)": 1,
+  "timing_pulley.orientation (decision)": 12,
+  "timing_pulley.land (none)": 4,
+  "timing_pulley.wall_raycast (decision)": 2,
+  "timing_pulley.min_radius (decision)": 7,
+  "timing_pulley.hub_wall (decision)": 1,
+  "timing_pulley.root_wall (decision)": 1,
+  "belt_drive.teeth_mesh (decision)": 4,
+  "belt_drive.small (decision)": 2,
+  "belt_drive.orientation (none)": 21,
+  "belt_drive.wall_raycast (none)": 13,
+  "belt_drive.min_radius (none)": 9,
+  "bearing_housing.wall_raycast (decision)": 1,
+  "bearing_housing.wall_raycast (none)": 2,
+  "bearing_housing.min_radius (decision)": 1,
+  "sheet_metal_bracket.hole_bend_base (decision)": 1,
+  "sheet_metal_bracket.hole_bend_upright (decision)": 2,
+  "sheet_metal_bracket.hole_bend_end (decision)": 3,
+  "sheet_metal_bracket.wall_raycast (none)": 1,
+  "sheet_metal_bracket.bend_radius (decision)": 1,
+  "snap_fit.snap_strain (decision)": 11,
+  "snap_fit.wall_raycast (none)": 10,
+  "snap_fit.min_radius (none)": 4,
+  "hinge.knuckle_bearing (decision)": 15,
+  "hinge.wall_raycast (follows)": 3,
+  "hinge.min_radius (decision)": 2,
+  "hinge.orientation (none)": 2,
+  "standoff.min_radius (none)": 1,
+  "standoff.engagement (decision)": 2,
+  "standoff.wall_raycast (decision)": 1
+ },
+ "scenarios": [
+  {
+   "name": "Wheel as first built (centred web)",
+   "template": "wheel",
+   "params": {},
+   "status": "ok",
+   "seconds": 1.34,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 7,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 8,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "orientation",
+     "text": "Web position center \u2192 flush",
+     "verify": "rebuild"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "orientation",
+     "title": "Print orientation",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Wheel with an 11 mm bore and a 1.5 mm web",
+   "template": "wheel",
+   "params": {
+    "bore_diameter": 11.0,
+    "bore_type": "round",
+    "web_thickness": 1.5
+   },
+   "status": "ok",
+   "seconds": 2.54,
+   "issues_before": 3,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 5,
+     "warn": 3,
+     "fail": 0
+    },
+    "after": {
+     "pass": 8,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 3,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "hub_wall",
+     "text": "Hub diameter 14 \u2192 15.1 mm",
+     "verify": "checked"
+    },
+    {
+     "id": "web",
+     "text": "Web thickness 1.5 \u2192 2 mm",
+     "verify": "checked"
+    },
+    {
+     "id": "orientation",
+     "text": "Web position center \u2192 flush",
+     "verify": "rebuild"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "hub_wall",
+     "title": "Hub wall around bore",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "web",
+     "title": "Web thickness",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "orientation",
+     "title": "Print orientation",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Enclosure with 1.2 mm walls and a 1 mm floor",
+   "template": "enclosure",
+   "params": {
+    "wall": 1.2,
+    "floor": 1.0
+   },
+   "status": "ok",
+   "seconds": 4.21,
+   "issues_before": 3,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 6,
+     "warn": 3,
+     "fail": 0
+    },
+    "after": {
+     "pass": 9,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 3,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "wall",
+     "text": "Wall thickness 1.2 \u2192 1.6 mm",
+     "verify": "checked"
+    },
+    {
+     "id": "floor",
+     "text": "Floor thickness 1 \u2192 1.2 mm",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "wall",
+     "title": "Wall thickness",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "floor",
+     "title": "Floor thickness",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "wall_raycast",
+     "title": "Measured minimum wall (ray-cast)",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Bracket 1.5 mm thick with a sharp inside corner",
+   "template": "bracket",
+   "params": {
+    "thickness": 1.5,
+    "bend_radius": 0.0
+   },
+   "status": "ok",
+   "seconds": 1.89,
+   "issues_before": 2,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 5,
+     "warn": 2,
+     "fail": 0
+    },
+    "after": {
+     "pass": 7,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 2,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "thickness",
+     "text": "Thickness 1.5 \u2192 2 mm",
+     "verify": "checked"
+    },
+    {
+     "id": "bend",
+     "text": "Inner bend radius 0 \u2192 1 mm",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "thickness",
+     "title": "Plate thickness",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "bend",
+     "title": "Inner corner stress relief",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Shaft coupler as first built",
+   "template": "shaft_coupler",
+   "params": {},
+   "status": "ok",
+   "seconds": 1.57,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 5,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 6,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "wall_raycast",
+     "text": "Length 25 \u2192 25.2 mm",
+     "verify": "search"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "wall_raycast",
+     "title": "Measured minimum wall (ray-cast)",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Bearing housing with a 2 mm wall and no lip",
+   "template": "bearing_housing",
+   "params": {
+    "wall": 2.0,
+    "lip_thickness": 0.0
+   },
+   "status": "ok",
+   "seconds": 0.9,
+   "issues_before": 2,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 4,
+     "warn": 2,
+     "fail": 0
+    },
+    "after": {
+     "pass": 6,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 2,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "wall",
+     "text": "Radial wall 2 \u2192 3 mm",
+     "verify": "checked"
+    },
+    {
+     "id": "lip",
+     "text": "Lip thickness 0 \u2192 1.5 mm",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "wall",
+     "title": "Radial wall around bearing",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "lip",
+     "title": "Lip bears on the outer race only",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Snap-fit clip with a sharp root",
+   "template": "snap_fit",
+   "params": {
+    "root_fillet": 0.0
+   },
+   "status": "ok",
+   "seconds": 0.46,
+   "issues_before": 2,
+   "issues_after": 1,
+   "counts": {
+    "before": {
+     "pass": 3,
+     "warn": 2,
+     "fail": 0
+    },
+    "after": {
+     "pass": 5,
+     "warn": 1,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 1,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "root_fillet",
+     "text": "Root fillet 0 \u2192 1 mm",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "root_fillet",
+     "title": "Root fillet",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    },
+    {
+     "id": "wall_raycast",
+     "title": "Measured minimum wall (ray-cast)",
+     "before": "warn",
+     "after": "warn",
+     "outcome": "open"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [
+    {
+     "id": "wall_raycast",
+     "status": "warn",
+     "kind": "none"
+    }
+   ],
+   "decisions": []
+  },
+  {
+   "name": "Mounting plate 1.5 mm thick",
+   "template": "mounting_plate",
+   "params": {
+    "thickness": 1.5
+   },
+   "status": "ok",
+   "seconds": 0.74,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 5,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 6,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "thickness",
+     "text": "Thickness 1.5 \u2192 2 mm",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "thickness",
+     "title": "Plate thickness",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Motor mount with a 5 mm motor screw",
+   "template": "motor_mount",
+   "params": {
+    "screw_length": 5.0
+   },
+   "status": "ok",
+   "seconds": 4.86,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 7,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 8,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "screw",
+     "text": "Motor screw length: the ISO 4762 length that fits this plate",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "screw",
+     "title": "Motor screw length",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Sheet-metal bracket with a 1 mm inside radius",
+   "template": "sheet_metal_bracket",
+   "params": {
+    "bend_radius": 1.0
+   },
+   "status": "ok",
+   "seconds": 0.64,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 7,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 8,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "bend_radius",
+     "text": "Inside bend radius 1 \u2192 2 mm",
+     "verify": "checked"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "bend_radius",
+     "title": "Inside bend radius",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Standoff as first built",
+   "template": "standoff",
+   "params": {},
+   "status": "ok",
+   "seconds": 0.22,
+   "issues_before": 1,
+   "issues_after": 1,
+   "counts": {
+    "before": {
+     "pass": 6,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 6,
+     "warn": 1,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 0,
+    "improved": 0,
+    "open": 1,
+    "worse": 0
+   },
+   "steps": [],
+   "rejected": [],
+   "table": [
+    {
+     "id": "engagement",
+     "title": "Thread engagement",
+     "before": "warn",
+     "after": "warn",
+     "outcome": "open"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [
+    {
+     "id": "engagement",
+     "status": "warn",
+     "kind": "decision"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "engagement",
+     "text": "Length 10 \u2192 10.2 mm, Hole depth 4 \u2192 4.5 mm",
+     "kept": true,
+     "broken": false,
+     "worse": [],
+     "why_not": null
+    }
+   ]
+  },
+  {
+   "name": "Timing pulley as first built (GT2, 20 teeth)",
+   "template": "timing_pulley",
+   "params": {},
+   "status": "ok",
+   "seconds": 3.7,
+   "issues_before": 3,
+   "issues_after": 3,
+   "counts": {
+    "before": {
+     "pass": 5,
+     "warn": 1,
+     "fail": 2
+    },
+    "after": {
+     "pass": 5,
+     "warn": 1,
+     "fail": 2
+    }
+   },
+   "outcomes": {
+    "fixed": 0,
+    "improved": 0,
+    "open": 3,
+    "worse": 0
+   },
+   "steps": [],
+   "rejected": [],
+   "table": [
+    {
+     "id": "land",
+     "title": "Land between grooves",
+     "before": "fail",
+     "after": "fail",
+     "outcome": "open"
+    },
+    {
+     "id": "wall_raycast",
+     "title": "Measured minimum wall (ray-cast)",
+     "before": "fail",
+     "after": "fail",
+     "outcome": "open"
+    },
+    {
+     "id": "orientation",
+     "title": "Print orientation",
+     "before": "warn",
+     "after": "warn",
+     "outcome": "open"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [
+    {
+     "id": "land",
+     "status": "fail",
+     "kind": "none"
+    },
+    {
+     "id": "wall_raycast",
+     "status": "fail",
+     "kind": "none"
+    },
+    {
+     "id": "orientation",
+     "status": "warn",
+     "kind": "decision"
+    }
+   ],
+   "decisions": [
+    {
+     "id": "orientation",
+     "text": "Flanges on \u2192 off",
+     "kept": true,
+     "broken": false,
+     "worse": [],
+     "why_not": null
+    }
+   ]
+  },
+  {
+   "name": "Bearing housing with a 0.9 mm lip",
+   "template": "bearing_housing",
+   "params": {
+    "lip_thickness": 0.9
+   },
+   "status": "ok",
+   "seconds": 0.86,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 5,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 6,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "wall_raycast",
+     "text": "Lip thickness 0.9 \u2192 1.2 mm",
+     "verify": "rebuild"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "wall_raycast",
+     "title": "Measured minimum wall (ray-cast)",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  },
+  {
+   "name": "Bracket with a 0.9 mm gusset",
+   "template": "bracket",
+   "params": {
+    "gusset": true,
+    "gusset_thickness": 0.9
+   },
+   "status": "ok",
+   "seconds": 1.81,
+   "issues_before": 1,
+   "issues_after": 0,
+   "counts": {
+    "before": {
+     "pass": 6,
+     "warn": 1,
+     "fail": 0
+    },
+    "after": {
+     "pass": 7,
+     "warn": 0,
+     "fail": 0
+    }
+   },
+   "outcomes": {
+    "fixed": 1,
+    "improved": 0,
+    "open": 0,
+    "worse": 0
+   },
+   "steps": [
+    {
+     "id": "wall_raycast",
+     "text": "Gusset thickness 0.9 \u2192 1.2 mm",
+     "verify": "rebuild"
+    }
+   ],
+   "rejected": [],
+   "table": [
+    {
+     "id": "wall_raycast",
+     "title": "Measured minimum wall (ray-cast)",
+     "before": "warn",
+     "after": "pass",
+     "outcome": "fixed"
+    }
+   ],
+   "broken_promises": [],
+   "worse": [],
+   "left": [],
+   "decisions": []
+  }
+ ],
+ "problems": []
+}

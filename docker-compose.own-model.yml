@@ -1,0 +1,75 @@
+# FORGE's own small model, served by llama.cpp beside the website. Optional: without this file nothing about it is
+# switched on. docs/OWN_MODEL_SERVING.md has the steps; on the server, with the model file in ./models:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml -f docker-compose.own-model.yml up -d
+#
+# Off again, without touching the site (the page stops offering it within seconds):
+#
+#   docker stop forge-own-model
+services:
+  backend:
+    environment:
+      FORGE_OWN_MODEL_URL: http://own-model:8080
+      # what the page calls it: set it together with FORGE_OWN_MODEL_FILE
+      FORGE_OWN_MODEL_NAME: ${FORGE_OWN_MODEL_NAME:-}
+      FORGE_OWN_SECONDS: ${FORGE_OWN_SECONDS:-180}
+    networks: [default, own-model]
+  own-model:
+    container_name: forge-own-model
+    # One fixed build, by number and by fingerprint. FORGE's requests and grammar were tried against b12774 on a Mac; that
+    # number has no image, and b12808 is the next one that has (looked up on 2026-12-20). Never use a moving tag here.
+    image: ghcr.io/ggml-org/llama.cpp:${FORGE_LLAMA_TAG:-server-b12808@sha256:535b0b2eb8e184668698ebe8204f86ed5e57825965fc5b81b9992c556822e6b9}
+    command:
+      - --model
+      - /models/${FORGE_OWN_MODEL_FILE:?set FORGE_OWN_MODEL_FILE to the name of the GGUF file in ./models}
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - --ctx-size        # a request, one earlier proposal, FORGE's reply and an answer take under 2,500 tokens
+      - "4096"
+      - --parallel        # FORGE asks one question at a time
+      - "1"
+      - --predict         # FORGE asks for 1000 at most; this is the server's own ceiling
+      - "1024"
+      - --threads
+      - ${FORGE_OWN_THREADS:-1}
+      - --threads-batch
+      - ${FORGE_OWN_THREADS:-1}
+      - --poll            # never spin while waiting for work
+      - "0"
+      - --cache-ram       # no store of old prompts in memory
+      - "0"
+      - --spec-type       # speculation without a second model. "none" won every measurement on 2 CPU threads: see docs/OWN_MODEL_SERVING.md
+      - ${FORGE_OWN_SPEC:-none}
+      - --no-webui
+      - --offline
+    # The app always wins. cpu_shares 2 is the lowest weight there is (an ordinary container has 1024): the model gets
+    # what the others leave over. `cpus` also leaves it at most one of the two, so a visitor's build never starts on a
+    # machine that is full. Past mem_limit, or when the whole machine runs out, this process is ended first.
+    cpu_shares: 2
+    cpus: ${FORGE_OWN_CPUS:-1.0}
+    mem_limit: ${FORGE_OWN_MEMORY:-1536m}
+    memswap_limit: ${FORGE_OWN_MEMORY:-1536m}
+    oom_score_adj: 1000
+    pids_limit: 128
+    volumes: ["${FORGE_OWN_MODEL_DIR:-./models}:/models:ro"]
+    # no port on the machine and no way out to the internet: only the backend can reach it
+    networks: [own-model]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+    restart: unless-stopped
+    logging:
+      driver: local
+      options: { max-size: "10m", max-file: "3" }
+networks:
+  own-model:
+    internal: true

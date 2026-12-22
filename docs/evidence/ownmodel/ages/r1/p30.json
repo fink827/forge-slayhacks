@@ -1,0 +1,19 @@
+{
+ "n": 1,
+ "answer": "from gear_reduction\npinion: module=1.5\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nduty load_torque_ncm=60",
+ "kind": "spec",
+ "reason": "",
+ "error": "",
+ "built": true,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "grade": {
+  "pass": false,
+  "declined": false,
+  "why": [
+   "box: 0 of 1 parts with box [100, 14, None] ({'tpl': 'custom', 'shape': 'box'})"
+  ]
+ },
+ "seconds": 65.8
+}

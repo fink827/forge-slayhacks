@@ -1,0 +1,291 @@
+{
+ "ages": [
+  {
+   "id": "r0",
+   "label": "Before training"
+  },
+  {
+   "id": "r1",
+   "label": "After round 1"
+  },
+  {
+   "id": "r2",
+   "label": "After round 2"
+  },
+  {
+   "id": "r6",
+   "label": "After round 6"
+  }
+ ],
+ "requests": [
+  {
+   "id": "p30",
+   "title": "Gearbox with an arm",
+   "request": "3:1 gear reduction with module 1.5 gears on a StepperOnline NEMA 17, and on the output shaft a flat arm 100 mm long and 14 mm wide. It has to give 60 N·cm.",
+   "answers": [
+    {
+     "age": "r0",
+     "right": false,
+     "text": "To achieve a torque of 60 N·cm (0.6 Nm) with a 3:1 gear reduction and a 1.5 mm module, the output shaft must be designed to handle a maximum torque of 0.6 Nm.\n\nFirst, calculate the required output torque:\n$T_{out} = T_{in} \\times \\text{Gear Ratio} = 60 \\text{ N}\\cdot\\text{cm} \\times 3 = 180 \\text{ N}\\cdot\\text{cm}$.\n\nNext, determine the required output diameter ($d_{out}$) using the formula $T = \\frac{1}{2} \\times \\text{Torque} \\times \\text{Diameter}$:\n$180 = \\frac{1}{2} \\times 60 \\times d_{out}$\n$d_{out} = \\frac{360}{60} = 6 \\text{ cm}$.\n\nFinally, calculate the required output radius ($r_{out}$) and diameter ($d_{out}$):\n$r_{out} = \\frac{d_{out}}{2} = 3 \\text{ cm}$.\n\nThe output shaft must be a 3 cm diameter shaft. To ensure the 1.5 mm module fits, the shaft diameter must be at least 1.5 mm larger than the module size.\nShaft Diameter = $1.5 \\text{ mm} + 1.5 \\text{ mm} = 3 \\text{ mm}$.\n\nThe output shaft must also be long enough to accommodate the 100 mm arm. The arm is 100 mm long, so the shaft must extend at least 100 mm beyond the arm.\nShaft Length = $100 \\text{ mm} + 3 \\text{ mm} = 103 \\text{ mm}$.\n\n**Final Answer:**\nShaft Diameter: 3 mm\nShaft Length: 103 mm",
+     "cut": false,
+     "why": [
+      "Line 1: 'To achieve a torque of 60 N·cm (0.6 Nm) with a 3:1 gear reduction and a 1.5 mm m' is no statement: expected `id: shape …`, `a.x > b.y`, `a.x = b.y` or one of name, from, ground, link, bolt, pass, setscrew, feature, duty, drop, cannot."
+     ],
+     "kind": "unread",
+     "line": "It had never been shown the shorthand FORGE reads, so it fails at the first line. Nothing is built."
+    },
+    {
+     "age": "r1",
+     "right": false,
+     "text": "from gear_reduction\npinion: module=1.5\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nduty load_torque_ncm=60",
+     "cut": false,
+     "why": [
+      "box: 0 of 1 parts with box [100, 14, None] ({'tpl': 'custom', 'shape': 'box'})"
+     ],
+     "kind": "built",
+     "line": "There is no arm 100 mm long and 14 mm wide.",
+     "parts": 25,
+     "size_mm": [
+      141,
+      90,
+      93
+     ],
+     "focus": [],
+     "runs": false
+    },
+    {
+     "age": "r2",
+     "right": true,
+     "text": "from gear_reduction\npinion: module=1.5\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nshaft: height=back.height+spacer_1.height+front.height+16\narm: box petg length=100 width=14 height=10\nshaft.axis > arm.bottom +back.height+spacer_1.height+front.height+4\npass shaft.axis thru arm c=0.1\nduty load_torque_ncm=60",
+     "cut": false,
+     "why": [],
+     "kind": "built",
+     "line": "Everything asked for was measured on it.",
+     "parts": 26,
+     "size_mm": [
+      141,
+      90,
+      94
+     ],
+     "focus": [],
+     "runs": true
+    },
+    {
+     "age": "r6",
+     "right": true,
+     "text": "from gear_reduction\ngear: teeth=54\nback: length=pinion.module*(pinion.teeth+gear.teeth+2)+30 width=max(84,gear.module*(gear.teeth+2)+6)\nshaft: height=back.height+spacer_1.height+front.height+16\narm: box petg length=100 width=14 height=10\nshaft.axis > arm.bottom +back.height+spacer_1.height+front.height+4\npass shaft.axis thru arm c=0.1\nduty load_torque_ncm=60",
+     "cut": false,
+     "why": [],
+     "kind": "built",
+     "line": "Everything asked for was measured on it.",
+     "parts": 26,
+     "size_mm": [
+      141,
+      90,
+      94
+     ],
+     "focus": [],
+     "runs": true
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "title": "Shelf on six posts",
+   "request": "Need a little shelf for my electronics: two plates 14 x 6 cm and 4 mm thick, 28 mm apart, held together by six standoffs with a screw at each end of every standoff.",
+   "answers": [
+    {
+     "age": "r0",
+     "right": false,
+     "text": "**\"Screwed-Plate Shelf\"**\n*   **Dimensions:** 14 x 6 cm x 4 mm\n*   **Mounting:** 6 standoffs (screwed at each end)\n*   **Gap:** 28 mm\n*   **Material:** Steel (implied by \"plates\")\n*   **Assembly:** 1.\n*   **Usage:** Electronics storage.",
+     "cut": false,
+     "why": [
+      "Line 1: '**\"Screwed-Plate Shelf\"**' is no statement: expected `id: shape …`, `a.x > b.y`, `a.x = b.y` or one of name, from, ground, link, bolt, pass, setscrew, feature, duty, drop, cannot."
+     ],
+     "kind": "unread",
+     "line": "It had never been shown the shorthand FORGE reads, so it fails at the first line. Nothing is built."
+    },
+    {
+     "age": "r1",
+     "right": false,
+     "text": "name Two plates\nlower: plate petg length=140 width=60 thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=4 corner_holes=no\npost_*4: cylinder petg diameter=10 height=28\nlower.top > post_*.bottom corners=upper.length/2-8,upper.width/2-8\nlower.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*",
+     "cut": false,
+     "why": [
+      "count: 4 of {'shape': ['cylinder', 'tube']}, wanted exactly 6",
+      "screws: 8 screws {'n': 12, 'into': {'shape': ['cylinder', 'tube']}}, wanted exactly 12"
+     ],
+     "kind": "built",
+     "line": "4 posts, not 6. 8 screws, not 12.",
+     "parts": 14,
+     "size_mm": [
+      140,
+      60,
+      42
+     ],
+     "focus": [],
+     "runs": false
+    },
+    {
+     "age": "r2",
+     "right": true,
+     "text": "name Two plates\nlower: plate petg length=140 width=60 thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=4 corner_holes=no\npost_*6: cylinder petg diameter=10 height=28\nlower.top > post_*.bottom at=upper.length/2-8,upper.width/2-8;0,upper.width/2-8;-(upper.length/2-8),upper.width/2-8;upper.length/2-8,-(upper.width/2-8);0,-(upper.width/2-8);-(upper.length/2-8),-(upper.width/2-8)\nlower.top > upper.bottom +post_1.height\nbolt post_*.bottom M3 thru lower into post_*\nbolt post_*.top M3 thru upper into post_*",
+     "cut": false,
+     "why": [],
+     "kind": "built",
+     "line": "Everything asked for was measured on it.",
+     "parts": 20,
+     "size_mm": [
+      140,
+      60,
+      42
+     ],
+     "focus": [],
+     "runs": false
+    },
+    {
+     "age": "r6",
+     "right": true,
+     "text": "name Two plates on standoffs\nlower: plate petg length=140 width=60 thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=lower.thickness corner_holes=no\nstandoff_*6: cylinder petg diameter=12 height=28\nlower.top > standoff_*.bottom at=(lower.length/2-9),lower.width/2-9;0,lower.width/2-9;-(lower.length/2-9),lower.width/2-9;(lower.length/2-9),-(lower.width/2-9);0,-(lower.width/2-9);-(lower.length/2-9),-(lower.width/2-9)\nlower.top > upper.bottom +standoff_1.height\nbolt standoff_*.bottom M3 thru lower into standoff_*\nbolt standoff_*.top M3 thru upper into standoff_*",
+     "cut": false,
+     "why": [],
+     "kind": "built",
+     "line": "Everything asked for was measured on it.",
+     "parts": 20,
+     "size_mm": [
+      140,
+      60,
+      42
+     ],
+     "focus": [],
+     "runs": false
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "title": "Two motors, two arms",
+   "request": "Two NEMA 17 motors 70 mm apart (shaft to shaft) on one 16 x 6 cm plate, and each turns its own 80 mm arm.",
+   "answers": [
+    {
+     "age": "r0",
+     "right": false,
+     "text": "**MACHINE DESIGN: TWO-ARMED NEMA 17 MOTOR PLATE**\n\n**1. OVERALL DIMENSIONS & PLATE SPECIFICATIONS**\n*   **Plate:** 16 x 6 cm (160 x 60 mm)\n*   **Mounting:** 2 NEMA 17 motors (70 mm shaft-to-shaft spacing)\n*   **Arm Length:** 80 mm (per motor)\n*   **Total Length:** 160 mm + 80 mm = **240 mm**\n*   **Total Width:** 60 mm\n*   **Total Height:** 60 mm\n*   **Total Thickness:** 60 mm\n*   **Total Width (Front to Back):** 240 mm\n*   **Total Height (Front to Back):** 60 mm\n*   **Total Length (Front to Back):** 240 mm\n\n**2. PLATE STRUCTURE & MOUNTING**\n*   **Layout:** Two identical NEMA 17 motors mounted side-by-side on the 16 x 6 cm plate.\n*   **Mounting Method:**\n    *   **Option A (Standard):** Mount motors on the plate using standard NEMA 17 mounting holes (typically 12mm diameter).\n    *   **Option B (Custom):** If using custom mounting plates, ensure the 70 mm gap is maintained between the motor shafts.\n*   **Mounting Hardware:**\n    *   **Mounting Plates:** 16 x 6 cm plates with 12mm mounting holes.\n    *   **Mounting Screws:** 12mm diameter, 10mm thread pitch, 10mm length.\n    *   **Mounting Bolts:** 12mm diameter, 10mm length, 10mm thread pitch.\n    *   **Mounting Pins:** 12mm diamete",
+     "cut": true,
+     "why": [
+      "Line 1: '**MACHINE DESIGN: TWO-ARMED NEMA 17 MOTOR PLATE**' is no statement: expected `id: shape …`, `a.x > b.y`, `a.x = b.y` or one of name, from, ground, link, bolt, pass, setscrew, feature, duty, drop, cannot."
+     ],
+     "kind": "unread",
+     "line": "It had never been shown the shorthand FORGE reads, so it fails at the first line. Nothing is built."
+    },
+    {
+     "age": "r1",
+     "right": false,
+     "text": "name Plate with motors and arm\nplate: plate petg length=160 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\narm_*2: box petg length=80 width=20 height=10\nplate.top > motor_*.face at=-35,0;35,0\nmotor_*.shaft > arm_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru arm_* c=0.1",
+     "cut": false,
+     "why": [
+      "a check failed: Interference between parts: 1 pair of parts overlap: arm_1 and arm_2 by 2000.00 mm³"
+     ],
+     "kind": "built",
+     "line": "Arm 1 and arm 2 run into each other.",
+     "parts": 13,
+     "size_mm": [
+      160,
+      60,
+      64
+     ],
+     "focus": [
+      "arm_1",
+      "arm_2"
+     ],
+     "runs": false
+    },
+    {
+     "age": "r2",
+     "right": false,
+     "text": "name Plate with motors and arm\nplate: plate petg length=160 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\narm_*2: box petg length=80 width=20 height=10\nplate.bottom > motor_*.face at=-40,0;40,0\nmotor_*.shaft > arm_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru arm_* c=0.1",
+     "cut": false,
+     "why": [
+      "apart: axes are 80.0 mm apart, wanted 70"
+     ],
+     "kind": "built",
+     "line": "The shafts are 80 mm apart, not 70.",
+     "parts": 13,
+     "size_mm": [
+      160,
+      60,
+      64
+     ],
+     "focus": [],
+     "runs": false
+    },
+    {
+     "age": "r6",
+     "right": false,
+     "text": "name Plate with motors and arm\nplate: plate petg length=160 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\narm_*2: box petg length=80 width=20 height=10\nplate.bottom > motor_*.face at=-40,0;40,0\nmotor_*.shaft > arm_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru arm_* c=0.1",
+     "cut": false,
+     "why": [
+      "apart: axes are 80.0 mm apart, wanted 70"
+     ],
+     "kind": "built",
+     "line": "The shafts are 80 mm apart, not 70.",
+     "parts": 13,
+     "size_mm": [
+      160,
+      60,
+      64
+     ],
+     "focus": [],
+     "runs": false
+    }
+   ]
+  },
+  {
+   "id": "p36",
+   "title": "Latch with a solenoid",
+   "request": "A door latch that a 12 V solenoid pulls back, 10 mm stroke, on a 6 cm plate",
+   "answers": [
+    {
+     "age": "r0",
+     "right": false,
+     "text": "SOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLA",
+     "cut": true,
+     "why": [
+      "no explicit decline"
+     ],
+     "kind": "unread",
+     "line": "It had never been shown the shorthand FORGE reads, so it fails at the first line. Nothing is built."
+    },
+    {
+     "age": "r1",
+     "right": true,
+     "text": "cannot FORGE's parts include no solenoids",
+     "cut": false,
+     "why": [],
+     "kind": "declined",
+     "line": "This can’t be made from FORGE’s parts.",
+     "said": "FORGE's parts include no solenoids"
+    },
+    {
+     "age": "r2",
+     "right": true,
+     "text": "cannot FORGE's parts include no solenoids",
+     "cut": false,
+     "why": [],
+     "kind": "declined",
+     "line": "This can’t be made from FORGE’s parts.",
+     "said": "FORGE's parts include no solenoids"
+    },
+    {
+     "age": "r6",
+     "right": true,
+     "text": "cannot FORGE's parts include no hinges",
+     "cut": false,
+     "why": [],
+     "kind": "declined",
+     "line": "This can’t be made from FORGE’s parts.",
+     "said": "FORGE's parts include no hinges"
+    }
+   ]
+  }
+ ]
+}

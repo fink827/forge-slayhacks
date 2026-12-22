@@ -1,0 +1,41 @@
+/* The one-minute tour (Tour.tsx). Its strip has a place of its own at the bottom: the pages are made that much shorter. */
+html[data-tour] body { padding-bottom: var(--tour-h, 0px); }
+html[data-tour] [data-testid="systems"],
+html[data-tour] [data-testid="guide"] { height: calc(100dvh - var(--tour-h, 0px)); }
+/* a machine set aside earlier is not what the tour is about */
+html[data-tour] [data-testid="sys-left"] { display: none; }
+
+[data-tour-at] { outline: 2px solid var(--color-accent); outline-offset: 3px; border-radius: 8px; }
+[data-testid="guide-sheet"][data-tour-at] { outline-offset: -4px; }
+
+.mtour-time { animation-name: mtour-time; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes mtour-time { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .mtour-time { animation: none; display: none; } }
+
+/* "Drive it" stands above the strip, so the tour's buttons stay in reach. */
+html[data-tour] dialog[data-testid="drive-dialog"] { position: fixed; inset: 0 0 var(--tour-h, 0px) 0; z-index: 55; margin: auto; height: fit-content; box-shadow: 0 0 0 100vmax rgb(0 0 0 / 0.6); }
+html[data-tour] [data-testid="drive-dialog"] > div { max-height: calc(100dvh - var(--tour-h, 0px) - 1rem); }
+[data-testid="drive-dialog"][data-tour-at] { outline-offset: -2px; border-radius: 16px; }
+
+/* One column: the screen goes to what the step is about. */
+@media (max-width: 1023px) {
+  html[data-tour] [data-testid="systems"] > header > div:last-child { display: none; }
+  /* the strip and the step's own panel never squeeze the machine to a thumbnail: the view keeps over a third of the screen, and the
+     panel (it scrolls) gives way */
+  html[data-tour] [data-testid="systems"] main { min-height: max(16rem, 36dvh); }
+  html[data-tour] [data-testid="systems"] aside { flex-shrink: 1; min-height: 9rem; }
+  html[data-tour="sentence"] [data-testid="sys-verbs"],
+  html[data-tour="screw"] [data-testid="sys-verbs"] { display: none; }
+  html[data-tour="sentence"] [data-testid="systems"] aside { height: 66%; }
+  html[data-tour="run"] [data-testid="systems"] aside,
+  html[data-tour="fixed"] [data-testid="systems"] aside { height: 20%; }
+  html[data-tour="screw"] [data-testid="systems"] aside { height: 50%; }
+  html[data-tour="change"] [data-testid="systems"] aside,
+  html[data-tour="refuse"] [data-testid="systems"] aside { height: 42%; }
+  html[data-tour="change"] [data-testid="sys-verbs"] > :not([data-testid="say-bar"]),
+  html[data-tour="refuse"] [data-testid="sys-verbs"] > :not([data-testid="say-bar"]),
+  html[data-tour="fixed"] [data-testid="sys-verbs"] > :not([data-testid="say-bar"]) { display: none; }
+  html[data-tour="change"] [data-testid="say-bar"],
+  html[data-tour="refuse"] [data-testid="say-bar"],
+  html[data-tour="fixed"] [data-testid="say-bar"] { grid-column: 1 / -1; }      /* alone in the row, it has all of it */
+}

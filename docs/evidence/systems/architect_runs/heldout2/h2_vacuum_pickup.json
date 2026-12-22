@@ -1,0 +1,21 @@
+{
+ "id": "h2_vacuum_pickup",
+ "kind": "cannot",
+ "request": "Make a vacuum pickup head with a functioning pump, flexible suction cup and sealed vacuum circuit. The acceptance check must establish that the cup will hold a porous workpiece when the pump runs.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 7368,
+ "seconds": 0.7,
+ "stopped_by": "the conclusion that FORGE has no parts for this (vacuum pump hardware and flexible suction cup components are not available in the library)",
+ "error": null,
+ "declined": "the conclusion that FORGE has no parts for this (vacuum pump hardware and flexible suction cup components are not available in the library)",
+ "waits": [],
+ "attempts": [],
+ "notes": [],
+ "checks": [],
+ "spec": null,
+ "decline_full_credit": true
+}

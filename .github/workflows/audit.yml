@@ -1,0 +1,51 @@
+# Daily check of the dependencies against newly published advisories, so one that lands while
+# nobody pushes is still noticed (CI checks the same on every push and pull request). A few
+# minutes: no tests run. Run it by hand from Actions → Dependency audit → Run workflow.
+name: Dependency audit
+
+on:
+  schedule:
+    - cron: "17 11 * * *"  # daily, 11:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    name: npm (frontend, production dependencies)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      # reads package-lock.json only; nothing is installed
+      - run: npm audit --omit=dev --audit-level=high
+
+  pip:
+    name: pip (backend)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      # installed, not only resolved, so the audit sees the exact versions the Docker image gets
+      - run: pip install -r requirements.txt
+      # CVE-2026-137940 (Pillow's ImageMath: integer division can crash), published 2026-12-21: no fixed version yet, and FORGE
+      # never uses ImageMath. Take the exception out when a fixed Pillow is out.
+      - run: |
+          pip freeze --exclude-editable > "$RUNNER_TEMP/freeze.txt"
+          pip install pip-audit
+          pip-audit -r "$RUNNER_TEMP/freeze.txt" --no-deps --disable-pip --progress-spinner off --ignore-vuln CVE-2026-137940

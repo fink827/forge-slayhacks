@@ -1,0 +1,256 @@
+[
+ {
+  "id": "c01",
+  "category": "size",
+  "request": "the arm's a little stubby, can we go to 130 mm on it",
+  "answer": "arm: height=130",
+  "pass": false,
+  "why": [
+   "not as asked: arm length: wanted 130, measured 100.000",
+   "also changed: arm.height was set: 8.0 → 130.0"
+  ]
+ },
+ {
+  "id": "c02",
+  "category": "size",
+  "request": "both turntables up to 75 mm across pls",
+  "answer": "disc_*: diameter=75",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c03",
+  "category": "size",
+  "request": "Drop the upper deck down so there's only 55 mm between the two.",
+  "answer": "post_*: height=55",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c04",
+  "category": "size",
+  "request": "I measured wrong, the feet have to be 8 cm, not 6",
+  "answer": "leg_*: height=80",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c05",
+  "category": "size",
+  "request": "our motor turned out to be the short one, its body is only 28 mm",
+  "answer": "motor: body_length=28",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c06",
+  "category": "size",
+  "request": "Try it with 110 mm wheels.",
+  "answer": "wheel_l: diameter=110",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c07",
+  "category": "size",
+  "request": "what if the payload were 1.8 kilos",
+  "answer": "duty payload_kg=1.8",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c08",
+  "category": "relative",
+  "request": "base wants another 35 mm of length, rest is good",
+  "answer": "plate: length=120+35",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c09",
+  "category": "relative",
+  "request": "wheel rubs on the table. shave 8 mm off its diameter",
+  "answer": "wheel: diameter=60-8",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c10",
+  "category": "relative",
+  "request": "Fingers 1 cm longer",
+  "answer": "finger_a: length=80+10",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c11",
+  "category": "relative",
+  "request": "Legs look spindly. Go one and a half times the diameter.",
+  "answer": "leg_*: diameter=12*1.5",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c12",
+  "category": "relative",
+  "request": "the stop sits 15 mm too far right",
+  "answer": "tray.top > stop.bottom dx=40-15",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c13",
+  "category": "vague",
+  "request": "bigger wheel!",
+  "answer": "wheel: diameter=64*1.25",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c14",
+  "category": "vague",
+  "request": "that plate flexes when I push on it",
+  "answer": "plate: thickness=6*1.5",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c15",
+  "category": "vague",
+  "request": "The tray is a bit on the narrow side.",
+  "answer": "tray: width=60*1.1",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c16",
+  "category": "several",
+  "request": "Two things: 8 mm plate, and the arm in aluminium.",
+  "answer": "plate: thickness=8\narm: al6061",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c17",
+  "category": "several",
+  "request": "brass for the spacers, and give the top plate 20 mm more both ways (length and width)",
+  "answer": "post_*: brass\nupper: length=160+20",
+  "pass": false,
+  "why": [
+   "not as asked: upper width: wanted 140, measured 120.000"
+  ]
+ },
+ {
+  "id": "c18",
+  "category": "several",
+  "request": "Motors further from each other please, 120 mm between the shafts, and stretch the plate to 240 mm so they fit.",
+  "answer": "plate: length=240\nplate.bottom > motor_*.face at=-120/2,0;120/2,0",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c19",
+  "category": "several",
+  "request": "M4 bolts on the legs rather than M3. And lose the two little brackets.",
+  "answer": "drop angle_*\nbolt leg_*.top M4 thru plate into leg_*",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c20",
+  "category": "parts",
+  "request": "actually no arm, a 70 mm wheel goes there",
+  "answer": "drop arm\nwheel: wheel petg diameter=70 width=15 bore_type=round bore_diameter=motor.shaft_diameter tire_groove=no\nmotor.shaft > wheel.hub_back +plate.thickness+4",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c21",
+  "category": "parts",
+  "request": "the block was a bad idea, bin it",
+  "answer": "drop block",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c22",
+  "category": "parts",
+  "request": "hang a 120 x 25 x 6 mm bar on that shaft",
+  "answer": "name Plate with motor and arm\nplate: plate petg length=110 width=80 thickness=5 corner_holes=no\nmotor: @nema17\narm: box petg length=120 width=25 height=6\nplate.bottom > motor.face\nmotor.shaft > arm.bottom +plate.thickness+4\npass motor.pilot thru plate c=0.3\nbolt motor.mount_* thru plate\npass motor.shaft thru arm c=0.1",
+  "pass": false,
+  "why": [
+   "can't be read: Line 2: 'plate' is already a part of the machine: write only what changes, `plate: key=value`."
+  ]
+ },
+ {
+  "id": "c23",
+  "category": "parts",
+  "request": "This should stand on 4 feet, 65 mm each.",
+  "answer": "foot_*4: cylinder petg diameter=12 height=65\nplate.bottom > foot_*.top corners=plate.length/2-8,plate.width/2-8\nbolt foot_*.top M3 thru plate into foot_*",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c24",
+  "category": "parts",
+  "request": "Give the base clearance for M4 at all four corners, so I can screw it to the bench",
+  "answer": "base: corner_holes=yes corner_hole_diameter=4.5\nbolt base.top M4 thru bracket into base corners=base.length/2-8,base.width/2-8",
+  "pass": false,
+  "why": [
+   "not built: The joint 'Base screw 1': bracket has no material around the screw's axis: where this screw goes, nothing of bracket is under its head (the hole is off the edge of bracket, in an opening of it, or bracket is on the other side of the joint).",
+   "not built: The joint 'Base screw 2': bracket has no material around the screw's axis: where this screw goes, nothing of bracket is under its head (the hole is off the edge of bracket, in an opening of it, or bracket is on the other side of the joint).",
+   "not built: The joint 'Base screw 3': bracket has no material around the screw's axis: where this screw goes, nothing of bracket is under its head (the hole is off the edge of bracket, in an opening of it, or bracket is on the other side of the joint).",
+   "not built: The joint 'Base screw 4': bracket has no material around the screw's axis: where this screw goes, nothing of bracket is under its head (the hole is off the edge of bracket, in an opening of it, or bracket is on the other side of the joint)."
+  ]
+ },
+ {
+  "id": "c25",
+  "category": "parts",
+  "request": "the motor belongs on the upper side, shaft pointing at the floor",
+  "answer": "plate.top > motor.face",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c26",
+  "category": "decline",
+  "request": "hook up one of those little hobby servos where the motor is",
+  "answer": "cannot FORGE's parts include no servo motors",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c27",
+  "category": "decline",
+  "request": "could the gear be a bit smaller",
+  "answer": "cannot there is no gear on this machine",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c28",
+  "category": "decline",
+  "request": "oops, go one step back",
+  "answer": "cannot the machine before this one isn't known here; the Undo button brings it back",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c29",
+  "category": "decline",
+  "request": "I want shock-absorbing coils under each foot",
+  "answer": "cannot FORGE's parts include no coils",
+  "pass": true,
+  "why": []
+ },
+ {
+  "id": "c30",
+  "category": "decline",
+  "request": "will this survive my 2 kg camera?",
+  "answer": "duty payload_kg=2",
+  "pass": false,
+  "why": [
+   "can't be read: Line 1: gear_drive has no 'payload_kg' (it has: efficiency, gear, load_torque_ncm, motor, output, pinion)."
+  ]
+ }
+]

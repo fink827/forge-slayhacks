@@ -1,0 +1,215 @@
+{
+ "brief_id": "t04-bracket-long",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 30,
+  "params": {
+   "base_length": {
+    "equals": 80
+   },
+   "upright_height": {
+    "equals": 60
+   }
+  },
+  "load": {
+   "load_kg": 20,
+   "min_safety_factor": 2
+  }
+ },
+ "numbers": {
+  "stated": 13,
+  "found_in_tool_results": 13,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "20 kg",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "kg",
+    "context": "saved.  * **View and Download 3D Files:** [PETG 20kg L-Bracket",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Measured Specifications * **Dimensions:** 80 mm base length ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Dimensions:** 80 mm base length × 60 mm upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "80 mm base length × 60 mm upright height × 30 mm width *",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.3 mm",
+    "value": 5.3,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm upright height × 30 mm width * **Thickness:** 5.3 mm (with a 25 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 mm",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 30 mm width * **Thickness:** 5.3 mm (with a 25 mm × 4 mm corner",
+    "found": "tool_result"
+   },
+   {
+    "text": "4 mm",
+    "value": 4.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm width * **Thickness:** 5.3 mm (with a 25 mm × 4 mm corner gusset",
+    "found": "tool_result"
+   },
+   {
+    "text": "28.44 g",
+    "value": 28.44,
+    "decimals": 2,
+    "unit": "g",
+    "context": "leg (sized for M4 hardware) * **Mass:** exactly 28.44 g (under the 30",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 g",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "hardware) * **Mass:** exactly 28.44 g (under the 30 g limit) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "196.1 N",
+    "value": 196.1,
+    "decimals": 1,
+    "unit": "N",
+    "context": "**Strength:** Safety factor **2.03** under a 196.1 N (20.0 kg)",
+    "found": "tool_result"
+   },
+   {
+    "text": "20.0 kg",
+    "value": 20.0,
+    "decimals": 1,
+    "unit": "kg",
+    "context": "Safety factor **2.03** under a 196.1 N (20.0 kg) load,",
+    "found": "tool_result"
+   },
+   {
+    "text": "50 MPa",
+    "value": 50.0,
+    "decimals": 0,
+    "unit": "MPa",
+    "context": "using fine-mesh linear-static FEA on PETG's 50 MPa tensile",
+    "found": "tool_result"
+   },
+   {
+    "text": "7.66 mm",
+    "value": 7.66,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "strength. Maximum deflection under load is 7.66 mm.",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/NGa33TDgB6AEnVjK_oHHvQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG 20kg L-Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 80.0,
+   "upright_height": 60.0,
+   "width": 30.0,
+   "thickness": 5.3,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": true,
+   "gusset_thickness": 4.0,
+   "gusset_size": 25.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 30 g",
+    "measured": "28.44 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 28.436235001557996,
+    "limit": 30
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 2 under 196.1 N (≈ 20.00 kg)",
+    "measured": "2.03",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (29,542 10-node quadratic tetrahedrons, 2.67 mm): tensile strength of PETG (50 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 2.026376926678751,
+    "limit": 2
+   },
+   {
+    "requirement": "params.base_length",
+    "wanted": "= 80 mm",
+    "measured": "80.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 80.0
+   },
+   {
+    "requirement": "params.upright_height",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

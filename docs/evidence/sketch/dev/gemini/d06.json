@@ -1,0 +1,64 @@
+{
+ "picture": "d06",
+ "commit": {
+  "commit": "[revision omitted]",
+  "commit_dirty": false,
+  "commit_is": "the git commit of the checkout the harness ran from; the FORGE server is assumed to run it"
+ },
+ "read_by": {
+  "provider": "gemini",
+  "label": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "usage": {
+   "input_tokens": 2063,
+   "output_tokens": 295,
+   "calls": 1
+  }
+ },
+ "reading": {
+  "kind": "box",
+  "reason": "The drawing shows a rectangular box with a lid.",
+  "unit_written": "cm",
+  "dimensions": [
+   {
+    "name": "length",
+    "value": 12.0,
+    "written": "12 cm",
+    "source": "read"
+   },
+   {
+    "name": "width",
+    "value": 8.0,
+    "written": "8 cm",
+    "source": "read"
+   },
+   {
+    "name": "height",
+    "value": 5.0,
+    "written": "5 cm",
+    "source": "read"
+   },
+   {
+    "name": "wall",
+    "value": 3.0,
+    "written": "3 mm",
+    "source": "read"
+   },
+   {
+    "name": "corner_radius",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   },
+   {
+    "name": "lid",
+    "value": 1.0,
+    "written": "lid",
+    "source": "drawn"
+   }
+  ],
+  "unreadable": [],
+  "not_included": []
+ }
+}

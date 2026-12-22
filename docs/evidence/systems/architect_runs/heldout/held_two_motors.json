@@ -1,0 +1,451 @@
+{
+ "id": "held_two_motors",
+ "kind": "far",
+ "request": "Two NEMA 17 motors side by side on one flat plate, 60 mm between their shafts, each shaft going through the plate and carrying a 40 mm wheel.",
+ "date": "2026-12-08",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 25092,
+ "seconds": 36.3,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 8 pairs of parts overlap: wheel_l and screw_1 by 6.40 mm³; wheel_l and screw_2 by 6.40 mm³; wheel_l and screw_3 by 6.40 mm³"
+   ],
+   "advice": [
+    "wheel_l and screw_1 overlap by 6.4 mm³: screw_1 is the screw of the joint 'Left motor mount screw 1'. To clear the screw and its head: move wheel_l 4.0 mm toward +z: make wheel_l.width 23.0 (now 15); its mate's offset 'plate.thickness + wheel_l.width / 2' follows; or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_r and screw_5 overlap by 6.4 mm³: screw_5 is the screw of the joint 'Right motor mount screw 1'. To clear the screw and its head: move wheel_r 4.0 mm toward +z: add +4.0 to `offset` of the mate motor_r.shaft → wheel_r.bore (now plate.thickness + wheel_r.width / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_l and screw_4 overlap by 6.4 mm³: screw_4 is the screw of the joint 'Left motor mount screw 4'. To clear the screw and its head: move wheel_l 4.0 mm toward +z: make wheel_l.width 23.0 (now 15); its mate's offset 'plate.thickness + wheel_l.width / 2' follows; or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_r and screw_8 overlap by 6.4 mm³: screw_8 is the screw of the joint 'Right motor mount screw 4'. To clear the screw and its head: move wheel_r 4.0 mm toward +z: add +4.0 to `offset` of the mate motor_r.shaft → wheel_r.bore (now plate.thickness + wheel_r.width / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_l and screw_3 overlap by 6.4 mm³: screw_3 is the screw of the joint 'Left motor mount screw 3'. To clear the screw and its head: move wheel_l 4.0 mm toward +z: make wheel_l.width 23.0 (now 15); its mate's offset 'plate.thickness + wheel_l.width / 2' follows; or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_l and screw_2 overlap by 6.4 mm³: screw_2 is the screw of the joint 'Left motor mount screw 2'. To clear the screw and its head: move wheel_l 4.0 mm toward +z: make wheel_l.width 23.0 (now 15); its mate's offset 'plate.thickness + wheel_l.width / 2' follows; or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_r and screw_7 overlap by 6.4 mm³: screw_7 is the screw of the joint 'Right motor mount screw 3'. To clear the screw and its head: move wheel_r 4.0 mm toward +z: add +4.0 to `offset` of the mate motor_r.shaft → wheel_r.bore (now plate.thickness + wheel_r.width / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole.",
+    "wheel_r and screw_6 overlap by 6.4 mm³: screw_6 is the screw of the joint 'Right motor mount screw 2'. To clear the screw and its head: move wheel_r 4.0 mm toward +z: add +4.0 to `offset` of the mate motor_r.shaft → wheel_r.bore (now plate.thickness + wheel_r.width / 2); or move that joint across its face (`dx`, `dy`) if it is not at a motor's hole."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 5
+  }
+ ],
+ "notes": [
+  "Two NEMA 17 motors are mounted side by side on a single flat mounting plate.",
+  "The shafts are separated by 60 mm using dx offsets of -30 mm and +30 mm from the plate center.",
+  "Each motor shaft passes through the plate to carry a 40 mm wheel, offset by an additional 4 mm to clear the motor mounting screw heads."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 4 mates hold. 4 were measured on the solids (axes in line, clearances, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (105 pairs checked)."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 8 × ISO 4762 M3×10. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "wheel_l is free away from motor_l (+z); wheel_r is free away from motor_r (+z). Only friction in the fit holds a free part. wheel_l toward motor_l (−z): held by screw_1 after 1.00 mm; wheel_r toward motor_r (−z): held by screw_5 after 1.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Dual Motor Plate System",
+  "units": "mm",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Mounting plate",
+    "material": "petg",
+    "params": {
+     "length": 140.0,
+     "width": 90.0,
+     "thickness": 6.0,
+     "corner_radius": 5.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor_l",
+    "template": null,
+    "hardware": "nema17",
+    "name": "Left motor",
+    "material": null,
+    "params": {
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 300.0,
+     "holding_torque_ncm": 40.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor_r",
+    "template": null,
+    "hardware": "nema17",
+    "name": "Right motor",
+    "material": null,
+    "params": {
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 300.0,
+     "holding_torque_ncm": 40.0
+    },
+    "features": []
+   },
+   {
+    "id": "wheel_l",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Left wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 40.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   },
+   {
+    "id": "wheel_r",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Right wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 40.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "wheel_l.bore_diameter",
+    "to": "motor_l.shaft_diameter",
+    "why": "match left motor shaft diameter"
+   },
+   {
+    "set": "wheel_r.bore_diameter",
+    "to": "motor_r.shaft_diameter",
+    "why": "match right motor shaft diameter"
+   },
+   {
+    "set": "wheel_r.diameter",
+    "to": "wheel_l.diameter",
+    "why": "both wheels are the same diameter"
+   },
+   {
+    "set": "wheel_r.width",
+    "to": "wheel_l.width",
+    "why": "both wheels have the same width"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "motor_l.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": -30.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left motor against bottom of plate"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "motor_r.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 30.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right motor against bottom of plate"
+   },
+   {
+    "a": "motor_l.shaft",
+    "b": "wheel_l.bore",
+    "kind": "align",
+    "offset": "plate.thickness + wheel_l.width / 2 + 4.0",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left wheel on left motor shaft"
+   },
+   {
+    "a": "motor_r.shaft",
+    "b": "wheel_r.bore",
+    "kind": "align",
+    "offset": "plate.thickness + wheel_r.width / 2 + 4.0",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right wheel on right motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor_l.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left motor pilot through plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left motor mount screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left motor mount screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left motor mount screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Left motor mount screw 4"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_r.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right motor pilot through plate"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right motor mount screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right motor mount screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right motor mount screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Right motor mount screw 4"
+   }
+  ],
+  "duty": null
+ }
+}

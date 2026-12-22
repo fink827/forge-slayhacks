@@ -1,0 +1,187 @@
+{
+ "brief_id": "t26-standoff-mf",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "standoff",
+  "params": {
+   "kind": {
+    "equals": "male_female"
+   },
+   "shape": {
+    "equals": "hex"
+   },
+   "size": {
+    "equals": "m3"
+   },
+   "length": {
+    "equals": 15
+   },
+   "stud_length": {
+    "equals": 6
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Spacer (Male-Female, Hex) * **Material**: PETG (1.27 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "15.0 mm",
+    "value": 15.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Material**: PETG (1.27 g/cm³) * **Length**: 15.0 mm body with a",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.0 mm",
+    "value": 6.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(1.27 g/cm³) * **Length**: 15.0 mm body with a 6.0 mm threaded stud",
+    "found": "tool_result"
+   },
+   {
+    "text": "21.0 mm",
+    "value": 21.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "body with a 6.0 mm threaded stud (overall length 21.0 mm) * **Body",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.5 mm",
+    "value": 5.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "stud (overall length 21.0 mm) * **Body size**: 5.5 mm across",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.5 mm",
+    "value": 4.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "hole for tapping/threading (`Ø2.5 mm` hole, 4.5 mm depth) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.52 g",
+    "value": 0.52,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(`Ø2.5 mm` hole, 4.5 mm depth) * **Mass**: 0.52 g * **Volume**:",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.413 cm³",
+    "value": 0.413,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "4.5 mm depth) * **Mass**: 0.52 g * **Volume**: 0.413 cm³ *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/gsnkGhGVnivlHm42TZrAvg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "standoff",
+  "name": "M3 Male-Female Hex Standoff (15mm + 6mm stud)",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "kind": "male_female",
+   "shape": "hex",
+   "size": "m3",
+   "length": 15.0,
+   "across": 5.5,
+   "thread_depth": 4.5,
+   "stud_length": 6.0,
+   "threads": "pilot",
+   "clearance": 0.15
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "standoff",
+    "measured": "standoff",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "no_warnings",
+    "wanted": "no check warns or fails",
+    "measured": "0 warn or fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "params.kind",
+    "wanted": "= male_female",
+    "measured": "male_female",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "male_female"
+   },
+   {
+    "requirement": "params.shape",
+    "wanted": "= hex",
+    "measured": "hex",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "hex"
+   },
+   {
+    "requirement": "params.size",
+    "wanted": "= m3",
+    "measured": "m3",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "m3"
+   },
+   {
+    "requirement": "params.length",
+    "wanted": "= 15 mm",
+    "measured": "15.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 15.0
+   },
+   {
+    "requirement": "params.stud_length",
+    "wanted": "= 6 mm",
+    "measured": "6.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

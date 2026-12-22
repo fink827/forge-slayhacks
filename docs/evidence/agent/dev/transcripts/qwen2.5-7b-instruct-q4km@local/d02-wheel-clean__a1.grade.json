@@ -1,0 +1,35 @@
+{
+ "brief_id": "d02-wheel-clean",
+ "attempt": 1,
+ "label": "qwen2.5-7b-instruct-q4km@local",
+ "requirements": {
+  "part_type": "wheel",
+  "material": "pla",
+  "params": {
+   "diameter": {
+    "equals": 80
+   },
+   "width": {
+    "equals": 20
+   },
+   "bore_type": {
+    "equals": "round"
+   },
+   "bore_diameter": {
+    "equals": 6
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": null,
+ "outcome": "no_design",
+ "reason": "save_design never returned a saved design in this run"
+}

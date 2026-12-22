@@ -1,0 +1,290 @@
+{
+ "id": "dev_arm_90",
+ "kind": "far",
+ "request": "A NEMA 17 motor under a 100 × 100 mm plate with its shaft pointing up through the plate, turning a flat arm 90 mm long that sits on the shaft above the plate.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 22260,
+ "seconds": 7.4,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: motor/Shaft and arm by 196.35 mm³"
+   ],
+   "advice": [
+    "motor and arm overlap by 196.3 mm³: if motor is meant to go through or sit in arm, add the joint {\"kind\": \"pass\", \"at\": \"motor.shaft\", \"through\": [\"arm\"]}; or move arm 34.6 mm toward +y: add +34.6 to `dy` of the mate motor.shaft → arm.bottom (now 0); or move arm 34.6 mm toward −y: add -34.6 to `dy` of the mate motor.shaft → arm.bottom (now 0); or move arm 67.1 mm toward +x: add +67.1 to `dx` of the mate motor.shaft → arm.bottom (now 0)."
+   ],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "The mounting plate serves as the ground structure supporting the motor underneath.",
+  "The motor shaft extends upwards through a pass clearance hole in the base plate.",
+  "The flat arm is mated to the motor shaft with a pass joint to accommodate the shaft penetration."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 1 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 1 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (28 pairs checked)."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M3×10. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Motor arm drive",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base Plate",
+    "material": "petg",
+    "params": {
+     "length": 100.0,
+     "width": 100.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor",
+    "template": null,
+    "hardware": "nema17",
+    "name": "Motor",
+    "material": null,
+    "params": {
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "arm",
+    "template": "custom",
+    "hardware": null,
+    "name": "Flat Arm",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 90.0,
+     "width": 25.0,
+     "height": 10.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "arm.length",
+    "to": 90.0,
+    "why": "requested arm length is 90 mm total"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.bottom",
+    "b": "motor.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Motor mounted under the base plate"
+   },
+   {
+    "a": "motor.shaft",
+    "b": "arm.bottom",
+    "kind": "align",
+    "offset": "motor.shaft_length - 5",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Arm sitting on the motor shaft above the plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "motor.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "base"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor pilot boss and shaft through the base plate"
+   },
+   {
+    "kind": "pass",
+    "at": "motor.shaft",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "arm"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.1,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor shaft through the arm"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "base"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mounting screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "base"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mounting screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "base"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mounting screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "base"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Motor mounting screw 4"
+   }
+  ],
+  "duty": null
+ },
+ "rules": "old"
+}

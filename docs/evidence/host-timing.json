@@ -1,0 +1,149 @@
+{
+ "base": "https://<host>",
+ "when": "2026-12-02T00:31:23+00:00",
+ "client": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+ "health": {
+  "status": "ok",
+  "cad": "ok",
+  "kernel": "OpenCascade via OCP 7.9.3.1.1",
+  "cadquery": "2.8.0",
+  "llm": {
+   "configured": false,
+   "byok": true,
+   "model": "claude-opus-5-5",
+   "mode": "byok"
+  },
+  "templates": 17,
+  "fea": true,
+  "generative": true,
+  "host": {
+   "cad_timeout_s": 90.0,
+   "generative_resolutions": [
+    "draft",
+    "fast"
+   ],
+   "generative_times": {
+    "draft": "\u2248 2\u00bd min",
+    "fast": "\u2248 7 min"
+   },
+   "times_measured_on": "this server (2 vCPU)",
+   "demo_minutes": 5
+  }
+ },
+ "rows": [
+  {
+   "name": "Bracket (default)",
+   "seconds": 1.3,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": "baseline"
+  },
+  {
+   "name": "M3 threaded rod, 26 mm (52 turns, the cap)",
+   "seconds": 40.4,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": "threads.MAX_TURNS"
+  },
+  {
+   "name": "M8 hex bolt, 50 mm (the slowest bolt measured)",
+   "seconds": 33.2,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": "meshed in strips"
+  },
+  {
+   "name": "Gear pair 130:392, 8\u00b0 helix, 59 mm face",
+   "seconds": 68.2,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": "sweep-older"
+  },
+  {
+   "name": "Gear pair 103:297, 39\u00b0 helix (slowest accepted)",
+   "seconds": 49.1,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": "sweep-gear-pair"
+  },
+  {
+   "name": "Gear pair 150:365, 30\u00b0 helix, 181 mm face",
+   "seconds": 90.2,
+   "limit_s": 90.0,
+   "verdict": "error",
+   "note": "last gear-pair row; 504: CAD operation exceeded 90 s and was terminated."
+  },
+  {
+   "name": "FEA, bracket, normal mesh",
+   "seconds": 20.7,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": ""
+  },
+  {
+   "name": "FEA, bracket, fine mesh",
+   "seconds": 40.0,
+   "limit_s": 90.0,
+   "verdict": "ok",
+   "note": ""
+  },
+  {
+   "name": "Design review, fix all: enclosure with 1.2 mm walls, 1 mm floor",
+   "seconds": 4.1,
+   "limit_s": 120.0,
+   "verdict": "ok",
+   "note": "2 fix(es) kept, each checked on the rebuilt part"
+  },
+  {
+   "name": "Design review, fix all: shaft coupler (length found by rebuilding)",
+   "seconds": 1.8,
+   "limit_s": 120.0,
+   "verdict": "ok",
+   "note": "1 fix(es) kept, each checked on the rebuilt part"
+  },
+  {
+   "name": "Sizing, bracket, 5 kg at SF 2",
+   "seconds": 214.0,
+   "limit_s": 480.0,
+   "verdict": "ok",
+   "note": "bracket 4.0 \u2192 2.5 mm, 9 FEA runs (Mac: about a minute)"
+  },
+  {
+   "name": "Generative, bracket, draft",
+   "seconds": 154.1,
+   "limit_s": 600.0,
+   "verdict": "ok",
+   "note": "UI says \u2248 2\u00bd min; first event after 5.4 s"
+  },
+  {
+   "name": "Generative STEP, draft result, first download",
+   "seconds": 10.6,
+   "limit_s": 180.0,
+   "verdict": "ok",
+   "note": "6.0 MB, 5662 faces, within 0.020 mm of the mesh"
+  },
+  {
+   "name": "Generative STEP, draft result, second download (the kept file)",
+   "seconds": 1.3,
+   "limit_s": 180.0,
+   "verdict": "ok",
+   "note": "6.0 MB, 5662 faces, within 0.020 mm of the mesh"
+  },
+  {
+   "name": "Generative, bracket, fast",
+   "seconds": 428.4,
+   "limit_s": 600.0,
+   "verdict": "ok",
+   "note": "UI says \u2248 7 min; first event after 0.2 s"
+  },
+  {
+   "name": "Generative, bracket, high",
+   "seconds": 0.0,
+   "limit_s": 600.0,
+   "verdict": "not offered",
+   "note": "this host leaves it out (FORGE_GENERATIVE_RESOLUTIONS)"
+  }
+ ],
+ "total_s": 1161.7,
+ "label": "Google Cloud e2-standard-2 (2 vCPU, 8 GB RAM), us-central1-a, Ubuntu 24.04, Docker Compose + Caddy; deployed build of 2026-12-01, 19:07 ET (between the two timed builds only generative design, its page and the host settings changed), with the site's own limits (docker-compose.prod.yml)"
+}

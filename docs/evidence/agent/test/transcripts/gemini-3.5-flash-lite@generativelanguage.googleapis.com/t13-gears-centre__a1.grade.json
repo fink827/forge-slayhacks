@@ -1,0 +1,156 @@
+{
+ "brief_id": "t13-gears-centre",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "gear_pair",
+  "derived": {
+   "Ratio": {
+    "min": 2.49,
+    "max": 2.51
+   },
+   "Centre distance": {
+    "min": 69.9,
+    "max": 70.1
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "70.000 mm",
+    "value": 70.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "with module 2.0) * **Centre Distance:** Exactly 70.000 mm (meeting the",
+    "found": "tool_result"
+   },
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Exactly 70.000 mm (meeting the requirement of 70 mm ± 0.1 mm) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.1 mm",
+    "value": 0.1,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "70.000 mm (meeting the requirement of 70 mm ± 0.1 mm) * **Pinion",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.000 mm",
+    "value": 40.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "of 70 mm ± 0.1 mm) * **Pinion Pitch Diameter:** 40.000 mm (Ø5 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "100.000 mm",
+    "value": 100.0,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "(Ø5 mm D-shaft bore) * **Gear Pitch Diameter:** 100.000 mm (Ø8 mm round",
+    "found": "tool_result"
+   },
+   {
+    "text": "70 mm",
+    "value": 70.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Included, locating both shafts at the precise 70 mm centre",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.2 mm",
+    "value": 0.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "shafts at the precise 70 mm centre distance with 0.2 mm shaft",
+    "found": "tool_result"
+   },
+   {
+    "text": "186.39 g",
+    "value": 186.39,
+    "decimals": 2,
+    "unit": "g",
+    "context": "continuous power transmission) * **Total Mass:** 186.39 g (across",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/MBbE0Ww6XT1vcOuVR_gMwQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "gear_pair",
+  "name": "Spur Gear Pair 2.5_1 Centre 70mm",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 2.0,
+   "pinion_teeth": 20,
+   "gear_teeth": 50,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 0.0,
+   "face_width": 8.0,
+   "pinion_bore_type": "d_shaft",
+   "pinion_bore": 5.0,
+   "gear_bore_type": "round",
+   "gear_bore": 8.0,
+   "flat_depth": 0.5,
+   "base_plate": true,
+   "plate_thickness": 5.0,
+   "plate_margin": 6.0,
+   "shaft_clearance": 0.2,
+   "gap": 2.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "gear_pair",
+    "measured": "gear_pair",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "derived.Ratio",
+    "wanted": "2.49 ≤ x ≤ 2.51",
+    "measured": "2.5000 : 1",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 2.5
+   },
+   {
+    "requirement": "derived.Centre distance",
+    "wanted": "69.9 ≤ x ≤ 70.1",
+    "measured": "70.000 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 70.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,24 @@
+{
+ "brief_id": "t01-bracket-12kg",
+ "attempt": 1,
+ "label": "qwen2.5-7b-instruct-q4km@local",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 16,
+  "load": {
+   "load_kg": 12,
+   "min_safety_factor": 2.5
+  }
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": null,
+ "outcome": "no_design",
+ "reason": "save_design never returned a saved design in this run"
+}

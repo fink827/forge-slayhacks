@@ -1,0 +1,21 @@
+{
+ "id": "dev_cannot_pneumatic",
+ "kind": "cannot",
+ "request": "A pneumatic cylinder with a piston, seals and two air ports that lifts 20 kg by 300 mm at 6 bar.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": false,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 7000,
+ "seconds": 1.7,
+ "stopped_by": "the conclusion that FORGE has no parts for this (Pneumatic cylinders are not in the hardware library or templates)",
+ "error": null,
+ "declined": "the conclusion that FORGE has no parts for this (Pneumatic cylinders are not in the hardware library or templates)",
+ "waits": [],
+ "attempts": [],
+ "notes": [],
+ "checks": [],
+ "spec": null,
+ "rules": "old"
+}

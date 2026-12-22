@@ -1,0 +1,319 @@
+{
+ "id": "h2_bench_feet",
+ "kind": "far",
+ "request": "Give me a 126 × 82 × 8 mm bench plate with four separate Ø18 × 12 mm cylindrical feet. Put the feet underneath on a centered 96 × 54 mm rectangular pattern, and secure each with its own M3 screw from above.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 27175,
+ "seconds": 7.5,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "The joint 'Screw for foot 1': foot_1 has no material behind plate.top for the screw to thread into.",
+    "The joint 'Screw for foot 2': foot_2 has no material behind plate.top for the screw to thread into.",
+    "The joint 'Screw for foot 3': foot_3 has no material behind plate.top for the screw to thread into.",
+    "The joint 'Screw for foot 4': foot_4 has no material behind plate.top for the screw to thread into."
+   ],
+   "advice": [
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at plate.top, or put `at` on the face of foot_1 that touches the clamped part (for a spacer `foot_1.top` or `foot_1.bottom`), so the screw is where foot_1 is.",
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at plate.top, or put `at` on the face of foot_2 that touches the clamped part (for a spacer `foot_2.top` or `foot_2.bottom`), so the screw is where foot_2 is.",
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at plate.top, or put `at` on the face of foot_3 that touches the clamped part (for a spacer `foot_3.top` or `foot_3.bottom`), so the screw is where foot_3 is.",
+    "The screw's thread starts at the joint origin and runs against the joint's z. Check `dx`, `dy` and `reverse` at plate.top, or put `at` on the face of foot_4 that touches the clamped part (for a spacer `foot_4.top` or `foot_4.bottom`), so the screw is where foot_4 is."
+   ],
+   "parts": 5
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 5
+  }
+ ],
+ "notes": [
+  "Created a 126x82x8 mm bench plate.",
+  "Added four cylindrical feet of 18 mm diameter and 12 mm height.",
+  "Placed the feet on a centered 96x54 mm rectangular pattern underneath the plate using dx and dy offsets.",
+  "Secured each foot with an M3 screw starting from the foot's top interface into the foot itself through the plate."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 4 mates hold. 4 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (32 pairs checked). 4 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 × ISO 4762 M3×20. Material under each head and behind each thread, and contact between the clamped parts, are measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Bench plate with feet",
+  "units": "mm",
+  "ground": "plate",
+  "parts": [
+   {
+    "id": "plate",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Bench plate",
+    "material": "petg",
+    "params": {
+     "length": 126.0,
+     "width": 82.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "foot_1",
+    "template": "custom",
+    "hardware": null,
+    "name": "Foot 1",
+    "material": "pla",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "foot_2",
+    "template": "custom",
+    "hardware": null,
+    "name": "Foot 2",
+    "material": "pla",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "foot_3",
+    "template": "custom",
+    "hardware": null,
+    "name": "Foot 3",
+    "material": "pla",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "foot_4",
+    "template": "custom",
+    "hardware": null,
+    "name": "Foot 4",
+    "material": "pla",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "foot_2.height",
+    "to": "foot_1.height",
+    "why": "all feet have the same height"
+   },
+   {
+    "set": "foot_3.height",
+    "to": "foot_1.height",
+    "why": "all feet have the same height"
+   },
+   {
+    "set": "foot_4.height",
+    "to": "foot_1.height",
+    "why": "all feet have the same height"
+   }
+  ],
+  "mates": [
+   {
+    "a": "plate.bottom",
+    "b": "foot_1.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-48",
+    "dy": "-27",
+    "angle": 0.0,
+    "title": "Foot 1 underneath the plate"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "foot_2.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "48",
+    "dy": "-27",
+    "angle": 0.0,
+    "title": "Foot 2 underneath the plate"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "foot_3.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "48",
+    "dy": "27",
+    "angle": 0.0,
+    "title": "Foot 3 underneath the plate"
+   },
+   {
+    "a": "plate.bottom",
+    "b": "foot_4.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "-48",
+    "dy": "27",
+    "angle": 0.0,
+    "title": "Foot 4 underneath the plate"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "foot_1.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": "foot_1",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Screw for foot 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "foot_2.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": "foot_2",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Screw for foot 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "foot_3.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": "foot_3",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Screw for foot 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "foot_4.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "plate"
+    ],
+    "into": "foot_4",
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "depth": null,
+    "opening": 0.0,
+    "title": "Screw for foot 4"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

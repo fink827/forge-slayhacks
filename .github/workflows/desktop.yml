@@ -1,0 +1,68 @@
+# Builds the downloadable app on each operating system's own runner and smoke-tests it
+# (desktop/build.py, desktop/smoke_test.py). Runs when the desktop build itself changes on main
+# (desktop/** or this file) and by hand (Actions → Desktop app → Run workflow), not on every
+# push: each build takes a while and the bundles are hundreds of MB. The finished downloads of a
+# run started by hand are kept as workflow artifacts for 7 days; publishing them (a GitHub Release) is a separate,
+# manual decision. On a private repository, macOS runner minutes count 10x against the
+# free monthly allowance (Windows 2x); on a public repository they are free.
+name: Desktop app
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+# the workflow only reads the repository; its token gets no write access
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: macos-arm64, os: macos-latest, target: build/FORGE.app }
+          - { name: windows-x64, os: windows-2022, target: build/FORGE }
+          - { name: linux-x64, os: ubuntu-24.04, target: build/forge }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      # only runs the build script; the app ships its own Python (python-build-standalone 3.12)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+        working-directory: frontend
+      # OpenCascade/VTK load X11/GL client libraries; a Linux desktop has them, a bare runner may not
+      # (same list as backend/Dockerfile and ci.yml)
+      - name: Linux desktop libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update || echo "::warning::apt-get update failed"
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends libgl1 libegl1 libglu1-mesa libglib2.0-0 \
+            libx11-6 libxext6 libxrender1 libxcursor1 libxft2 libxinerama1 libxfixes3 libxi6 libsm6 \
+            libice6 libfontconfig1 libfreetype6 \
+            || echo "::warning::apt-get install failed; the smoke test decides"
+      - name: Build
+        run: python desktop/build.py --build-dir build
+      - name: Smoke test (start, health, pages, bracket, FEA, STEP round trip, Draft generative)
+        run: python desktop/smoke_test.py ${{ matrix.target }} --generative
+      # A push only proves that the app builds and works; the download is kept when the run is started by
+      # hand, because the bundles soon fill the account's artifact storage.
+      - if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: FORGE-${{ matrix.name }}
+          path: build/dist/*
+          retention-days: 7
+          compression-level: 0  # already compressed

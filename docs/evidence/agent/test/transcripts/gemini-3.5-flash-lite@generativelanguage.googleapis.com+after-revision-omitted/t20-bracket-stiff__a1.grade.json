@@ -1,0 +1,184 @@
+{
+ "brief_id": "t20-bracket-stiff",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 20,
+  "load": {
+   "load_kg": 3,
+   "max_deflection_mm": 0.2
+  }
+ },
+ "numbers": {
+  "stated": 11,
+  "found_in_tool_results": 10,
+  "from_brief": 0,
+  "not_found": [
+   {
+    "text": "29.42 N",
+    "value": 29.42,
+    "decimals": 2,
+    "unit": "N",
+    "context": "g — **Passed**)* * **Deflection under 3.00 kg (29.42 N):** 0.197 mm",
+    "found": "not_found"
+   }
+  ],
+  "numbers": [
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Type:** L-Bracket * **Material:** PETG (density 1.27 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "PETG (density 1.27 g/cm³) * **Dimensions:** 30.0 mm (base) × 30.0",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "1.27 g/cm³) * **Dimensions:** 30.0 mm (base) × 30.0 mm (upright) ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "25.0 mm",
+    "value": 25.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "30.0 mm (base) × 30.0 mm (upright) × 25.0 mm (width) × 6.7",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.7 mm",
+    "value": 6.7,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(base) × 30.0 mm (upright) × 25.0 mm (width) × 6.7 mm (thickness) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "11.11 g",
+    "value": 11.11,
+    "decimals": 2,
+    "unit": "g",
+    "context": "25.0 mm (width) × 6.7 mm (thickness) * **Mass:** 11.11 g",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 g",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "(thickness) * **Mass:** 11.11 g *(Requirement: < 20 g —",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.00 kg",
+    "value": 3.0,
+    "decimals": 2,
+    "unit": "kg",
+    "context": "< 20 g — **Passed**)* * **Deflection under 3.00 kg (29.42 N):**",
+    "found": "tool_result"
+   },
+   {
+    "text": "29.42 N",
+    "value": 29.42,
+    "decimals": 2,
+    "unit": "N",
+    "context": "g — **Passed**)* * **Deflection under 3.00 kg (29.42 N):** 0.197 mm",
+    "found": "not_found"
+   },
+   {
+    "text": "0.197 mm",
+    "value": 0.197,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "**Deflection under 3.00 kg (29.42 N):** 0.197 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.2 mm",
+    "value": 0.2,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "3.00 kg (29.42 N):** 0.197 mm *(Requirement: ≤ 0.2 mm —",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/i3VZCEI3BOnC4g4JlDgrLA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "PETG L-Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 30.0,
+   "upright_height": 30.0,
+   "width": 25.0,
+   "thickness": 6.7,
+   "bend_radius": 2.0,
+   "base_holes": 1,
+   "upright_holes": 1,
+   "hole_diameter": 4.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": false,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 1.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 20 g",
+    "measured": "11.11 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 11.111057144220457,
+    "limit": 20
+   },
+   {
+    "requirement": "load.max_deflection_mm",
+    "wanted": "≤ 0.2 mm under 29.4 N (≈ 3.00 kg)",
+    "measured": "0.197 mm",
+    "passed": true,
+    "how": "largest displacement of the fine-mesh FEA (30,685 10-node quadratic tetrahedrons, 1.95 mm). Bolted to a wall through its 1 upright holes; the load pushes down on the shelf.",
+    "value": 0.19749218880729988,
+    "limit": 0.2
+   }
+  ]
+ },
+ "outcome": "passed"
+}

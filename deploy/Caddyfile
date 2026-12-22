@@ -1,0 +1,25 @@
+# HTTPS in front of FORGE on one VM (docker-compose.prod.yml). Caddy gets and renews a Let's
+# Encrypt certificate for FORGE_DOMAIN by itself; ports 80 and 443 must be reachable.
+{$FORGE_DOMAIN} {
+	# The largest legitimate request is a STEP import (12 MB of file as base64 in JSON, ~16 MB).
+	# Anything bigger is refused here, also when it is sent without a Content-Length.
+	request_body {
+		max_size 24MB
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(self), geolocation=(), payment=(), usb=()"
+		# don't advertise the software and versions behind the site
+		-Server
+		-X-Powered-By
+	}
+	# No `encode`: compression can hold back the NDJSON progress streams (generative design,
+	# FEA convergence); Next.js already compresses pages and assets.
+	reverse_proxy frontend:3000 {
+		# pass each streamed progress line on at once
+		flush_interval -1
+	}
+}

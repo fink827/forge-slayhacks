@@ -1,0 +1,153 @@
+# 150 everyday sentences, written by hand for tests/test_systems_kind.py, and what each asks for. One per line: answer | trap or plain | sentence.
+# cant: not possible with FORGE's parts, to be declined before any model is asked.  open: FORGE has no word for it: neither declined nor called another kind.
+# anything else: the designs of kind_words.MADE it may be read as. Odd lines were used to improve kind.py, even lines only to measure it.
+riser phone | trap | a stand for my drone
+motor_mount | trap | drone motor mount
+robot | trap | a robot that follows a drone
+box | trap | a box for my drone batteries
+shelf | trap | shelves to store three helicopters on
+riser phone | trap | I want a desk stand for my clock
+box | trap | Make a case for my camera
+cart robot | trap | a trolley to move my motorcycle engine around
+table | trap | a table for my sewing machine
+turntable | trap | something that rotates my camera slowly
+open | trap | a mount for my telescope
+gripper | trap | a gripper for my robot dog
+box tray | trap | I need a tray for my laptop charger
+shelf | trap | A shelf for my speakers please
+riser phone | trap | Can you design a stand for a bluetooth speaker?
+arm | trap | a robot arm that paints pictures
+motor_mount | trap | a holder for the motor of my fan
+gearbox | trap | gearbox for an electric scooter
+gearbox | trap | I need a gear reduction for my conveyor
+open | trap | a propeller guard for my quadcopter
+riser phone | trap | headphone and phone stand
+tubes cup | trap | a cup for my pens and scissors
+dividers shelf | trap | a rack for my skateboards
+shelf | trap | shoe rack
+cart | trap | a cart for moving a fridge
+toy_car | trap | a toy car that looks like a rocket
+bridge | trap | a bridge for my model train
+open | trap | a wall bracket for a television
+winch crank | trap | a reel for my garden hose
+winch | trap | a winch for my boat
+stirrer | trap | a machine that stirs my coffee
+turntable | trap | turntable for photographing shoes, 200 mm
+turntable susan | trap | a turntable for my record collection
+gripper | trap | a claw that can pick up a knife
+robot | trap | a robot base for a lawn mower
+robot car | trap | a robot chassis that will carry a lidar
+open | trap | a knob for my oven
+open | trap | a replacement foot for my washing machine
+riser | trap | a riser for my computer monitor
+open | trap | a handle for a suitcase
+barrier sweep | trap | a barrier for a toy railway
+table riser | trap | a small table that holds a fish tank
+box | trap | an enclosure for a smoke detector
+bookend | trap | bookends shaped like an L for heavy cookbooks
+roll | trap | a paper towel holder for my camper van
+phone | trap | a phone stand so I can see the screen while cooking
+motor_wheel motor_stand | trap | a motor with a wheel for my go-kart model
+plant | trap | a plant stand for an umbrella plant
+riser | trap | I love drones. Make me a stand for one.
+arm | trap | I don't want a drone, I want a robot arm
+gears | trap | two gears that mesh, for a clock demo
+carousel | trap | a merry-go-round for dolls
+stool bench | trap | a step stool so I can reach the lamp
+seesaw | trap | a seesaw for my hamster
+headphones | trap | a stand for headphones next to my computer
+cup | trap | a vase for paper flowers
+box tray | trap | a toolbox for saws and knives
+open | trap | spare wheel for a suitcase
+cart robot car | trap | a platform on wheels to push a sofa around
+book | trap | a stand for my tablet
+pedestal riser | trap | a pedestal for a statue of a dog
+robot | trap | a little robot that drives my cat crazy
+dividers | trap | toast rack
+tubes | trap | test tube rack
+prize | trap | wheel of fortune for a party
+box | trap | jewelry box for my rings and watch
+napkin | trap | a napkin holder for a pizza place
+roller | trap | a roller stand for my table saw
+motor_mount | trap | bracket to hold a stepper on my 3D printer
+open | trap | a bike pedal
+open | trap | a lid for my coffee pot
+shaft | trap | a shaft in two bearings for a windmill project
+shelf | trap | storage for my drones, four shelves high
+bench | trap | a garden bench
+gripper | trap | a robot hand that shakes hands
+cant | plain | a drone that flies for 20 minutes and carries a camera
+arm | plain | a robot arm with two joints, lifts 200 g
+toy_car car | plain | little car, four wheels, one motor
+cant | plain | make me a helicopter
+cant | plain | I want a quadcopter with 5 inch props
+cant | plain | electric bike
+cant | plain | build a walking robot with six legs
+cant | plain | a humanoid robot that does the dishes
+cant | plain | can you make an engine for my car?
+cant | plain | a chocolate cake
+cant | plain | write me an app for my phone
+cant | plain | a laptop
+cant | plain | I need a 3D printer
+cant | plain | a conveyor belt for small packages
+cant | plain | folding chair
+cant | plain | a sofa for my living room
+cant | plain | I need a lamp that clamps onto my desk
+cant | plain | Could you build me a hoverboard
+cant | plain | a wristwatch
+cant | plain | a crane that lifts 5 kg
+cant | plain | an elevator for a dollhouse
+cant | plain | desk fan with three speeds
+cant | plain | a vacuum cleaner
+cant | plain | a house with two floors
+cant | plain | something that flies around my room
+cant | plain | a robot which can fly
+cant | plain | a machine that makes pancakes
+cant | plain | a machine that pumps water out of my cellar
+cant | plain | coffee grinder
+cant | plain | a remote controlled boat
+cant | plain | a submarine for the bath
+cant | plain | a plane with 1 m wingspan
+cant | plain | a tank that drives on tracks
+cant | plain | I'd like a guitar amplifier
+cant | plain | a steam train
+cant | plain | a rifle
+cant | plain | make a robot dog that can walk
+cant | plain | a clock
+cant | plain | a fridge for my car
+cant | plain | a window cleaning drone
+cant | plain | umbrella
+robot | plain | a robot that can carry 2 kg
+robot | plain | two wheeled robot
+rover | plain | mars rover with six wheels
+car robot | plain | four wheel drive robot car
+gearbox | plain | a 4:1 gearbox
+gearbox open | plain | one motor with a 4:1 gear reduction turning a 100 mm wheel, all on a base plate
+gripper | plain | a gripper that holds an egg
+turntable | plain | motorized display turntable 250 mm wide
+turntable | plain | a rotating platform for a 3 kg cake
+table | plain | a coffee table 300 mm long
+shelf | plain | bookshelf with four shelves
+phone | plain | phone stand
+box | plain | a box with a lid 100 x 80 x 40 mm
+winch | plain | something that winds up my kite string
+arm arm_3 | plain | robot arm with three joints
+arm | plain | an arm that can reach across my desk
+sweep | plain | an arm that a motor swings back and forth
+barrier | plain | a parking barrier with a 250 mm arm
+susan | plain | a lazy susan for the dinner table
+plant table | plain | a round table with three legs
+bench | plain | a bench for two dolls
+cup | plain | a round pot for my cactus
+tray | plain | a tray for my keys
+stirrer | plain | an automatic paint stirrer
+parts | plain | a plate with two motors and a wheel on each
+parts shaft | plain | two bearings on a plate with an 8 mm shaft through them
+parts | plain | nema 17 motor with a 60 mm disc
+open | plain | a fidget thing for meetings
+open | plain | a present for my dad
+open | plain | a hook for my coat
+open | plain | something to fix my broken chair
+cart | plain | a four wheeled cart with 80 mm wheels
+toy_car | plain | a wooden toy truck
+open | plain | a doorstop

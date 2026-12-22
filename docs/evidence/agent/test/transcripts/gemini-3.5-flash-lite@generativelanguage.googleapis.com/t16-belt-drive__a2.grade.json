@@ -1,0 +1,196 @@
+{
+ "brief_id": "t16-belt-drive",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "belt_drive",
+  "params": {
+   "profile": {
+    "equals": "gt2"
+   },
+   "driver_teeth": {
+    "min": 16
+   }
+  },
+  "derived": {
+   "Ratio": {
+    "min": 2.99,
+    "max": 3.01
+   },
+   "Centre distance": {
+    "min": 95,
+    "max": 105
+   }
+  }
+ },
+ "numbers": {
+  "stated": 12,
+  "found_in_tool_results": 11,
+  "from_brief": 1,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "100.483 mm",
+    "value": 100.483,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "and 48-tooth driven pulley) * **Shaft Spacing:** 100.483 mm centre",
+    "found": "tool_result"
+   },
+   {
+    "text": "105 mm",
+    "value": 105.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "belt, fitting comfortably within your 95–105 mm",
+    "found": "brief"
+   },
+   {
+    "text": "6 mm",
+    "value": 6.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "95–105 mm requirement) * **Belt:** GT2 profile, 6 mm width, 133",
+    "found": "tool_result"
+   },
+   {
+    "text": "266 mm",
+    "value": 266.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Belt:** GT2 profile, 6 mm width, 133 teeth (266 mm pitch",
+    "found": "tool_result"
+   },
+   {
+    "text": "5 mm",
+    "value": 5.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "133 teeth (266 mm pitch length) * **Bores:** 5 mm driver bore,",
+    "found": "tool_result"
+   },
+   {
+    "text": "8 mm",
+    "value": 8.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm pitch length) * **Bores:** 5 mm driver bore, 8 mm driven bore *",
+    "found": "tool_result"
+   },
+   {
+    "text": "11.93 g",
+    "value": 11.93,
+    "decimals": 2,
+    "unit": "g",
+    "context": "5 mm driver bore, 8 mm driven bore * **Mass:** 11.93 g total (1.54 g",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.54 g",
+    "value": 1.54,
+    "decimals": 2,
+    "unit": "g",
+    "context": "8 mm driven bore * **Mass:** 11.93 g total (1.54 g driver",
+    "found": "tool_result"
+   },
+   {
+    "text": "9.18 g",
+    "value": 9.18,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Mass:** 11.93 g total (1.54 g driver pulley, 9.18 g driven",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.22 g",
+    "value": 1.22,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(1.54 g driver pulley, 9.18 g driven pulley, 1.22 g TPU belt) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "168.4 °",
+    "value": 168.4,
+    "decimals": 1,
+    "unit": "°",
+    "context": "7.5 teeth engaged on the small pulley over a 168.4° wrap angle",
+    "found": "tool_result"
+   },
+   {
+    "text": "100 mm",
+    "value": 100.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**3D View & Downloads:** [GT2 Belt Drive 3-to-1 100mm",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/zXQiOVvl9GjXFY69PJGfqA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "belt_drive",
+  "name": "GT2 Belt Drive 3-to-1 100mm Spacing",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "profile": "gt2",
+   "driver_teeth": 16,
+   "driven_teeth": 48,
+   "belt_width": 6.0,
+   "centre_distance": 100.0,
+   "driver_bore": 5.0,
+   "driven_bore": 8.0,
+   "base_plate": false,
+   "plate_thickness": 5.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "belt_drive",
+    "measured": "belt_drive",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "params.profile",
+    "wanted": "= gt2",
+    "measured": "gt2",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "gt2"
+   },
+   {
+    "requirement": "params.driver_teeth",
+    "wanted": "≥ 16",
+    "measured": "16",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 16
+   },
+   {
+    "requirement": "derived.Ratio",
+    "wanted": "2.99 ≤ x ≤ 3.01",
+    "measured": "3.0000 : 1",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 3.0
+   },
+   {
+    "requirement": "derived.Centre distance",
+    "wanted": "95 ≤ x ≤ 105",
+    "measured": "100.483 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 100.483
+   }
+  ]
+ },
+ "outcome": "passed"
+}

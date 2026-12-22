@@ -1,0 +1,161 @@
+{
+ "id": "h2_nesting_demo",
+ "kind": "far",
+ "request": "For a nesting sample, make three separate concentric pieces. Start with a flat Ø76 × 8 mm base. Seat a Ø30 mm solid plug, 11 mm tall, at its center. Around the plug put a Ø54 mm outside ring, 8 mm tall, with 0.40 mm clearance across the diameter. Plug and ring both sit directly on the base.",
+ "date": "2026-12-09",
+ "pass": false,
+ "missed": [
+  "0 of 1 wheels or discs of 76 mm, 8 mm wide"
+ ],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 22315,
+ "seconds": 19.0,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [
+  "Waiting 2 s for Google Gemini's rate limit"
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": false,
+   "problems": [
+    "base: Corner radius must be less than half the shortest side."
+   ],
+   "advice": [],
+   "parts": 3
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 3
+  }
+ ],
+ "notes": [
+  "Base is a square plate of 76x76 mm and thickness 8 mm with a valid corner radius.",
+  "Solid plug is a Ø30 mm cylinder, 11 mm tall, resting at the center of the base.",
+  "Outside ring is a Ø54 mm tube, 8 mm tall, with an inner diameter providing 0.40 mm clearance around the plug."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 2 mates hold. 2 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (3 pairs checked)."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Nesting sample",
+  "units": "mm",
+  "ground": "base",
+  "parts": [
+   {
+    "id": "base",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Base plate",
+    "material": "petg",
+    "params": {
+     "length": 76.0,
+     "width": 76.0,
+     "thickness": 8.0,
+     "corner_radius": 20.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "plug",
+    "template": "custom",
+    "hardware": null,
+    "name": "Solid plug",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 11.0,
+     "diameter": 30.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "ring",
+    "template": "custom",
+    "hardware": null,
+    "name": "Outside ring",
+    "material": "petg",
+    "params": {
+     "base_shape": "tube",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 8.0,
+     "diameter": 54.0,
+     "inner_diameter": 30.4
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "ring.inner_diameter",
+    "to": "plug.diameter + 0.4",
+    "why": "0.40 mm clearance across the diameter"
+   }
+  ],
+  "mates": [
+   {
+    "a": "base.top",
+    "b": "plug.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Plug centered on the base"
+   },
+   {
+    "a": "base.top",
+    "b": "ring.bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Ring centered on the base around the plug"
+   }
+  ],
+  "joints": [],
+  "duty": null
+ },
+ "full_credit": false
+}

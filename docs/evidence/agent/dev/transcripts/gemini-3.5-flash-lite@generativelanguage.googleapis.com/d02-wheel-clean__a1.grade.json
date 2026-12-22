@@ -1,0 +1,201 @@
+{
+ "brief_id": "d02-wheel-clean",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "wheel",
+  "material": "pla",
+  "params": {
+   "diameter": {
+    "equals": 80
+   },
+   "width": {
+    "equals": 20
+   },
+   "bore_type": {
+    "equals": "round"
+   },
+   "bore_diameter": {
+    "equals": 6
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "to your exact specification in PLA.  [View the 80mm PLA Wheel in",
+    "found": "tool_result"
+   },
+   {
+    "text": "80.0 mm",
+    "value": 80.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "USDZ downloads)*  ### Measurements * **Size:** 80.0 mm × 80.0 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "80.0 mm",
+    "value": 80.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Measurements * **Size:** 80.0 mm × 80.0 mm × 20.0 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "20.0 mm",
+    "value": 20.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "Measurements * **Size:** 80.0 mm × 80.0 mm × 20.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.834 cm³",
+    "value": 40.834,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "mm × 20.0 mm (exact bounding box) * **Volume:** 40.834 cm³ * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "50.63 g",
+    "value": 50.63,
+    "decimals": 2,
+    "unit": "g",
+    "context": "box) * **Volume:** 40.834 cm³ * **Mass:** 50.63 g *",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.0 mm",
+    "value": 6.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "PLA ($1.24\\text{ g/cm}^3$) * **Shaft Bore:** 6.0 mm round with",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.1 mm",
+    "value": 0.1,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "g/cm}^3$) * **Shaft Bore:** 6.0 mm round with 0.1 mm diametral",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/Os9GwVcB057tbZPblKcc5A",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "wheel",
+  "name": "80mm PLA Wheel",
+  "material": "pla",
+  "units": "mm",
+  "params": {
+   "diameter": 80.0,
+   "width": 20.0,
+   "rim_thickness": 5.0,
+   "web_thickness": 4.0,
+   "web_position": "flush",
+   "hub_diameter": 14.0,
+   "hub_extension": 0.0,
+   "bore_type": "round",
+   "bore_diameter": 6.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.1,
+   "tire_groove": false,
+   "tire_groove_width": 9.0,
+   "tire_groove_depth": 2.0,
+   "traction_grooves": 0,
+   "traction_groove_width": 1.5,
+   "traction_groove_depth": 1.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 10.0,
+   "mounting_holes": 0,
+   "mounting_hole_diameter": 3.2,
+   "mounting_hole_pcd": 22.0,
+   "edge_fillet": 0.0,
+   "edge_chamfer": 0.0,
+   "include_tire": false,
+   "tire_thickness": 3.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 8,
+  "total": 8,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "wheel",
+    "measured": "wheel",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "pla (PLA)",
+    "measured": "pla (PLA)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 7 checks of this part"
+   },
+   {
+    "requirement": "no_warnings",
+    "wanted": "no check warns or fails",
+    "measured": "0 warn or fail",
+    "passed": true,
+    "how": "status of FORGE's 7 checks of this part"
+   },
+   {
+    "requirement": "params.diameter",
+    "wanted": "= 80 mm",
+    "measured": "80.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 80.0
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 20 mm",
+    "measured": "20.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 20.0
+   },
+   {
+    "requirement": "params.bore_type",
+    "wanted": "= round",
+    "measured": "round",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "round"
+   },
+   {
+    "requirement": "params.bore_diameter",
+    "wanted": "= 6 mm",
+    "measured": "6.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

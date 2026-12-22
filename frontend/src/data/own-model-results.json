@@ -1,0 +1,31 @@
+{
+  "measured_on": "2026-12-21",
+  "model": { "name": "Qwen3.5", "size": "0.8B", "licence": "Apache 2.0" },
+  "tries": 3,
+  "practice": {
+    "designs_of": 32,
+    "declines_of": 8,
+    "changes_of": 30,
+    "first_try_of": 40,
+    "copy_rule": { "designs": 8, "declines": 0 },
+    "rounds": [
+      { "round": 0, "lessons": null, "own_lessons": null, "designs": 1, "declines": 2, "changes": null, "first_try": 1 },
+      { "round": 1, "lessons": 11398, "own_lessons": 0, "designs": 16, "declines": 8, "changes": null, "first_try": 23 },
+      { "round": 2, "lessons": 20154, "own_lessons": 0, "designs": 22, "declines": 8, "changes": 25, "first_try": 29 },
+      { "round": 3, "lessons": 33605, "own_lessons": null, "designs": 21, "declines": 6, "changes": 26, "first_try": 27 },
+      { "round": 4, "lessons": 20496, "own_lessons": null, "designs": 24, "declines": 5, "changes": 25, "first_try": 29 },
+      { "round": 5, "lessons": 7830, "own_lessons": null, "designs": 24, "declines": 8, "changes": 22, "first_try": 31,
+        "earlier": { "designs": 23, "declines": 8 } },
+      { "round": 6, "lessons": 12787, "own_lessons": null, "designs": 25, "declines": 8, "changes": 25, "first_try": 31, "picked": true }
+    ]
+  },
+  "sealed": {
+    "measured_on": "2026-12-21",
+    "round": 6,
+    "designs_of": 48,
+    "declines_of": 12,
+    "copy_rule": { "designs": 9, "declines": 3 },
+    "before": { "designs": 2, "declines": 8 },
+    "after": { "designs": 27, "declines": 12 }
+  }
+}

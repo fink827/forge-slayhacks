@@ -1,0 +1,38 @@
+# Docker's own log files grow without end unless told otherwise: 3 files of 10 MB per service.
+x-logging: &logging
+  driver: local
+  options: { max-size: "10m", max-file: "3" }
+
+services:
+  backend:
+    # a small PID 1 that collects stopped helper processes; the health check needs it (forge/healthcheck.py)
+    init: true
+    logging: *logging
+    stop_grace_period: 20s  # uvicorn gives open requests 10 s (backend/Dockerfile)
+    build: ./backend
+    # optional: backend/.env is git-ignored, so a fresh clone has none (needs Compose ≥ 2.24)
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      FORGE_CORS_ORIGINS: http://localhost:3000
+      # the Next.js server is the one proxy in front of the backend (it appends X-Forwarded-For)
+      FORGE_TRUSTED_PROXIES: "1"
+      # no request falls into the shared 'local' workspace, which anyone who can reach the port could
+      # read and change (the web page always sends its own workspace id)
+      FORGE_REQUIRE_WORKSPACE: "1"
+    volumes: [forge-data:/data]
+    restart: unless-stopped
+  frontend:
+    build:
+      context: ./frontend
+      args: { FORGE_API_URL: "http://backend:8000" }
+    # This computer only: plain http must not carry anyone's AI key over a network. FORGE_BIND=0.0.0.0
+    # opens it to the network; docker-compose.prod.yml (HTTPS) is the way to publish FORGE.
+    ports: ["${FORGE_BIND:-127.0.0.1}:3000:3000"]
+    init: true
+    logging: *logging
+    depends_on: [backend]
+    restart: unless-stopped
+volumes:
+  forge-data:

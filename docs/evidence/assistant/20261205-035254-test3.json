@@ -1,0 +1,32 @@
+{
+  "stamp": "20261205-035254",
+  "set": "test3",
+  "built": true,
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "effort": null,
+  "results": [
+    {
+      "engine": "rules",
+      "passed": 62,
+      "total": 62,
+      "not_answered": 0,
+      "rows": []
+    },
+    {
+      "engine": "gemini",
+      "passed": 60,
+      "total": 62,
+      "not_answered": 0,
+      "rows": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 700916,
+    "output_tokens": 15073,
+    "calls": 61,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "cost_usd": null
+}

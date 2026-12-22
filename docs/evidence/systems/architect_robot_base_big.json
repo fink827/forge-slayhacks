@@ -1,0 +1,728 @@
+{
+ "request": "A two-wheel robot base 220 mm long and 150 mm wide with 110 mm wheels that carries 2 kg up an 8 degree slope.",
+ "date": "2026-12-07",
+ "seconds": 17.2,
+ "events": [
+  {
+   "type": "working",
+   "text": "Waiting for the model's proposal"
+  },
+  {
+   "type": "working",
+   "text": "FORGE is building and checking the proposal"
+  },
+  {
+   "type": "attempt",
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "parts": 9
+  }
+ ],
+ "ok": true,
+ "provider": "Google Gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 11606,
+ "stopped_by": null,
+ "error": null,
+ "notes": [
+  "Deck dimensions set to 220 mm long and 150 mm wide.",
+  "Wheel diameter set to 110 mm.",
+  "Duty payload set to 2 kg and slope set to 8 degrees."
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "parts": 9
+  }
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 8 mates hold. 8 were measured on the solids (axes in line, clearances, faces touching); the other 0 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (294 pairs checked). 6 screws thread into a tap-drill hole; those pairs are checked under Fasteners instead."
+  },
+  {
+   "id": "fasteners",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "Screws: 4 \u00d7 ISO 4762 M3\u00d710, 2 \u00d7 ISO 4762 M3\u00d720, 8 \u00d7 ISO 4762 M3\u00d78. Material under each head and behind each thread is measured on the solids; lengths are picked from ISO 4762. Thread engagement is judged by a rule of thumb, not a strength calculation."
+  },
+  {
+   "id": "ground",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "2 wheels stand on one plane (within 0.05 mm); nothing else reaches below it. skid_front clears the ground by 0.50 mm; skid_rear clears the ground by 0.50 mm."
+  },
+  {
+   "id": "coupling",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "Each wheel's D-shaped bore sits on the flat of its motor's shaft (wheel_l: 0.05 mm between the bore's flat and the shaft's; wheel_r: 0.05 mm between the bore's flat and the shaft's; up to 0.15 mm is accepted). How much torque a printed flat carries is not calculated; nothing but the fit keeps the wheel from sliding off the shaft."
+  },
+  {
+   "id": "stability",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "The centre of gravity (3.24 kg with the payload) is 58.1 mm above the ground and 64.7 mm inside the nearest edge of its footprint: it tips beyond a 48.1\u00b0 slope; the duty asks for 8\u00b0."
+  },
+  {
+   "id": "drive",
+   "status": "pass",
+   "basis": "calculated",
+   "detail": "Each of the 2 driven wheels (radius 55.0 mm, measured) needs 19.2 N\u00b7cm to move 3.24 kg up 8\u00b0 while accelerating at 0.5 m/s\u00b2, and turns at 52 rev/min for 0.3 m/s. The motor's holding torque is 59.0 N\u00b7cm, 3.1 times that. A stepper delivers less than its holding torque once it turns, and its torque-speed curve is not on record; the rule of thumb used here asks for 2 times."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Two-wheel robot base",
+  "units": "mm",
+  "ground": "deck",
+  "parts": [
+   {
+    "id": "deck",
+    "template": "mounting_plate",
+    "hardware": null,
+    "name": "Deck",
+    "material": "petg",
+    "params": {
+     "length": 220.0,
+     "width": 150.0,
+     "thickness": 6.0,
+     "corner_radius": 8.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "skid_front",
+    "template": "custom",
+    "hardware": null,
+    "name": "Front skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 18.35,
+     "diameter": 16.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "skid_rear",
+    "template": "custom",
+    "hardware": null,
+    "name": "Rear skid",
+    "material": "petg",
+    "params": {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 18.35,
+     "diameter": 16.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket_l",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Left motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 2.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor_l",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Left motor",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "wheel_l",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Left wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 110.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   },
+   {
+    "id": "bracket_r",
+    "template": "bracket",
+    "hardware": null,
+    "name": "Right motor bracket",
+    "material": "petg",
+    "params": {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 2.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    },
+    "features": []
+   },
+   {
+    "id": "motor_r",
+    "template": null,
+    "hardware": "stepperonline_17hs19_2004s1",
+    "name": "Right motor",
+    "material": null,
+    "params": {},
+    "features": []
+   },
+   {
+    "id": "wheel_r",
+    "template": "wheel",
+    "hardware": null,
+    "name": "Right wheel",
+    "material": "petg",
+    "params": {
+     "diameter": 110.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    },
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "skid_front.height",
+    "to": "wheel_l.diameter / 2 - (bracket_l.upright_height + bracket_l.thickness) / 2 - deck.thickness - 0.5",
+    "why": "the skids reach 0.5 mm short of the ground the wheels stand on"
+   },
+   {
+    "set": "skid_rear.height",
+    "to": "skid_front.height",
+    "why": ""
+   },
+   {
+    "set": "bracket_l.width",
+    "to": "motor_l.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_l.upright_height",
+    "to": "motor_l.flange + bracket_l.thickness + 10",
+    "why": "room under the motor for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_l.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_l.bore_diameter",
+    "to": "motor_l.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_l.hub_diameter",
+    "to": "max(14, motor_l.shaft_diameter * 2.4)",
+    "why": ""
+   },
+   {
+    "set": "wheel_l.flat_depth",
+    "to": "motor_l.shaft_diameter - motor_l.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "bracket_r.width",
+    "to": "motor_r.flange + 4",
+    "why": "2 mm of bracket each side of the motor"
+   },
+   {
+    "set": "bracket_r.upright_height",
+    "to": "motor_r.flange + bracket_r.thickness + 10",
+    "why": "room under the motor for the 3 mm heads of the screws that hold the bracket down"
+   },
+   {
+    "set": "bracket_r.hole_diameter",
+    "to": 3.4,
+    "why": "ISO 273 medium clearance for M3"
+   },
+   {
+    "set": "wheel_r.bore_diameter",
+    "to": "motor_r.shaft_diameter",
+    "why": "the wheel sits on the motor shaft"
+   },
+   {
+    "set": "wheel_r.hub_diameter",
+    "to": "max(14, motor_r.shaft_diameter * 2.4)",
+    "why": ""
+   },
+   {
+    "set": "wheel_r.flat_depth",
+    "to": "motor_r.shaft_diameter - motor_r.shaft_flat_across",
+    "why": "the bore's flat matches the flat on the motor shaft"
+   },
+   {
+    "set": "wheel_r.diameter",
+    "to": "wheel_l.diameter",
+    "why": "both wheels are the same size"
+   },
+   {
+    "set": "wheel_r.width",
+    "to": "wheel_l.width",
+    "why": ""
+   }
+  ],
+  "mates": [
+   {
+    "a": "deck.bottom",
+    "b": "skid_front.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "deck.length / 2 - 14",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Front skid under the deck"
+   },
+   {
+    "a": "deck.bottom",
+    "b": "skid_rear.top",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": "14 - deck.length / 2",
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Rear skid under the deck"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_l.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": "1 * (deck.width / 2 - bracket_l.base_length / 2)",
+    "angle": -90.0,
+    "title": "Left bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_l.upright_inner",
+    "b": "motor_l.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left motor against its bracket"
+   },
+   {
+    "a": "motor_l.shaft",
+    "b": "wheel_l.bore",
+    "kind": "align",
+    "offset": "motor_l.shaft_length - wheel_l.width / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Left wheel on the motor shaft"
+   },
+   {
+    "a": "deck.top",
+    "b": "bracket_r.base_bottom",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": "-1 * (deck.width / 2 - bracket_r.base_length / 2)",
+    "angle": 90.0,
+    "title": "Right bracket on the deck, upright flush with the edge"
+   },
+   {
+    "a": "bracket_r.upright_inner",
+    "b": "motor_r.face",
+    "kind": "against",
+    "offset": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right motor against its bracket"
+   },
+   {
+    "a": "motor_r.shaft",
+    "b": "wheel_r.bore",
+    "kind": "align",
+    "offset": "motor_r.shaft_length - wheel_r.width / 2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Right wheel on the motor shaft"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "bolt",
+    "at": "skid_front.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "deck"
+    ],
+    "into": "skid_front",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Front skid screw"
+   },
+   {
+    "kind": "bolt",
+    "at": "skid_rear.top",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "deck"
+    ],
+    "into": "skid_rear",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Rear skid screw"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_l.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "title": "Left motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Left motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Left motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Left motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_l.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Left motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Left bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_l.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_l"
+    ],
+    "into": "deck",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Left bracket screw 2"
+   },
+   {
+    "kind": "pass",
+    "at": "motor_r.pilot",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.3,
+    "title": "Right motor's pilot boss and shaft through the bracket"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Right motor screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Right motor screw 2"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_3",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Right motor screw 3"
+   },
+   {
+    "kind": "bolt",
+    "at": "motor_r.mount_4",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": null,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Right motor screw 4"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_1",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Right bracket screw 1"
+   },
+   {
+    "kind": "bolt",
+    "at": "bracket_r.base_hole_2",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": false,
+    "through": [
+     "bracket_r"
+    ],
+    "into": "deck",
+    "size": "M3",
+    "fit": "medium",
+    "clearance": 0.4,
+    "title": "Right bracket screw 2"
+   }
+  ],
+  "duty": {
+   "kind": "wheeled_base",
+   "drives": [
+    {
+     "motor": "motor_l",
+     "wheel": "wheel_l"
+    },
+    {
+     "motor": "motor_r",
+     "wheel": "wheel_r"
+    }
+   ],
+   "supports": [
+    "skid_front",
+    "skid_rear"
+   ],
+   "up": "deck.top",
+   "payload_kg": 2.0,
+   "payload_on": "deck.top",
+   "payload_height": 40.0,
+   "slope_deg": 8.0,
+   "speed_m_s": 0.3,
+   "accel_m_s2": 0.5,
+   "rolling_resistance": 0.03
+  }
+ }
+}

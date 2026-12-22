@@ -1,0 +1,266 @@
+{
+ "brief_id": "t23-sheet-m6",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "sheet_metal_bracket",
+  "material": "al6061",
+  "params": {
+   "form": {
+    "equals": "l_bracket"
+   },
+   "thickness": {
+    "equals": 3
+   },
+   "width": {
+    "equals": 80
+   },
+   "flange_a": {
+    "equals": 60
+   },
+   "flange_b": {
+    "equals": 60
+   },
+   "holes_a": {
+    "equals": 3
+   },
+   "holes_b": {
+    "equals": 3
+   },
+   "hole_diameter": {
+    "min": 6.4,
+    "max": 7.0
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 12,
+  "found_in_tool_results": 12,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "3 mm",
+    "value": 3.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "been designed to your exact specification from 3 mm Aluminium",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.0 mm",
+    "value": 6.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "cracking, the inside bend radius was set to 6.0 mm ($2\\times$",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Size (X × Y × Z bounding box):** 60.0 × 80.0 × 60.0 mm - **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "80.0 mm",
+    "value": 80.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Size (X × Y × Z bounding box):** 60.0 × 80.0 × 60.0 mm - **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Size (X × Y × Z bounding box):** 60.0 × 80.0 × 60.0 mm - **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "71.97 g",
+    "value": 71.97,
+    "decimals": 2,
+    "unit": "g",
+    "context": "box):** 60.0 × 80.0 × 60.0 mm - **Mass:** 71.97 g (exact,",
+    "found": "tool_result"
+   },
+   {
+    "text": "26.654 cm³",
+    "value": 26.654,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "× 60.0 mm - **Mass:** 71.97 g (exact, volume 26.654 cm³) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.7 g",
+    "value": 2.7,
+    "decimals": 1,
+    "unit": "g",
+    "context": "26.654 cm³) - **Material:** Aluminium 6061-T6 (2.7 g/cm³) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "60 mm",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Aluminium 6061-T6 (2.7 g/cm³) - **Flanges:** 60 mm each, 80 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "6061-T6 (2.7 g/cm³) - **Flanges:** 60 mm each, 80 mm wide, 3 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "3 mm",
+    "value": 3.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "g/cm³) - **Flanges:** 60 mm each, 80 mm wide, 3 mm thickness -",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.8 mm",
+    "value": 6.8,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Holes:** 3 M6 clearance holes ($\\varnothing$6.8 mm) in each",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/30mlSiohIJp_3b1TCjLaug",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "sheet_metal_bracket",
+  "name": "Sheet-metal L-bracket",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "thickness": 3.0,
+   "width": 80.0,
+   "flange_a": 60.0,
+   "flange_b": 60.0,
+   "bend_angle": 90.0,
+   "bend_radius": 6.0,
+   "k_factor": 0.44,
+   "holes_a": 3,
+   "holes_b": 3,
+   "hole_diameter": 6.8,
+   "hole_edge": 10.0,
+   "form": "l_bracket",
+   "flange_c": 30.0,
+   "holes_c": 2
+  },
+  "features": []
+ },
+ "check": {
+  "met": 12,
+  "total": 12,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "sheet_metal_bracket",
+    "measured": "sheet_metal_bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "no_warnings",
+    "wanted": "no check warns or fails",
+    "measured": "0 warn or fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "params.form",
+    "wanted": "= l_bracket",
+    "measured": "l_bracket",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "l_bracket"
+   },
+   {
+    "requirement": "params.thickness",
+    "wanted": "= 3 mm",
+    "measured": "3.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3.0
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 80 mm",
+    "measured": "80.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 80.0
+   },
+   {
+    "requirement": "params.flange_a",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   },
+   {
+    "requirement": "params.flange_b",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   },
+   {
+    "requirement": "params.holes_a",
+    "wanted": "= 3",
+    "measured": "3",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3
+   },
+   {
+    "requirement": "params.holes_b",
+    "wanted": "= 3",
+    "measured": "3",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3
+   },
+   {
+    "requirement": "params.hole_diameter",
+    "wanted": "6.4 ≤ x ≤ 7 mm",
+    "measured": "6.8 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.8
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,612 @@
+{
+  "groups": {
+    "vibration": {
+      "beam_mm": [
+        120.0,
+        6.0,
+        4.0
+      ],
+      "material": "pla",
+      "modes": [
+        {
+          "case": "Clamped–free, 1st bending (thin direction)",
+          "forge_hz": 75.66,
+          "theory_hz": 75.39,
+          "error_pct": 0.364,
+          "quality": "normal"
+        },
+        {
+          "case": "Clamped–free, 1st bending (wide direction)",
+          "forge_hz": 113.26,
+          "theory_hz": 113.08,
+          "error_pct": 0.154,
+          "quality": "normal"
+        },
+        {
+          "case": "Clamped–free, 2nd bending (thin direction)",
+          "forge_hz": 471.9,
+          "theory_hz": 472.45,
+          "error_pct": -0.116,
+          "quality": "normal"
+        },
+        {
+          "case": "Free–free, 1st bending (thin direction)",
+          "forge_hz": 477.91,
+          "theory_hz": 479.71,
+          "error_pct": -0.376,
+          "quality": "coarse"
+        },
+        {
+          "case": "Free–free, 1st bending (wide direction)",
+          "forge_hz": 713.19,
+          "theory_hz": 719.57,
+          "error_pct": -0.886,
+          "quality": "coarse"
+        }
+      ],
+      "effective_mass_pct": {
+        "first_bending": 61.17,
+        "second_bending": 18.84,
+        "closed_form_first": 61.3,
+        "closed_form_second": 18.8
+      },
+      "free_free_max_effective_mass": 2.761972875314692e-22,
+      "free_free_rigid_body_modes": 6,
+      "material_ratio": {
+        "al_over_pla": 3.0022,
+        "sqrt_E_over_rho": 3.0068,
+        "error_pct": -0.154
+      },
+      "mesh_dofs": 7287,
+      "cantilever_first_by_level": {
+        "coarse": {
+          "first_hz": 75.71,
+          "error_pct": 0.423
+        },
+        "normal": {
+          "first_hz": 75.66,
+          "error_pct": 0.364
+        },
+        "fine": {
+          "first_hz": 75.65,
+          "error_pct": 0.342
+        }
+      }
+    },
+    "vibration_bracket": {
+      "coarse": {
+        "first_hz": 448.1,
+        "dofs": 15537,
+        "seconds": 1.1
+      },
+      "normal": {
+        "first_hz": 446.9,
+        "dofs": 22080,
+        "seconds": 2.8
+      },
+      "fine": {
+        "first_hz": 437.8,
+        "dofs": 29223,
+        "seconds": 4.3
+      },
+      "static_fine": {
+        "first_hz": 432.9,
+        "dofs": 145887,
+        "seconds": 134.4
+      },
+      "normal_above_fine_pct": 2.079,
+      "coarse_above_fine_pct": 2.353,
+      "normal_above_static_fine_pct": 3.234,
+      "setup": "Bolted to a wall through its 2 upright holes; the load pushes down on the shelf."
+    },
+    "vibration_timing": {
+      "bracket": {
+        "seconds": 3.0,
+        "dofs": 22080,
+        "first_hz": 446.9
+      },
+      "mounting_plate": {
+        "seconds": 1.1,
+        "dofs": 23715,
+        "first_hz": 765.5
+      },
+      "bearing_housing": {
+        "seconds": 1.2,
+        "dofs": 16689,
+        "first_hz": 5697.5
+      },
+      "enclosure": {
+        "seconds": 6.3,
+        "dofs": 31086,
+        "first_hz": 687.1
+      },
+      "wheel": {
+        "seconds": 1.9,
+        "dofs": 18759,
+        "first_hz": 8652.0
+      },
+      "timing_pulley": {
+        "seconds": 12.6,
+        "dofs": 23910,
+        "first_hz": 8170.3
+      },
+      "shaft_coupler": {
+        "seconds": 7.8,
+        "dofs": 24375,
+        "first_hz": 4447.5
+      },
+      "spur_gear": {
+        "seconds": 25.6,
+        "dofs": 60780,
+        "first_hz": 20991.2
+      }
+    },
+    "load_cases": {
+      "setup": "Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+      "cases": [
+        {
+          "name": "Down",
+          "safety_factor_p99": 5.26,
+          "p99_von_mises_mpa": 9.505,
+          "max_displacement_mm": 2.0444
+        },
+        {
+          "name": "Sideways",
+          "safety_factor_p99": 12.708,
+          "p99_von_mises_mpa": 3.935,
+          "max_displacement_mm": 0.4156
+        }
+      ],
+      "governing": "Down",
+      "envelope_safety_factor_p99": 5.26,
+      "envelope_not_above_any_case": true,
+      "single_down_equals_case": true,
+      "seconds_one_case": 5.3,
+      "seconds_two_cases": 7.9,
+      "solve_seconds_one_case": 3.9,
+      "solve_seconds_two_cases": 6.5
+    },
+    "supports": {
+      "confined_bar": {
+        "bar_mm": [
+          40.0,
+          10.0,
+          10.0
+        ],
+        "force_n": 1000.0,
+        "shortening_mm": 0.068003,
+        "closed_form_mm": 0.068,
+        "error_pct": 0.005
+      },
+      "fixed_guided_static": {
+        "beam_mm": [
+          100.0,
+          10.0,
+          10.0
+        ],
+        "gravity_g": 200.0,
+        "guided_mm": 0.353885,
+        "closed_form_mm": 0.358776,
+        "error_pct": -1.363,
+        "cantilever_mm": 1.040317,
+        "cantilever_closed_form_mm": 1.053647,
+        "cantilever_error_pct": -1.265
+      },
+      "fixed_guided_frequency": {
+        "beam_mm": [
+          120.0,
+          6.0,
+          4.0
+        ],
+        "forge_hz": 120.26,
+        "theory_hz": 119.93,
+        "error_pct": 0.273
+      }
+    },
+    "assembly": {
+      "parts": 9,
+      "pairs_checked": 36,
+      "overlaps": 0,
+      "mates": 17,
+      "mates_holding": 17,
+      "selected_screw": "4 × ISO 4762 M3×8",
+      "screw_selection_by_plate_mm": {
+        "3.2": {
+          "designation": "ISO 4762 M3×6",
+          "engagement_mm": 2.8,
+          "meets_minimum": false
+        },
+        "4": {
+          "designation": "ISO 4762 M3×8",
+          "engagement_mm": 4.0,
+          "meets_minimum": true
+        },
+        "6": {
+          "designation": "ISO 4762 M3×10",
+          "engagement_mm": 4.0,
+          "meets_minimum": true
+        }
+      },
+      "measured": {
+        "pilot_clearance_mm": 0.3,
+        "motor_shaft_in_coupler_clearance_mm": 0.15,
+        "shaft_end_gap_mm": 1.0
+      },
+      "screw_length_12": {
+        "overlaps": [
+          {
+            "a": "Motor",
+            "b": "Screw 1",
+            "volume_mm3": 24.411274
+          },
+          {
+            "a": "Motor",
+            "b": "Screw 2",
+            "volume_mm3": 24.411274
+          },
+          {
+            "a": "Motor",
+            "b": "Screw 3",
+            "volume_mm3": 24.411274
+          },
+          {
+            "a": "Motor",
+            "b": "Screw 4",
+            "volume_mm3": 24.411274
+          }
+        ],
+        "closed_form_mm3": 24.411274,
+        "max_error_pct": 0.0,
+        "screw_check": "fail"
+      },
+      "gear_pair_flank_gap_mm": 0.094,
+      "gear_pair_closed_form_mm": 0.094,
+      "seconds_build": 0.99,
+      "seconds_overlap_check": 0.06
+    },
+    "overlap_timing": {
+      "motor_mount": {
+        "seconds_build": 0.55,
+        "seconds_overlap_check": 0.06
+      },
+      "spur_gear_pair": {
+        "seconds_build": 2.07,
+        "seconds_overlap_check": 0.25
+      },
+      "helical_gear_pair_20deg": {
+        "seconds_build": 5.99,
+        "seconds_overlap_check": 0.48
+      }
+    },
+    "sheet_metal": {
+      "inputs": {
+        "thickness": 2.0,
+        "bend_radius": 2.0,
+        "k_factor": 0.44,
+        "bend_angle": 90.0,
+        "flange_a": 40.0,
+        "flange_b": 30.0,
+        "width": 50.0
+      },
+      "bend_allowance_mm": 4.5239,
+      "outside_setback_mm": 4.0,
+      "bend_deduction_mm": 3.4761,
+      "flat_length_mm": 66.5239,
+      "dxf_read_back": {
+        "width_mm": 66.5239,
+        "height_mm": 50.0,
+        "holes": 4,
+        "bend_lines": 1,
+        "bend_x_mm": [
+          38.2619
+        ],
+        "cut_length_mm": 289.5965,
+        "export_ok": true
+      },
+      "k05_volume": {
+        "solid_mm3": 6671.238898,
+        "flat_mm3": 6671.238898,
+        "rel_diff": 2.7266140987406257e-16
+      }
+    },
+    "snap_fit": {
+      "petg": {
+        "e_mpa": 2100.0,
+        "strain_pct": 1.125,
+        "allowable_strain_pct": 2.381,
+        "deflection_force_n": 6.3,
+        "mating_force_n": 6.685,
+        "separation_force_n": "locked",
+        "checks": {
+          "snap_strain": "pass",
+          "snap_force": "info",
+          "snap_release": "info"
+        }
+      },
+      "pla": {
+        "e_mpa": 3500.0,
+        "strain_pct": 1.125,
+        "allowable_strain_pct": 1.429,
+        "deflection_force_n": 10.5,
+        "mating_force_n": 11.142,
+        "separation_force_n": "locked",
+        "checks": {
+          "snap_strain": "pass",
+          "snap_force": "info",
+          "snap_release": "info"
+        }
+      },
+      "inputs": {
+        "length": 20.0,
+        "thickness": 2.0,
+        "width": 8.0,
+        "undercut": 1.5,
+        "friction": 0.3,
+        "lead_angle": 30.0,
+        "return_angle": 90.0
+      }
+    },
+    "fits": [
+      {
+        "fit": "25 H7/g6",
+        "hole_um": [
+          0.0,
+          21.0
+        ],
+        "shaft_um": [
+          -20.0,
+          -7.0
+        ],
+        "clearance_um": [
+          7.0,
+          41.0
+        ],
+        "kind": "clearance"
+      },
+      {
+        "fit": "25 H7/h6",
+        "hole_um": [
+          0.0,
+          21.0
+        ],
+        "shaft_um": [
+          -13.0,
+          0.0
+        ],
+        "clearance_um": [
+          0.0,
+          34.0
+        ],
+        "kind": "clearance"
+      },
+      {
+        "fit": "10 H7/k6",
+        "hole_um": [
+          0.0,
+          15.0
+        ],
+        "shaft_um": [
+          1.0,
+          10.0
+        ],
+        "clearance_um": [
+          -10.0,
+          14.0
+        ],
+        "kind": "transition"
+      },
+      {
+        "fit": "40 H7/p6",
+        "hole_um": [
+          0.0,
+          25.0
+        ],
+        "shaft_um": [
+          26.0,
+          42.0
+        ],
+        "clearance_um": [
+          -42.0,
+          -1.0
+        ],
+        "kind": "interference"
+      },
+      {
+        "fit": "50 H8/f7",
+        "hole_um": [
+          0.0,
+          39.0
+        ],
+        "shaft_um": [
+          -50.0,
+          -25.0
+        ],
+        "clearance_um": [
+          25.0,
+          89.0
+        ],
+        "kind": "clearance"
+      },
+      {
+        "fit": "30 H7/n6",
+        "hole_um": [
+          0.0,
+          21.0
+        ],
+        "shaft_um": [
+          15.0,
+          28.0
+        ],
+        "clearance_um": [
+          -28.0,
+          6.0
+        ],
+        "kind": "transition"
+      },
+      {
+        "fit": "60 H9/d9",
+        "hole_um": [
+          0.0,
+          74.0
+        ],
+        "shaft_um": [
+          -174.0,
+          -100.0
+        ],
+        "clearance_um": [
+          100.0,
+          248.0
+        ],
+        "kind": "clearance"
+      },
+      {
+        "fit": "8 H7/js6",
+        "hole_um": [
+          0.0,
+          15.0
+        ],
+        "shaft_um": [
+          -4.5,
+          4.5
+        ],
+        "clearance_um": [
+          -4.5,
+          19.5
+        ],
+        "kind": "transition"
+      },
+      {
+        "fit": "20 H11/d11",
+        "hole_um": [
+          0.0,
+          130.0
+        ],
+        "shaft_um": [
+          -195.0,
+          -65.0
+        ],
+        "clearance_um": [
+          65.0,
+          325.0
+        ],
+        "kind": "clearance"
+      },
+      {
+        "fit": "6 H7/m6",
+        "hole_um": [
+          0.0,
+          12.0
+        ],
+        "shaft_um": [
+          4.0,
+          12.0
+        ],
+        "clearance_um": [
+          -12.0,
+          8.0
+        ],
+        "kind": "transition"
+      }
+    ],
+    "threads": {
+      "M8×1": {
+        "in_phase_mm3": {
+          "37°": 0.0,
+          "90°": 0.0,
+          "120°": 0.0
+        },
+        "half_pitch_off_mm3": 10.896,
+        "other_pitch_nut": "M8×1.25",
+        "other_pitch_nut_mm3": 7.581
+      },
+      "1/4-20 UNC": {
+        "in_phase_mm3": {
+          "37°": 0.0,
+          "90°": 0.0,
+          "120°": 0.0
+        },
+        "half_pitch_off_mm3": 10.049,
+        "other_pitch_nut": "1/4-28 UNF",
+        "other_pitch_nut_mm3": 2.069
+      },
+      "translation_artefact_m8x1": {
+        "raw_boolean_mm3": 668.56,
+        "nut_volume_mm3": 668.56
+      },
+      "tensile_stress_area_mm2": {
+        "M8×1": 39.17,
+        "M8": 36.61
+      }
+    },
+    "step_import": {
+      "holes": 4,
+      "hole_diameters_mm": [
+        3.0
+      ],
+      "hole_depths_mm": [
+        4.5
+      ],
+      "bosses_mm": [
+        22.0
+      ],
+      "pattern": "4 × Ø3 holes on a 31 mm square",
+      "screw": "M3",
+      "clearance_hole_mm": 3.4,
+      "plate_mm": {
+        "length": 44.6,
+        "width": 44.6,
+        "thickness": 5.0
+      },
+      "checks": {
+        "overlap_mm3": 0,
+        "gap_mm": 0.0,
+        "touching": true,
+        "worst_axis_offset_mm": 7.105427357601002e-15,
+        "holes_checked": 4,
+        "ok": true
+      }
+    },
+    "standoff": {
+      "m3_hex_spacer_10mm": {
+        "volume_mm3": 171.181,
+        "hand_calculation_mm3": 171.181
+      }
+    },
+    "hinge": {
+      "pin_clearance_mm": 0.3,
+      "knuckle_gap_mm": 0.3,
+      "overlaps_by_angle": {
+        "0°": 0,
+        "45°": 0,
+        "90°": 0,
+        "135°": 0,
+        "180°": 0,
+        "270°": 0
+      }
+    }
+  },
+  "seconds": {
+    "vibration": 1.9,
+    "vibration_bracket": 142.8,
+    "vibration_timing": 60.7,
+    "load_cases": 13.2,
+    "supports": 4.0,
+    "assembly": 3.6,
+    "overlap_timing": 18.9,
+    "sheet_metal": 0.1,
+    "snap_fit": 0.3,
+    "fits": 0.0,
+    "threads": 94.0,
+    "step_import": 0.3,
+    "standoff": 0.0,
+    "hinge": 2.4
+  },
+  "machine": {
+    "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "python": "3.14.3",
+    "git_commit": "[revision omitted]+uncommitted backend changes",
+    "date": "2026-11-10 19:40 EST",
+    "seconds_total": 342.1
+  }
+}

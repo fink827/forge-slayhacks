@@ -1,0 +1,303 @@
+{
+ "brief_id": "t22-z-bracket",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "sheet_metal_bracket",
+  "material": "al6061",
+  "params": {
+   "form": {
+    "equals": "z_bracket"
+   },
+   "thickness": {
+    "equals": 2
+   },
+   "width": {
+    "equals": 30
+   },
+   "flange_a": {
+    "equals": 25
+   },
+   "flange_b": {
+    "equals": 40
+   },
+   "flange_c": {
+    "equals": 25
+   },
+   "holes_a": {
+    "equals": 1
+   },
+   "holes_b": {
+    "equals": 1
+   },
+   "holes_c": {
+    "equals": 1
+   },
+   "hole_diameter": {
+    "equals": 5.5
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 15,
+  "found_in_tool_results": 15,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Material:** Aluminium 6061-T6 * **Width:** 30.0 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "6061-T6 * **Width:** 30.0 mm * **Thickness:** 2.0 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 mm",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "30.0 mm * **Thickness:** 2.0 mm * **Flanges:** 25 mm, 40 mm, and",
+    "found": "tool_result"
+   },
+   {
+    "text": "40 mm",
+    "value": 40.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm * **Thickness:** 2.0 mm * **Flanges:** 25 mm, 40 mm, and 25 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 mm",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "2.0 mm * **Flanges:** 25 mm, 40 mm, and 25 mm * **Holes:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.5 mm",
+    "value": 5.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "25 mm, 40 mm, and 25 mm * **Holes:** One 5.5 mm diameter hole",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "of the three flanges * **Inside Bend Radius:** 2.0 mm * **Bend",
+    "found": "tool_result"
+   },
+   {
+    "text": "90 °",
+    "value": 90.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "**Inside Bend Radius:** 2.0 mm * **Bend Angle:** 90°  ###",
+    "found": "tool_result"
+   },
+   {
+    "text": "48.0 mm",
+    "value": 48.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(Exact CAD) * **Bounding Box Size:** 48.0 × 30.0 × 40.0 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(Exact CAD) * **Bounding Box Size:** 48.0 × 30.0 × 40.0 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(Exact CAD) * **Bounding Box Size:** 48.0 × 30.0 × 40.0 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "13.13 g",
+    "value": 13.13,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Box Size:** 48.0 × 30.0 × 40.0 mm * **Mass:** 13.13 g * **Volume:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.863 cm³",
+    "value": 4.863,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "30.0 × 40.0 mm * **Mass:** 13.13 g * **Volume:** 4.863 cm³ * **Flat",
+    "found": "tool_result"
+   },
+   {
+    "text": "83.05 mm",
+    "value": 83.05,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "g * **Volume:** 4.863 cm³ * **Flat Blank Size:** 83.05 × 30 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "g * **Volume:** 4.863 cm³ * **Flat Blank Size:** 83.05 × 30 mm *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/OKn3yUx7NZSZ2dyN74Fmgg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "sheet_metal_bracket",
+  "name": "Z-Bracket 30x25x40x25",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "thickness": 2.0,
+   "width": 30.0,
+   "flange_a": 25.0,
+   "flange_b": 40.0,
+   "bend_angle": 90.0,
+   "bend_radius": 2.0,
+   "k_factor": 0.44,
+   "holes_a": 1,
+   "holes_b": 1,
+   "hole_diameter": 5.5,
+   "hole_edge": 10.0,
+   "form": "z_bracket",
+   "flange_c": 25.0,
+   "holes_c": 1
+  },
+  "features": []
+ },
+ "check": {
+  "met": 13,
+  "total": 13,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "sheet_metal_bracket",
+    "measured": "sheet_metal_bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 11 checks of this part"
+   },
+   {
+    "requirement": "params.form",
+    "wanted": "= z_bracket",
+    "measured": "z_bracket",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "z_bracket"
+   },
+   {
+    "requirement": "params.thickness",
+    "wanted": "= 2 mm",
+    "measured": "2.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 2.0
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "= 30 mm",
+    "measured": "30.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 30.0
+   },
+   {
+    "requirement": "params.flange_a",
+    "wanted": "= 25 mm",
+    "measured": "25.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 25.0
+   },
+   {
+    "requirement": "params.flange_b",
+    "wanted": "= 40 mm",
+    "measured": "40.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 40.0
+   },
+   {
+    "requirement": "params.flange_c",
+    "wanted": "= 25 mm",
+    "measured": "25.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 25.0
+   },
+   {
+    "requirement": "params.holes_a",
+    "wanted": "= 1",
+    "measured": "1",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 1
+   },
+   {
+    "requirement": "params.holes_b",
+    "wanted": "= 1",
+    "measured": "1",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 1
+   },
+   {
+    "requirement": "params.holes_c",
+    "wanted": "= 1",
+    "measured": "1",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 1
+   },
+   {
+    "requirement": "params.hole_diameter",
+    "wanted": "= 5.5 mm",
+    "measured": "5.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 5.5
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,728 @@
+{
+ "set": "test",
+ "passed": 18,
+ "total": 30,
+ "passed_before_solving": 5,
+ "results": [
+  {
+   "id": "t01-bracket-12kg",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 4,
+   "total": 4,
+   "why": [],
+   "steps": [
+    "Sized for the load with a 3 mm gusset"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 3.0,
+     "unit": "mm"
+    },
+    {
+     "param": "gusset",
+     "label": "Gusset",
+     "from": false,
+     "to": true,
+     "unit": ""
+    },
+    {
+     "param": "gusset_thickness",
+     "label": "Gusset thickness",
+     "from": 4.0,
+     "to": 3.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 513.1
+  },
+  {
+   "id": "t02-bracket-abs",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 4,
+   "total": 4,
+   "why": [],
+   "steps": [
+    "Sized for the load with a 3 mm gusset"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 1.7,
+     "unit": "mm"
+    },
+    {
+     "param": "gusset",
+     "label": "Gusset",
+     "from": false,
+     "to": true,
+     "unit": ""
+    },
+    {
+     "param": "gusset_thickness",
+     "label": "Gusset thickness",
+     "from": 4.0,
+     "to": 3.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 518.0
+  },
+  {
+   "id": "t03-bracket-aluminium",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 4,
+   "total": 4,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 99.3
+  },
+  {
+   "id": "t04-bracket-long",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 5,
+   "total": 6,
+   "why": [
+    "30 g and the load can't both be met by the changes FORGE can make here: the lightest part it found that holds the load is 31.9 g (2 other shapes tried), and the time limit was reached before every shape was tried."
+   ],
+   "steps": [
+    "Sized for the load with a 3 mm gusset"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 6.0,
+     "unit": "mm"
+    },
+    {
+     "param": "gusset",
+     "label": "Gusset",
+     "from": false,
+     "to": true,
+     "unit": ""
+    },
+    {
+     "param": "gusset_thickness",
+     "label": "Gusset thickness",
+     "from": 4.0,
+     "to": 3.0,
+     "unit": "mm"
+    },
+    {
+     "param": "gusset_size",
+     "label": "Gusset leg size",
+     "from": 20.0,
+     "to": 30.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [
+    "max_mass_g: 31.94 g, wanted ≤ 30 g"
+   ],
+   "seconds": 617.0
+  },
+  {
+   "id": "t05-bracket-slots",
+   "start": "part type's default",
+   "before": false,
+   "passed": false,
+   "met": 3,
+   "total": 5,
+   "why": [
+    "The required parameters don't fit the rest of the part: Upright holes collide with the bend — use fewer holes or a longer leg."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "params.slotted_holes: False, wanted = True",
+    "params.hole_diameter: 4.3 mm, wanted 6.4 ≤ x ≤ 7 mm"
+   ],
+   "seconds": 1.0
+  },
+  {
+   "id": "t06-wheel-light",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [
+    "Thinner, to save mass"
+   ],
+   "changes": [
+    {
+     "param": "web_thickness",
+     "label": "Web thickness",
+     "from": 4.0,
+     "to": 2.28,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 5.1
+  },
+  {
+   "id": "t07-wheel-tire",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 6,
+   "total": 6,
+   "why": [],
+   "steps": [
+    "Set the required dimensions"
+   ],
+   "changes": [
+    {
+     "param": "include_tire",
+     "label": "Include tire part",
+     "from": false,
+     "to": true,
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 1.8
+  },
+  {
+   "id": "t08-wheel-travel",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 1,
+   "total": 2,
+   "why": [
+    "Circumference follows from several parameters at once; the solver doesn't change it."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "derived.Circumference: 204.2 mm, wanted 249 ≤ x ≤ 251"
+   ],
+   "seconds": 1.0
+  },
+  {
+   "id": "t09-enclosure-vented",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 9,
+   "total": 9,
+   "why": [],
+   "steps": [
+    "Moved the outer dimensions to the size limit"
+   ],
+   "changes": [
+    {
+     "param": "height",
+     "label": "Height",
+     "from": 45.0,
+     "to": 42.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 7.6
+  },
+  {
+   "id": "t10-enclosure-small",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [
+    "Moved the outer dimensions to the size limit"
+   ],
+   "changes": [
+    {
+     "param": "width",
+     "label": "Width",
+     "from": 40.0,
+     "to": 30.0,
+     "unit": "mm"
+    },
+    {
+     "param": "height",
+     "label": "Height",
+     "from": 43.75,
+     "to": 37.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 5.3
+  },
+  {
+   "id": "t11-gear-pitch",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 6,
+   "total": 7,
+   "why": [
+    "Pitch diameter follows from several parameters at once; the solver doesn't change it."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "derived.Pitch diameter: 48.000 mm, wanted 79.9 ≤ x ≤ 80.1"
+   ],
+   "seconds": 3.4
+  },
+  {
+   "id": "t12-gear-helical",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 5,
+   "total": 5,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 11.0
+  },
+  {
+   "id": "t13-gears-centre",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 3,
+   "total": 4,
+   "why": [
+    "Centre distance follows from several parameters at once; the solver doesn't change it."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "derived.Centre distance: 47.250 mm, wanted 69.9 ≤ x ≤ 70.1"
+   ],
+   "seconds": 9.0
+  },
+  {
+   "id": "t14-gears-5to1",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 4,
+   "total": 5,
+   "why": [
+    "The overall size can't be brought within its limits by changing one dimension at a time without breaking the part's own rules (holes need room, for example)."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "max_size_mm: 177.00 × 150.00 × 15.00 mm (largest first), wanted ≤ 150 × 150 × 150 mm (largest first)"
+   ],
+   "seconds": 13.2
+  },
+  {
+   "id": "t15-pulley",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 5,
+   "total": 6,
+   "why": [
+    "Belt travel per rev follows from several parameters at once; the solver doesn't change it."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "derived.Belt travel per rev: 40 mm, wanted 79.9 ≤ x ≤ 80.1"
+   ],
+   "seconds": 7.2
+  },
+  {
+   "id": "t16-belt-drive",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 4,
+   "total": 5,
+   "why": [
+    "Centre distance follows from several parameters at once; the solver doesn't change it."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "derived.Centre distance: 105.229 mm, wanted 95 ≤ x ≤ 105"
+   ],
+   "seconds": 7.7
+  },
+  {
+   "id": "t17-bearing-flange",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 7,
+   "total": 7,
+   "why": [],
+   "steps": [
+    "Set the required dimensions"
+   ],
+   "changes": [
+    {
+     "param": "style",
+     "label": "Style",
+     "from": "flange_round",
+     "to": "flange_square",
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 1.5
+  },
+  {
+   "id": "t18-coupler",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 9,
+   "total": 9,
+   "why": [],
+   "steps": [
+    "Set the required dimensions"
+   ],
+   "changes": [
+    {
+     "param": "bore_a_type",
+     "label": "Bore A type",
+     "from": "d_shaft",
+     "to": "round",
+     "unit": ""
+    },
+    {
+     "param": "bore_b_type",
+     "label": "Bore B type",
+     "from": "round",
+     "to": "d_shaft",
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 1.9
+  },
+  {
+   "id": "t19-plate-pattern",
+   "start": "part type's default",
+   "before": false,
+   "passed": false,
+   "met": 4,
+   "total": 9,
+   "why": [
+    "The required parameters don't fit the rest of the part: A Ø3.4 hole at (0.0, 30.0) runs off the plate edge (100 × 60 mm).",
+    "The overall size can't be brought within its limits by changing one dimension at a time without breaking the part's own rules (holes need room, for example)."
+   ],
+   "steps": [
+    "Material set to Aluminium 6061-T6"
+   ],
+   "changes": [
+    {
+     "param": "material",
+     "label": "Material",
+     "from": "pla",
+     "to": "al6061"
+    }
+   ],
+   "not_met": [
+    "min_size_mm: 100.00 × 60.00 × 4.00 mm (largest first), wanted ≥ 150 × 100 × 6 mm (largest first)",
+    "params.pattern: none, wanted = circular",
+    "params.circle_count: 6, wanted = 8",
+    "params.circle_pcd: 40.0 mm, wanted = 60 mm",
+    "params.center_hole_diameter: 0.0 mm, wanted = 30 mm"
+   ],
+   "seconds": 1.1
+  },
+  {
+   "id": "t20-bracket-stiff",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 4,
+   "total": 4,
+   "why": [],
+   "steps": [
+    "Sized for the load"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 7.4,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 162.7
+  },
+  {
+   "id": "t21-sheet-steel",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 0.6
+  },
+  {
+   "id": "t22-z-bracket",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 13,
+   "total": 13,
+   "why": [],
+   "steps": [
+    "Set the required dimensions"
+   ],
+   "changes": [
+    {
+     "param": "holes_a",
+     "label": "Holes in base",
+     "from": 2,
+     "to": 1,
+     "unit": ""
+    },
+    {
+     "param": "holes_b",
+     "label": "Holes in upright",
+     "from": 2,
+     "to": 1,
+     "unit": ""
+    },
+    {
+     "param": "holes_c",
+     "label": "Holes in end flange",
+     "from": 2,
+     "to": 1,
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 1.0
+  },
+  {
+   "id": "t23-sheet-m6",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 12,
+   "total": 12,
+   "why": [],
+   "steps": [
+    "Set the required dimensions",
+    "Design review"
+   ],
+   "changes": [
+    {
+     "param": "flange_a",
+     "label": "Base flange",
+     "from": 40.0,
+     "to": 60.0,
+     "unit": "mm"
+    },
+    {
+     "param": "flange_b",
+     "label": "Second flange",
+     "from": 30.0,
+     "to": 60.0,
+     "unit": "mm"
+    },
+    {
+     "param": "bend_radius",
+     "label": "Inside bend radius",
+     "from": 2.0,
+     "to": 6.0,
+     "unit": "mm"
+    },
+    {
+     "param": "holes_a",
+     "label": "Holes in base",
+     "from": 2,
+     "to": 3,
+     "unit": ""
+    },
+    {
+     "param": "holes_b",
+     "label": "Holes in upright",
+     "from": 2,
+     "to": 3,
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 1.6
+  },
+  {
+   "id": "t24-snap-fit",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 4,
+   "total": 5,
+   "why": [
+    "Assembly strain follows from several parameters at once; the solver doesn't change it."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "derived.Assembly strain: 2.25 %, wanted ≤ 1.5"
+   ],
+   "seconds": 0.4
+  },
+  {
+   "id": "t25-hinge",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 2.6
+  },
+  {
+   "id": "t26-standoff-mf",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [
+    "Design review"
+   ],
+   "changes": [
+    {
+     "param": "thread_depth",
+     "label": "Hole depth",
+     "from": 4.0,
+     "to": 4.5,
+     "unit": "mm"
+    },
+    {
+     "param": "threads",
+     "label": "Threads",
+     "from": "helical",
+     "to": "pilot",
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 13.5
+  },
+  {
+   "id": "t27-motor-mount",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 7,
+   "total": 7,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 3.5
+  },
+  {
+   "id": "t28-block-holes",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 5,
+   "total": 6,
+   "why": [
+    "The heaviest this part gets by changing its thicknesses is 38.8 g; 41.5 g is required."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "min_mass_g: 38.80 g, wanted ≥ 41.5 g"
+   ],
+   "seconds": 3.7
+  },
+  {
+   "id": "t29-turned",
+   "start": "offline parser",
+   "before": false,
+   "passed": false,
+   "met": 5,
+   "total": 6,
+   "why": [
+    "The lightest this part gets by changing its thicknesses is 101.8 g; 89.5 g is required."
+   ],
+   "steps": [],
+   "changes": [],
+   "not_met": [
+    "max_mass_g: 101.79 g, wanted ≤ 89.5 g"
+   ],
+   "seconds": 1.5
+  },
+  {
+   "id": "t30-bracket-lightest",
+   "start": "part type's default",
+   "before": false,
+   "passed": true,
+   "met": 7,
+   "total": 7,
+   "why": [],
+   "steps": [
+    "Sized for the load with a 3 mm gusset"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 1.8,
+     "unit": "mm"
+    },
+    {
+     "param": "gusset",
+     "label": "Gusset",
+     "from": false,
+     "to": true,
+     "unit": ""
+    },
+    {
+     "param": "gusset_thickness",
+     "label": "Gusset thickness",
+     "from": 4.0,
+     "to": 3.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 377.2
+  }
+ ]
+}

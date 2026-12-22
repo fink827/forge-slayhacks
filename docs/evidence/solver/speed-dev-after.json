@@ -1,0 +1,199 @@
+{
+ "set": "dev",
+ "passed": 10,
+ "total": 10,
+ "passed_before_solving": 6,
+ "results": [
+  {
+   "id": "d01-bracket-light",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 5,
+   "total": 5,
+   "why": [],
+   "steps": [
+    "Sized for the load with a 3 mm gusset"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 1.7,
+     "unit": "mm"
+    },
+    {
+     "param": "gusset",
+     "label": "Gusset",
+     "from": false,
+     "to": true,
+     "unit": ""
+    },
+    {
+     "param": "gusset_thickness",
+     "label": "Gusset thickness",
+     "from": 4.0,
+     "to": 3.0,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 232.7
+  },
+  {
+   "id": "d02-wheel-clean",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [
+    "Design review"
+   ],
+   "changes": [
+    {
+     "param": "web_position",
+     "label": "Web position",
+     "from": "center",
+     "to": "flush",
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 2.3
+  },
+  {
+   "id": "d03-enclosure",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 9,
+   "total": 9,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 2.9
+  },
+  {
+   "id": "d04-gear-pair",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 6,
+   "total": 6,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 10.1
+  },
+  {
+   "id": "d05-u-channel",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 10,
+   "total": 10,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 1.3
+  },
+  {
+   "id": "d06-plate",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 7,
+   "total": 7,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 1.1
+  },
+  {
+   "id": "d07-standoff",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 7,
+   "total": 7,
+   "why": [],
+   "steps": [
+    "Design review"
+   ],
+   "changes": [
+    {
+     "param": "thread_depth",
+     "label": "Hole depth",
+     "from": 4.0,
+     "to": 6.0,
+     "unit": "mm"
+    },
+    {
+     "param": "threads",
+     "label": "Threads",
+     "from": "helical",
+     "to": "pilot",
+     "unit": ""
+    }
+   ],
+   "not_met": [],
+   "seconds": 12.1
+  },
+  {
+   "id": "d08-pillow-block",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 5,
+   "total": 5,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 0.9
+  },
+  {
+   "id": "d09-gusset-bracket",
+   "start": "offline parser",
+   "before": false,
+   "passed": true,
+   "met": 8,
+   "total": 8,
+   "why": [],
+   "steps": [
+    "Sized for the load"
+   ],
+   "changes": [
+    {
+     "param": "thickness",
+     "label": "Thickness",
+     "from": 4.0,
+     "to": 6.1,
+     "unit": "mm"
+    }
+   ],
+   "not_met": [],
+   "seconds": 209.8
+  },
+  {
+   "id": "d10-spacer",
+   "start": "offline parser",
+   "before": true,
+   "passed": true,
+   "met": 6,
+   "total": 6,
+   "why": [],
+   "steps": [],
+   "changes": [],
+   "not_met": [],
+   "seconds": 0.4
+  }
+ ]
+}

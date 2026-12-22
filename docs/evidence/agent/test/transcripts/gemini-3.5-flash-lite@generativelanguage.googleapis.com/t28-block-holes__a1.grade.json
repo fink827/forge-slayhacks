@@ -1,0 +1,251 @@
+{
+ "brief_id": "t28-block-holes",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "custom",
+  "material": "pla",
+  "min_size_mm": [
+   60,
+   40,
+   15
+  ],
+  "max_size_mm": [
+   60,
+   40,
+   15
+  ],
+  "min_mass_g": 41.5,
+  "max_mass_g": 42.5
+ },
+ "numbers": {
+  "stated": 12,
+  "found_in_tool_results": 12,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60.0 mm",
+    "value": 60.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "and USDZ files).  ### Measurements * **Size:** 60.0 × 40.0 × 15.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "40.0 mm",
+    "value": 40.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "and USDZ files).  ### Measurements * **Size:** 60.0 × 40.0 × 15.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "15.0 mm",
+    "value": 15.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "and USDZ files).  ### Measurements * **Size:** 60.0 × 40.0 × 15.0 mm (exact",
+    "found": "tool_result"
+   },
+   {
+    "text": "33.868 cm³",
+    "value": 33.868,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "× 15.0 mm (exact bounding box) * **Volume:** 33.868 cm³ * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "42.0 g",
+    "value": 42.0,
+    "decimals": 1,
+    "unit": "g",
+    "context": "box) * **Volume:** 33.868 cm³ * **Mass:** 42.0 g (PLA density",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.24 g",
+    "value": 1.24,
+    "decimals": 2,
+    "unit": "g",
+    "context": "33.868 cm³ * **Mass:** 42.0 g (PLA density 1.24 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.75 mm",
+    "value": 5.75,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "g (PLA density 1.24 g/cm³) * **Thinnest wall:** 5.75 mm (measured",
+    "found": "tool_result"
+   },
+   {
+    "text": "22 mm",
+    "value": 22.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "through holes positioned near the corners (at ±22 mm X, ±12 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "12 mm",
+    "value": 12.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "holes positioned near the corners (at ±22 mm X, ±12 mm Y).  ###",
+    "found": "tool_result"
+   },
+   {
+    "text": "2258 mm²",
+    "value": 2258.0,
+    "decimals": 0,
+    "unit": "mm²",
+    "context": "Orientation:** +Z up (optimal bed contact, 2258 mm² bed contact,",
+    "found": "tool_result"
+   },
+   {
+    "text": "0 mm²",
+    "value": 0.0,
+    "decimals": 0,
+    "unit": "mm²",
+    "context": "up (optimal bed contact, 2258 mm² bed contact, 0 mm² overhang >",
+    "found": "tool_result"
+   },
+   {
+    "text": "45 °",
+    "value": 45.0,
+    "decimals": 0,
+    "unit": "°",
+    "context": "contact, 2258 mm² bed contact, 0 mm² overhang > 45°).",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/DtHhec-nzM6X122K26g0tA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "custom",
+  "name": "PLA Block 60x40x15",
+  "material": "pla",
+  "units": "mm",
+  "params": {
+   "base_shape": "box",
+   "length": 60.0,
+   "width": 40.0,
+   "height": 15.0,
+   "diameter": 40.0,
+   "inner_diameter": 20.0
+  },
+  "features": [
+   {
+    "y": 0,
+    "depth": 0,
+    "x": 0,
+    "op": "hole",
+    "diameter": 10
+   },
+   {
+    "depth": 0,
+    "op": "hole",
+    "x": -22,
+    "y": -12,
+    "diameter": 4.5
+   },
+   {
+    "x": 22,
+    "y": -12,
+    "diameter": 4.5,
+    "depth": 0,
+    "op": "hole"
+   },
+   {
+    "depth": 0,
+    "x": -22,
+    "y": 12,
+    "op": "hole",
+    "diameter": 4.5
+   },
+   {
+    "diameter": 4.5,
+    "op": "hole",
+    "x": 22,
+    "y": 12,
+    "depth": 0
+   }
+  ]
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "custom",
+    "measured": "custom",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "pla (PLA)",
+    "measured": "pla (PLA)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 42.5 g",
+    "measured": "42.00 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 41.99587854310614,
+    "limit": 42.5
+   },
+   {
+    "requirement": "min_mass_g",
+    "wanted": "≥ 41.5 g",
+    "measured": "42.00 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 41.99587854310614,
+    "limit": 41.5
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 60 × 40 × 15 mm (largest first)",
+    "measured": "60.00 × 40.00 × 15.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "limit": [
+     60.0,
+     40.0,
+     15.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 60 × 40 × 15 mm (largest first)",
+    "measured": "60.00 × 40.00 × 15.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     60.0,
+     40.0,
+     15.0
+    ],
+    "limit": [
+     60.0,
+     40.0,
+     15.0
+    ]
+   }
+  ]
+ },
+ "outcome": "passed"
+}

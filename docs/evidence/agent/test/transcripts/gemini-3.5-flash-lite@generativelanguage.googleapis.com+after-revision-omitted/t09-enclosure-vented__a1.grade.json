@@ -1,0 +1,272 @@
+{
+ "brief_id": "t09-enclosure-vented",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "enclosure",
+  "material": "petg",
+  "max_size_mm": [
+   120,
+   80,
+   45
+  ],
+  "max_mass_g": 150,
+  "params": {
+   "wall": {
+    "equals": 3
+   },
+   "vent_slots": {
+    "equals": 8
+   },
+   "cable_hole_diameter": {
+    "equals": 8
+   },
+   "lid": {
+    "equals": true
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 15,
+  "found_in_tool_results": 15,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "120.0 mm",
+    "value": 120.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "CAD kernel and analysis: - **Outside Size:** 120.0 × 80.0 × 38.0 mm (bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "80.0 mm",
+    "value": 80.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "CAD kernel and analysis: - **Outside Size:** 120.0 × 80.0 × 38.0 mm (bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "38.0 mm",
+    "value": 38.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "CAD kernel and analysis: - **Outside Size:** 120.0 × 80.0 × 38.0 mm (bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "120 mm",
+    "value": 120.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 80.0 × 38.0 mm (bounding box, well within the 120 × 80 × 45 mm limit) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 80.0 × 38.0 mm (bounding box, well within the 120 × 80 × 45 mm limit) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "45 mm",
+    "value": 45.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "× 80.0 × 38.0 mm (bounding box, well within the 120 × 80 × 45 mm limit) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "99.95 g",
+    "value": 99.95,
+    "decimals": 2,
+    "unit": "g",
+    "context": "within the 120 × 80 × 45 mm limit) - **Mass:** 99.95 g (under the",
+    "found": "tool_result"
+   },
+   {
+    "text": "150 g",
+    "value": 150.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "80 × 45 mm limit) - **Mass:** 99.95 g (under the 150 g limit; Base:",
+    "found": "tool_result"
+   },
+   {
+    "text": "76.98 g",
+    "value": 76.98,
+    "decimals": 2,
+    "unit": "g",
+    "context": "**Mass:** 99.95 g (under the 150 g limit; Base: 76.98 g, Lid: 22.97",
+    "found": "tool_result"
+   },
+   {
+    "text": "22.97 g",
+    "value": 22.97,
+    "decimals": 2,
+    "unit": "g",
+    "context": "g (under the 150 g limit; Base: 76.98 g, Lid: 22.97 g) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "76.98 g, Lid: 22.97 g) - **Material:** PETG (1.27 g/cm³) -",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.0 mm",
+    "value": 3.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Material:** PETG (1.27 g/cm³) - **Walls:** 3.0 mm uniform wall",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Features:** 8 ventilation slots in the lid, an 8.0 mm cable port on",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.5 mm",
+    "value": 2.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "the +X wall, internal corner screw bosses with 2.5 mm pilot holes",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.20 mm",
+    "value": 0.2,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "for M3 screws, and a lid locating lip with a 0.20 mm slip fit",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/3v6uueYix6ANhJIPZSNu9g",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "enclosure",
+  "name": "PETG Enclosure",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 120.0,
+   "width": 80.0,
+   "height": 35.0,
+   "wall": 3.0,
+   "floor": 2.0,
+   "corner_radius": 4.0,
+   "bosses": true,
+   "boss_diameter": 6.5,
+   "screw_hole_diameter": 2.5,
+   "lid": true,
+   "lid_thickness": 2.0,
+   "lid_lip": 2.0,
+   "fit_clearance": 0.2,
+   "vent_slots": 8,
+   "vent_slot_width": 2.0,
+   "cable_hole_diameter": 8.0,
+   "edge_fillet": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 9,
+  "total": 9,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "enclosure",
+    "measured": "enclosure",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 150 g",
+    "measured": "99.95 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise) (sum of the parts of the assembly, each × its quantity)",
+    "value": 99.94773733776827,
+    "limit": 150
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 120 × 80 × 45 mm (largest first)",
+    "measured": "120.00 × 80.00 × 38.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     120.0,
+     80.0,
+     38.0
+    ],
+    "limit": [
+     120.0,
+     80.0,
+     45.0
+    ]
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 10 checks of this part"
+   },
+   {
+    "requirement": "params.wall",
+    "wanted": "= 3 mm",
+    "measured": "3.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3.0
+   },
+   {
+    "requirement": "params.vent_slots",
+    "wanted": "= 8",
+    "measured": "8",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8
+   },
+   {
+    "requirement": "params.cable_hole_diameter",
+    "wanted": "= 8 mm",
+    "measured": "8.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8.0
+   },
+   {
+    "requirement": "params.lid",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   }
+  ]
+ },
+ "outcome": "passed"
+}

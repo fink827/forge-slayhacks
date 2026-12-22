@@ -1,0 +1,186 @@
+{
+ "brief_id": "t24-snap-fit",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "snap_fit",
+  "params": {
+   "length": {
+    "max": 20
+   },
+   "undercut": {
+    "equals": 3
+   }
+  },
+  "derived": {
+   "Assembly strain": {
+    "max": 1.5
+   }
+  },
+  "checks_pass": [
+   "snap_strain"
+  ]
+ },
+ "numbers": {
+  "stated": 11,
+  "found_in_tool_results": 11,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "19.5 mm",
+    "value": 19.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(`snap_fit`), PETG material. * **Beam Length:** 19.5 mm (under the 20",
+    "found": "tool_result"
+   },
+   {
+    "text": "20 mm",
+    "value": 20.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "material. * **Beam Length:** 19.5 mm (under the 20 mm maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.0 mm",
+    "value": 3.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(under the 20 mm maximum limit). * **Undercut:** 3.0 mm. * **Beam",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.25 mm",
+    "value": 1.25,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Undercut:** 3.0 mm. * **Beam Thickness:** 1.25 mm. * **Width:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "mm. * **Beam Thickness:** 1.25 mm. * **Width:** 8.0 mm. * **Assembly",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.48 %",
+    "value": 1.48,
+    "decimals": 2,
+    "unit": "%",
+    "context": "**Width:** 8.0 mm. * **Assembly Strain:** **1.48 %** (strictly",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.5 %",
+    "value": 1.5,
+    "decimals": 1,
+    "unit": "%",
+    "context": "Strain:** **1.48 %** (strictly under the 1.5% maximum",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.10 g",
+    "value": 1.1,
+    "decimals": 2,
+    "unit": "g",
+    "context": "under the 1.5% maximum limit). * **Mass:** 1.10 g. * **Bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "29.90 mm",
+    "value": 29.9,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "1.10 g. * **Bounding Box Size (largest first):** 29.90 mm × 16.00 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "16.00 mm",
+    "value": 16.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Box Size (largest first):** 29.90 mm × 16.00 mm × 8.00 mm. *",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.00 mm",
+    "value": 8.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "Size (largest first):** 29.90 mm × 16.00 mm × 8.00 mm. *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/g4JNeUXqHdM_-Peb3YKcfA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "snap_fit",
+  "name": "Snap-Fit Clip",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 19.5,
+   "thickness": 1.25,
+   "width": 8.0,
+   "undercut": 3.0,
+   "lead_angle": 30.0,
+   "return_angle": 90.0,
+   "friction": 0.3,
+   "root_fillet": 1.0,
+   "base_length": 16.0,
+   "base_height": 4.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "snap_fit",
+    "measured": "snap_fit",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "checks_pass.snap_strain",
+    "wanted": "pass",
+    "measured": "pass",
+    "passed": true,
+    "how": "Strain during assembly: ε = 1.5 × 1.25 × 3 / 19.5² = 1.48 %, within PETG's 2.38 % (strength ÷ modulus; guides allow more for a joint assembled once). "
+   },
+   {
+    "requirement": "params.length",
+    "wanted": "≤ 20 mm",
+    "measured": "19.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 19.5
+   },
+   {
+    "requirement": "params.undercut",
+    "wanted": "= 3 mm",
+    "measured": "3.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3.0
+   },
+   {
+    "requirement": "derived.Assembly strain",
+    "wanted": "≤ 1.5",
+    "measured": "1.48 %",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 1.48
+   }
+  ]
+ },
+ "outcome": "passed"
+}

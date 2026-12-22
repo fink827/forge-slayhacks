@@ -1,0 +1,167 @@
+{
+ "brief_id": "d10-spacer",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "custom",
+  "material": "pom",
+  "max_mass_g": 10,
+  "min_mass_g": 8,
+  "min_size_mm": [
+   30,
+   30,
+   10
+  ],
+  "max_size_mm": [
+   30,
+   30,
+   10
+  ]
+ },
+ "numbers": {
+  "stated": 6,
+  "found_in_tool_results": 6,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "30.0 mm",
+    "value": 30.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "your exact dimensions:  * **Outside diameter:** 30.0 mm (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.0 mm",
+    "value": 12.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "30.0 mm (exact) * **Bore (inner diameter):** 12.0 mm (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "10.0 mm",
+    "value": 10.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "diameter):** 12.0 mm (exact) * **Height:** 10.0 mm (exact) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.41 g",
+    "value": 1.41,
+    "decimals": 2,
+    "unit": "g",
+    "context": "mm (exact) * **Material:** POM (Delrin, density 1.41 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.37 g",
+    "value": 8.37,
+    "decimals": 2,
+    "unit": "g",
+    "context": "POM (Delrin, density 1.41 g/cm³) * **Mass:** 8.37 g (meeting the",
+    "found": "tool_result"
+   },
+   {
+    "text": "10 g",
+    "value": 10.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "1.41 g/cm³) * **Mass:** 8.37 g (meeting the < 10 g",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/_ibae459oDEhAn3PbXbEnQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "custom",
+  "name": "Round POM Spacer",
+  "material": "pom",
+  "units": "mm",
+  "params": {
+   "base_shape": "tube",
+   "length": 30.0,
+   "width": 30.0,
+   "height": 10.0,
+   "diameter": 30.0,
+   "inner_diameter": 12.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "custom",
+    "measured": "custom",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "pom (POM (Delrin))",
+    "measured": "pom (POM (Delrin))",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 10 g",
+    "measured": "8.37 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 8.372030262551439,
+    "limit": 10
+   },
+   {
+    "requirement": "min_mass_g",
+    "wanted": "≥ 8 g",
+    "measured": "8.37 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 8.372030262551439,
+    "limit": 8
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 30 × 30 × 10 mm (largest first)",
+    "measured": "30.00 × 30.00 × 10.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     30.0,
+     30.0,
+     10.0
+    ],
+    "limit": [
+     30.0,
+     30.0,
+     10.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 30 × 30 × 10 mm (largest first)",
+    "measured": "30.00 × 30.00 × 10.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     30.0,
+     30.0,
+     10.0
+    ],
+    "limit": [
+     30.0,
+     30.0,
+     10.0
+    ]
+   }
+  ]
+ },
+ "outcome": "passed"
+}

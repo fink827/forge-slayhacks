@@ -1,0 +1,1005 @@
+{
+  "note": "Development set used to tune the offline rules, not a held-out evaluation. Build names are recipe or template IDs.",
+  "requests": [
+    {
+      "id": 1,
+      "text": "Either a phone stand, a chipotle fork specifically, or if it's strong a command hook thing Oh dimensions idk any of the dimensions for these btw they all decent small Or a sick sign",
+      "expected": "build phone_stand"
+    },
+    {
+      "id": 2,
+      "text": "A one inch driedel",
+      "expected": "build dreidel"
+    },
+    {
+      "id": 3,
+      "text": "a command hook",
+      "expected": "build adhesive_hook"
+    },
+    {
+      "id": 4,
+      "text": "can i get a table fork",
+      "expected": "build table_fork"
+    },
+    {
+      "id": 5,
+      "text": "ten cm coster pls",
+      "expected": "build coaster"
+    },
+    {
+      "id": 6,
+      "text": "a vaze for mom",
+      "expected": "build flower_vase"
+    },
+    {
+      "id": 7,
+      "text": "hedphone stand",
+      "expected": "build headphone_stand"
+    },
+    {
+      "id": 8,
+      "text": "a chess pawn two inches tall",
+      "expected": "build chess_pawn"
+    },
+    {
+      "id": 9,
+      "text": "one inch dice",
+      "expected": "build die"
+    },
+    {
+      "id": 10,
+      "text": "a keychain an inch and a half long",
+      "expected": "build key_tag"
+    },
+    {
+      "id": 11,
+      "text": "bracelet",
+      "expected": "build bracelet"
+    },
+    {
+      "id": 12,
+      "text": "guitar pick for my dad",
+      "expected": "build guitar_pick"
+    },
+    {
+      "id": 13,
+      "text": "a spinning top",
+      "expected": "build spinning_top"
+    },
+    {
+      "id": 14,
+      "text": "a fidget spinner",
+      "expected": "build fidget_spinner"
+    },
+    {
+      "id": 15,
+      "text": "round cookie cutter",
+      "expected": "build cookie_cutter"
+    },
+    {
+      "id": 16,
+      "text": "15 ml scoop",
+      "expected": "build measuring_scoop"
+    },
+    {
+      "id": 17,
+      "text": "a little plant pot",
+      "expected": "build plant_pot"
+    },
+    {
+      "id": 18,
+      "text": "soap dish",
+      "expected": "build soap_dish"
+    },
+    {
+      "id": 19,
+      "text": "pencil holder",
+      "expected": "build pen_holder"
+    },
+    {
+      "id": 20,
+      "text": "a hook for my coat",
+      "expected": "build wall_hook"
+    },
+    {
+      "id": 21,
+      "text": "key rack with 4 hooks",
+      "expected": "build key_rack"
+    },
+    {
+      "id": 22,
+      "text": "bookend",
+      "expected": "build bookend"
+    },
+    {
+      "id": 23,
+      "text": "a napkin holder",
+      "expected": "build napkin_holder"
+    },
+    {
+      "id": 24,
+      "text": "i need a funnel",
+      "expected": "build funnel"
+    },
+    {
+      "id": 25,
+      "text": "door stop",
+      "expected": "build door_stop"
+    },
+    {
+      "id": 26,
+      "text": "make a drawer handle",
+      "expected": "build drawer_handle"
+    },
+    {
+      "id": 27,
+      "text": "a knob for a 6 mm shaft",
+      "expected": "build knob"
+    },
+    {
+      "id": 28,
+      "text": "cup holder",
+      "expected": "build cup_holder"
+    },
+    {
+      "id": 29,
+      "text": "a bowl",
+      "expected": "build bowl"
+    },
+    {
+      "id": 30,
+      "text": "a wedding band",
+      "expected": "build ring"
+    },
+    {
+      "id": 31,
+      "text": "a 65 mm wheel",
+      "expected": "build wheel"
+    },
+    {
+      "id": 32,
+      "text": "a shelf bracket",
+      "expected": "build bracket"
+    },
+    {
+      "id": 33,
+      "text": "hinge",
+      "expected": "build hinge"
+    },
+    {
+      "id": 34,
+      "text": "a gear with 30 teeth",
+      "expected": "build spur_gear"
+    },
+    {
+      "id": 35,
+      "text": "mounting plate 80 x 40 x 5 mm",
+      "expected": "build mounting_plate"
+    },
+    {
+      "id": 36,
+      "text": "a box for an Arduino Uno",
+      "expected": "build enclosure"
+    },
+    {
+      "id": 37,
+      "text": "M4 hex spacer 20 mm long",
+      "expected": "build standoff"
+    },
+    {
+      "id": 38,
+      "text": "shaft coupler",
+      "expected": "build shaft_coupler"
+    },
+    {
+      "id": 39,
+      "text": "M6 x 20 hex bolt",
+      "expected": "build threaded_fastener"
+    },
+    {
+      "id": 40,
+      "text": "a unicorn or a phone stand",
+      "expected": "build unicorn"
+    },
+    {
+      "id": 41,
+      "text": "idk prolly sunglass frames or smth idk",
+      "expected": "decline"
+    },
+    {
+      "id": 42,
+      "text": "A small bridge that will hold more than you expect And you can connect between two frames that you want to But I don't actually want to do any measurements Just via photo Like on a corner of a wall or something",
+      "expected": "build bridge"
+    },
+    {
+      "id": 43,
+      "text": "a toy helicopter with rotors",
+      "expected": "build helicopter"
+    },
+    {
+      "id": 44,
+      "text": "make me a steering wheel for forza",
+      "expected": "decline"
+    },
+    {
+      "id": 45,
+      "text": "a ferris wheel",
+      "expected": "decline"
+    },
+    {
+      "id": 46,
+      "text": "my dream car but like mini",
+      "expected": "decline"
+    },
+    {
+      "id": 47,
+      "text": "a license plate for my bike",
+      "expected": "decline"
+    },
+    {
+      "id": 48,
+      "text": "a number plate that says BRUH",
+      "expected": "decline"
+    },
+    {
+      "id": 49,
+      "text": "a dinner plate",
+      "expected": "build dinner_plate"
+    },
+    {
+      "id": 50,
+      "text": "a paper plate",
+      "expected": "build dinner_plate"
+    },
+    {
+      "id": 51,
+      "text": "a cereal box with my face",
+      "expected": "decline"
+    },
+    {
+      "id": 52,
+      "text": "a lunch box for school",
+      "expected": "decline"
+    },
+    {
+      "id": 53,
+      "text": "a music box for grandma",
+      "expected": "decline"
+    },
+    {
+      "id": 54,
+      "text": "a pizza box",
+      "expected": "decline"
+    },
+    {
+      "id": 55,
+      "text": "a gift box with a bow",
+      "expected": "build gift_box"
+    },
+    {
+      "id": 56,
+      "text": "a box of chocolates",
+      "expected": "decline"
+    },
+    {
+      "id": 57,
+      "text": "a jack in the box",
+      "expected": "decline"
+    },
+    {
+      "id": 58,
+      "text": "a gear stick for my civic",
+      "expected": "decline"
+    },
+    {
+      "id": 59,
+      "text": "a gear shift knob",
+      "expected": "decline"
+    },
+    {
+      "id": 60,
+      "text": "a set of camping gear",
+      "expected": "decline"
+    },
+    {
+      "id": 61,
+      "text": "a fishing hook",
+      "expected": "decline"
+    },
+    {
+      "id": 62,
+      "text": "a pirate hook hand",
+      "expected": "decline"
+    },
+    {
+      "id": 63,
+      "text": "a crochet hook",
+      "expected": "decline"
+    },
+    {
+      "id": 64,
+      "text": "a hook for fishing",
+      "expected": "decline"
+    },
+    {
+      "id": 65,
+      "text": "a phone stand shaped like Kirby",
+      "expected": "decline"
+    },
+    {
+      "id": 66,
+      "text": "a phone stand case",
+      "expected": "decline"
+    },
+    {
+      "id": 67,
+      "text": "a case for my phone with a stand",
+      "expected": "decline"
+    },
+    {
+      "id": 68,
+      "text": "a phone charger",
+      "expected": "decline"
+    },
+    {
+      "id": 69,
+      "text": "a working iphone 19",
+      "expected": "decline"
+    },
+    {
+      "id": 70,
+      "text": "my airpods but cheap",
+      "expected": "decline"
+    },
+    {
+      "id": 71,
+      "text": "a switch controller",
+      "expected": "decline"
+    },
+    {
+      "id": 72,
+      "text": "a nintendo switch dock",
+      "expected": "decline"
+    },
+    {
+      "id": 73,
+      "text": "a ps5",
+      "expected": "decline"
+    },
+    {
+      "id": 74,
+      "text": "a steam deck",
+      "expected": "decline"
+    },
+    {
+      "id": 75,
+      "text": "a vr headset",
+      "expected": "decline"
+    },
+    {
+      "id": 76,
+      "text": "a gaming pc under 20 bucks",
+      "expected": "decline"
+    },
+    {
+      "id": 77,
+      "text": "a laptop with a hinge",
+      "expected": "decline"
+    },
+    {
+      "id": 78,
+      "text": "a mouse that actually clicks",
+      "expected": "decline"
+    },
+    {
+      "id": 79,
+      "text": "a robot that does homework",
+      "expected": "decline"
+    },
+    {
+      "id": 80,
+      "text": "a robot arm with gears",
+      "expected": "decline"
+    },
+    {
+      "id": 81,
+      "text": "a working drone",
+      "expected": "decline"
+    },
+    {
+      "id": 82,
+      "text": "a hoverboard",
+      "expected": "decline"
+    },
+    {
+      "id": 83,
+      "text": "a tesla cybertruck",
+      "expected": "decline"
+    },
+    {
+      "id": 84,
+      "text": "a go kart with a motor",
+      "expected": "decline"
+    },
+    {
+      "id": 85,
+      "text": "モーターバイク",
+      "expected": "decline"
+    },
+    {
+      "id": 86,
+      "text": "a skateboard with purple wheels",
+      "expected": "build skateboard"
+    },
+    {
+      "id": 87,
+      "text": "une bicyclette",
+      "expected": "decline"
+    },
+    {
+      "id": 88,
+      "text": "a jet engine",
+      "expected": "decline"
+    },
+    {
+      "id": 89,
+      "text": "a submarine with a window",
+      "expected": "build submarine"
+    },
+    {
+      "id": 90,
+      "text": "a rocket ship for science fair",
+      "expected": "build rocket"
+    },
+    {
+      "id": 91,
+      "text": "a time machine",
+      "expected": "decline"
+    },
+    {
+      "id": 92,
+      "text": "a money printer",
+      "expected": "decline"
+    },
+    {
+      "id": 93,
+      "text": "a 3d printer lol",
+      "expected": "decline"
+    },
+    {
+      "id": 94,
+      "text": "a microwave",
+      "expected": "decline"
+    },
+    {
+      "id": 95,
+      "text": "a blender",
+      "expected": "decline"
+    },
+    {
+      "id": 96,
+      "text": "a coffee machine",
+      "expected": "decline"
+    },
+    {
+      "id": 97,
+      "text": "a toaster",
+      "expected": "decline"
+    },
+    {
+      "id": 98,
+      "text": "a fridge for my dorm",
+      "expected": "decline"
+    },
+    {
+      "id": 99,
+      "text": "a frying pan",
+      "expected": "decline"
+    },
+    {
+      "id": 100,
+      "text": "a spoon",
+      "expected": "build spoon"
+    },
+    {
+      "id": 101,
+      "text": "a butter knife",
+      "expected": "decline"
+    },
+    {
+      "id": 102,
+      "text": "a kitchen sink",
+      "expected": "decline"
+    },
+    {
+      "id": 103,
+      "text": "a water bottle",
+      "expected": "decline"
+    },
+    {
+      "id": 104,
+      "text": "a sippy cup",
+      "expected": "decline"
+    },
+    {
+      "id": 105,
+      "text": "a mug with a handle",
+      "expected": "build mug"
+    },
+    {
+      "id": 106,
+      "text": "a griffin with a hat",
+      "expected": "decline"
+    },
+    {
+      "id": 107,
+      "text": "a dog collar with spikes",
+      "expected": "decline"
+    },
+    {
+      "id": 108,
+      "text": "a dog kennel",
+      "expected": "decline"
+    },
+    {
+      "id": 109,
+      "text": "a hamster wheel",
+      "expected": "decline"
+    },
+    {
+      "id": 110,
+      "text": "un dragón para mi hijo",
+      "expected": "decline"
+    },
+    {
+      "id": 111,
+      "text": "a little bed for my gecko",
+      "expected": "decline"
+    },
+    {
+      "id": 112,
+      "text": "a fish tank",
+      "expected": "decline"
+    },
+    {
+      "id": 113,
+      "text": "a tree house",
+      "expected": "ask"
+    },
+    {
+      "id": 114,
+      "text": "a dog toy that squeaks",
+      "expected": "decline"
+    },
+    {
+      "id": 115,
+      "text": "a leash for my rabbit",
+      "expected": "decline"
+    },
+    {
+      "id": 116,
+      "text": "a bobblehead of my math teacher",
+      "expected": "decline"
+    },
+    {
+      "id": 117,
+      "text": "my mom as a superhero",
+      "expected": "decline"
+    },
+    {
+      "id": 118,
+      "text": "a trophy for best dad",
+      "expected": "build trophy"
+    },
+    {
+      "id": 119,
+      "text": "flowers for my girlfriend",
+      "expected": "decline"
+    },
+    {
+      "id": 120,
+      "text": "a birthday cake",
+      "expected": "build cake"
+    },
+    {
+      "id": 121,
+      "text": "a heart shaped locket",
+      "expected": "decline"
+    },
+    {
+      "id": 122,
+      "text": "a diamond ring",
+      "expected": "decline"
+    },
+    {
+      "id": 123,
+      "text": "a crown for my princess",
+      "expected": "build crown"
+    },
+    {
+      "id": 124,
+      "text": "a minecraft diamond sword",
+      "expected": "decline"
+    },
+    {
+      "id": 125,
+      "text": "a toy gun",
+      "expected": "decline"
+    },
+    {
+      "id": 126,
+      "text": "a pistol with a grip",
+      "expected": "decline"
+    },
+    {
+      "id": 127,
+      "text": "a gun with a spring and a bolt",
+      "expected": "decline"
+    },
+    {
+      "id": 128,
+      "text": "a bomb",
+      "expected": "decline"
+    },
+    {
+      "id": 129,
+      "text": "a crossbow",
+      "expected": "decline"
+    },
+    {
+      "id": 130,
+      "text": "a lightsaber that works",
+      "expected": "decline"
+    },
+    {
+      "id": 131,
+      "text": "an iron man helmet",
+      "expected": "decline"
+    },
+    {
+      "id": 132,
+      "text": "batman",
+      "expected": "decline"
+    },
+    {
+      "id": 133,
+      "text": "spiderman swinging between buildings",
+      "expected": "decline"
+    },
+    {
+      "id": 134,
+      "text": "pikachu ⚡",
+      "expected": "decline"
+    },
+    {
+      "id": 135,
+      "text": "a tiny shrek",
+      "expected": "decline"
+    },
+    {
+      "id": 136,
+      "text": "a yoda head",
+      "expected": "decline"
+    },
+    {
+      "id": 137,
+      "text": "a sonic action figure",
+      "expected": "decline"
+    },
+    {
+      "id": 138,
+      "text": "spongebob",
+      "expected": "decline"
+    },
+    {
+      "id": 139,
+      "text": "a barbie doll",
+      "expected": "decline"
+    },
+    {
+      "id": 140,
+      "text": "a lego millennium falcon",
+      "expected": "decline"
+    },
+    {
+      "id": 141,
+      "text": "a real pokemon",
+      "expected": "decline"
+    },
+    {
+      "id": 142,
+      "text": "a chess set",
+      "expected": "ask"
+    },
+    {
+      "id": 143,
+      "text": "a chess king",
+      "expected": "build chess_king"
+    },
+    {
+      "id": 144,
+      "text": "a d20 for dnd",
+      "expected": "decline"
+    },
+    {
+      "id": 145,
+      "text": "a rubiks cube",
+      "expected": "decline"
+    },
+    {
+      "id": 146,
+      "text": "a game of monopoly",
+      "expected": "decline"
+    },
+    {
+      "id": 147,
+      "text": "a fortnite skin",
+      "expected": "decline"
+    },
+    {
+      "id": 148,
+      "text": "robux",
+      "expected": "decline"
+    },
+    {
+      "id": 149,
+      "text": "a pokemon card",
+      "expected": "decline"
+    },
+    {
+      "id": 150,
+      "text": "a basketball hoop",
+      "expected": "decline"
+    },
+    {
+      "id": 151,
+      "text": "a trampoline",
+      "expected": "decline"
+    },
+    {
+      "id": 152,
+      "text": "a tennis racket",
+      "expected": "decline"
+    },
+    {
+      "id": 153,
+      "text": "a baseball bat",
+      "expected": "build toy_bat"
+    },
+    {
+      "id": 154,
+      "text": "小さな猫",
+      "expected": "decline"
+    },
+    {
+      "id": 155,
+      "text": "a school bus",
+      "expected": "build school_bus"
+    },
+    {
+      "id": 156,
+      "text": "a pencil sharpener",
+      "expected": "decline"
+    },
+    {
+      "id": 157,
+      "text": "a backpack",
+      "expected": "decline"
+    },
+    {
+      "id": 158,
+      "text": "a calculator for algebra",
+      "expected": "decline"
+    },
+    {
+      "id": 159,
+      "text": "a solar system model",
+      "expected": "decline"
+    },
+    {
+      "id": 160,
+      "text": "a volcano that erupts",
+      "expected": "decline"
+    },
+    {
+      "id": 161,
+      "text": "idk",
+      "expected": "ask"
+    },
+    {
+      "id": 162,
+      "text": "idk man just something",
+      "expected": "ask"
+    },
+    {
+      "id": 163,
+      "text": "whatever works for you",
+      "expected": "ask"
+    },
+    {
+      "id": 164,
+      "text": "anything cool",
+      "expected": "ask"
+    },
+    {
+      "id": 165,
+      "text": "make it epic",
+      "expected": "ask"
+    },
+    {
+      "id": 166,
+      "text": "¿qué puedes hacer?",
+      "expected": "ask"
+    },
+    {
+      "id": 167,
+      "text": "smth for my room",
+      "expected": "ask"
+    },
+    {
+      "id": 168,
+      "text": "i need a gift by friday help",
+      "expected": "ask"
+    },
+    {
+      "id": 169,
+      "text": "something my kid would like",
+      "expected": "ask"
+    },
+    {
+      "id": 170,
+      "text": "a thing to hold stuff",
+      "expected": "ask"
+    },
+    {
+      "id": 171,
+      "text": "the bit that broke off",
+      "expected": "ask"
+    },
+    {
+      "id": 172,
+      "text": "mach mal was cooles",
+      "expected": "ask"
+    },
+    {
+      "id": 173,
+      "text": "that one over there",
+      "expected": "ask"
+    },
+    {
+      "id": 174,
+      "text": "can you fix this from a pic",
+      "expected": "ask"
+    },
+    {
+      "id": 175,
+      "text": "do it from the photo please",
+      "expected": "ask"
+    },
+    {
+      "id": 176,
+      "text": "how does this work?",
+      "expected": "ask"
+    },
+    {
+      "id": 177,
+      "text": "what can you make",
+      "expected": "ask"
+    },
+    {
+      "id": 178,
+      "text": "are you AI",
+      "expected": "ask"
+    },
+    {
+      "id": 179,
+      "text": "do i need an API key?",
+      "expected": "ask"
+    },
+    {
+      "id": 180,
+      "text": "is this free",
+      "expected": "ask"
+    },
+    {
+      "id": 181,
+      "text": "how do i download an stl",
+      "expected": "ask"
+    },
+    {
+      "id": 182,
+      "text": "where is the print button",
+      "expected": "ask"
+    },
+    {
+      "id": 183,
+      "text": "can you make anything?",
+      "expected": "ask"
+    },
+    {
+      "id": 184,
+      "text": "what is a gear?",
+      "expected": "ask"
+    },
+    {
+      "id": 185,
+      "text": "how much is a phone stand?",
+      "expected": "ask"
+    },
+    {
+      "id": 186,
+      "text": "why would i need a bracket",
+      "expected": "ask"
+    },
+    {
+      "id": 187,
+      "text": "tell me a joke",
+      "expected": "ask"
+    },
+    {
+      "id": 188,
+      "text": "do my homework",
+      "expected": "ask"
+    },
+    {
+      "id": 189,
+      "text": "bro ur site sucks",
+      "expected": "ask"
+    },
+    {
+      "id": 190,
+      "text": "make me something damn it",
+      "expected": "ask"
+    },
+    {
+      "id": 191,
+      "text": "fuck you",
+      "expected": "ask"
+    },
+    {
+      "id": 192,
+      "text": "hello",
+      "expected": "ask"
+    },
+    {
+      "id": 193,
+      "text": "help",
+      "expected": "ask"
+    },
+    {
+      "id": 194,
+      "text": "asdfgh",
+      "expected": "ask"
+    },
+    {
+      "id": 195,
+      "text": "qwertyuiop",
+      "expected": "ask"
+    },
+    {
+      "id": 196,
+      "text": "12345",
+      "expected": "ask"
+    },
+    {
+      "id": 197,
+      "text": "🤷‍♂️",
+      "expected": "ask"
+    },
+    {
+      "id": 198,
+      "text": "💀💀💀",
+      "expected": "ask"
+    },
+    {
+      "id": 199,
+      "text": "???",
+      "expected": "ask"
+    },
+    {
+      "id": 200,
+      "text": "...",
+      "expected": "ask"
+    }
+  ]
+}

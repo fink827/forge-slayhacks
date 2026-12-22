@@ -1,0 +1,342 @@
+{
+ "set": "test",
+ "about": "One design per brief that meets its requirements, found by hand and checked by scripts/agent_brief_witness.py. It shows each brief can be solved. Never given to a model.",
+ "witness": {
+  "t01-bracket-12kg": {
+   "part_type": "bracket",
+   "params": {
+    "thickness": 4.6
+   }
+  },
+  "t02-bracket-abs": {
+   "part_type": "bracket",
+   "material": "abs",
+   "params": {
+    "thickness": 2.9
+   }
+  },
+  "t03-bracket-aluminium": {
+   "part_type": "bracket",
+   "material": "al6061",
+   "params": {}
+  },
+  "t04-bracket-long": {
+   "part_type": "bracket",
+   "params": {
+    "base_length": 80,
+    "upright_height": 60,
+    "thickness": 5,
+    "gusset": true,
+    "gusset_size": 35
+   }
+  },
+  "t05-bracket-slots": {
+   "part_type": "bracket",
+   "params": {
+    "slotted_holes": true,
+    "hole_diameter": 6.6,
+    "width": 44,
+    "base_length": 60,
+    "upright_height": 60,
+    "slot_length": 8
+   }
+  },
+  "t06-wheel-light": {
+   "part_type": "wheel",
+   "params": {
+    "diameter": 100,
+    "width": 25,
+    "bore_type": "hex",
+    "bore_diameter": 8,
+    "rim_thickness": 4,
+    "web_thickness": 3,
+    "lightening_holes": 6,
+    "lightening_hole_diameter": 18,
+    "hub_diameter": 18
+   }
+  },
+  "t07-wheel-tire": {
+   "part_type": "wheel",
+   "params": {
+    "diameter": 70,
+    "bore_diameter": 5,
+    "include_tire": true,
+    "web_position": "flush"
+   }
+  },
+  "t08-wheel-travel": {
+   "part_type": "wheel",
+   "params": {
+    "diameter": 79.6
+   }
+  },
+  "t09-enclosure-vented": {
+   "part_type": "enclosure",
+   "params": {
+    "length": 110,
+    "width": 70,
+    "height": 35,
+    "wall": 3,
+    "vent_slots": 8,
+    "cable_hole_diameter": 8
+   }
+  },
+  "t10-enclosure-small": {
+   "part_type": "enclosure",
+   "material": "abs",
+   "params": {
+    "length": 60,
+    "width": 40,
+    "height": 22,
+    "wall": 1.6,
+    "floor": 1.6,
+    "lid_thickness": 1.6,
+    "bosses": false
+   }
+  },
+  "t11-gear-pitch": {
+   "part_type": "spur_gear",
+   "params": {
+    "module": 2,
+    "teeth": 40,
+    "face_width": 12,
+    "bore_type": "hex",
+    "bore_diameter": 10
+   }
+  },
+  "t12-gear-helical": {
+   "part_type": "spur_gear",
+   "params": {
+    "helix_angle": 20,
+    "teeth": 30,
+    "module": 1.5
+   }
+  },
+  "t13-gears-centre": {
+   "part_type": "gear_pair",
+   "params": {
+    "module": 2,
+    "pinion_teeth": 20,
+    "gear_teeth": 50
+   }
+  },
+  "t14-gears-5to1": {
+   "part_type": "gear_pair",
+   "params": {
+    "module": 1,
+    "pinion_teeth": 18,
+    "gear_teeth": 90
+   }
+  },
+  "t15-pulley": {
+   "part_type": "timing_pulley",
+   "params": {
+    "teeth": 40,
+    "belt_width": 9,
+    "bore_type": "round",
+    "bore_diameter": 8,
+    "hub_diameter": 20
+   }
+  },
+  "t16-belt-drive": {
+   "part_type": "belt_drive",
+   "params": {
+    "driver_teeth": 20,
+    "driven_teeth": 60,
+    "centre_distance": 100
+   }
+  },
+  "t17-bearing-flange": {
+   "part_type": "bearing_housing",
+   "params": {
+    "bearing": "6202",
+    "style": "flange_square",
+    "bolt_count": 4,
+    "bolt_diameter": 4.5,
+    "wall": 5
+   }
+  },
+  "t18-coupler": {
+   "part_type": "shaft_coupler",
+   "params": {
+    "length": 30,
+    "bore_a_type": "round",
+    "bore_a_diameter": 6.35,
+    "bore_b_type": "d_shaft",
+    "bore_b_diameter": 8,
+    "set_screws": 2,
+    "outer_diameter": 24,
+    "bore_a_depth": 14,
+    "bore_b_depth": 14
+   }
+  },
+  "t19-plate-pattern": {
+   "part_type": "mounting_plate",
+   "material": "al6061",
+   "params": {
+    "length": 150,
+    "width": 100,
+    "thickness": 6,
+    "pattern": "circular",
+    "circle_count": 8,
+    "circle_pcd": 60,
+    "center_hole_diameter": 30
+   }
+  },
+  "t20-bracket-stiff": {
+   "part_type": "bracket",
+   "params": {
+    "thickness": 5,
+    "gusset": true
+   }
+  },
+  "t21-sheet-steel": {
+   "part_type": "sheet_metal_bracket",
+   "material": "steel1018",
+   "params": {
+    "thickness": 1.5,
+    "width": 40,
+    "flange_a": 30,
+    "flange_b": 50,
+    "bend_radius": 1.5,
+    "hole_diameter": 4.5
+   }
+  },
+  "t22-z-bracket": {
+   "part_type": "sheet_metal_bracket",
+   "params": {
+    "form": "z_bracket",
+    "thickness": 2,
+    "width": 30,
+    "flange_a": 25,
+    "flange_b": 40,
+    "flange_c": 25,
+    "holes_a": 1,
+    "holes_b": 1,
+    "holes_c": 1,
+    "hole_diameter": 5.5
+   }
+  },
+  "t23-sheet-m6": {
+   "part_type": "sheet_metal_bracket",
+   "params": {
+    "thickness": 3,
+    "width": 80,
+    "flange_a": 60,
+    "flange_b": 60,
+    "holes_a": 3,
+    "holes_b": 3,
+    "hole_diameter": 6.6,
+    "bend_radius": 3,
+    "hole_edge": 30
+   }
+  },
+  "t24-snap-fit": {
+   "part_type": "snap_fit",
+   "params": {
+    "length": 20,
+    "undercut": 3,
+    "thickness": 1.2
+   }
+  },
+  "t25-hinge": {
+   "part_type": "hinge",
+   "params": {
+    "length": 60,
+    "knuckles": 7,
+    "pin_diameter": 4,
+    "thickness": 4,
+    "open_angle": 90
+   }
+  },
+  "t26-standoff-mf": {
+   "part_type": "standoff",
+   "params": {
+    "kind": "male_female",
+    "length": 15,
+    "stud_length": 6,
+    "thread_depth": 6
+   }
+  },
+  "t27-motor-mount": {
+   "part_type": "motor_mount",
+   "params": {
+    "plate_thickness": 6,
+    "base_screw": "m5",
+    "shaft_diameter": 10,
+    "shaft_length": 80
+   }
+  },
+  "t28-block-holes": {
+   "part_type": "custom",
+   "material": "pla",
+   "params": {
+    "base_shape": "box",
+    "length": 60,
+    "width": 40,
+    "height": 15
+   },
+   "features": [
+    {
+     "op": "hole",
+     "x": 0,
+     "y": 0,
+     "diameter": 10,
+     "depth": 0
+    },
+    {
+     "op": "hole",
+     "x": -22,
+     "y": -12,
+     "diameter": 4.5,
+     "depth": 0
+    },
+    {
+     "op": "hole",
+     "x": -22,
+     "y": 12,
+     "diameter": 4.5,
+     "depth": 0
+    },
+    {
+     "op": "hole",
+     "x": 22,
+     "y": -12,
+     "diameter": 4.5,
+     "depth": 0
+    },
+    {
+     "op": "hole",
+     "x": 22,
+     "y": 12,
+     "diameter": 4.5,
+     "depth": 0
+    }
+   ]
+  },
+  "t29-turned": {
+   "part_type": "custom",
+   "material": "al6061",
+   "params": {
+    "base_shape": "cylinder",
+    "diameter": 40,
+    "height": 30
+   },
+   "features": [
+    {
+     "op": "hole",
+     "x": 0,
+     "y": 0,
+     "diameter": 20,
+     "depth": 15
+    }
+   ]
+  },
+  "t30-bracket-lightest": {
+   "part_type": "bracket",
+   "params": {
+    "thickness": 2.8
+   }
+  }
+ }
+}

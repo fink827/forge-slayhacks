@@ -1,0 +1,15 @@
+{
+ "n": 1,
+ "answer": "SOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: 12V 10mm 6cm\nLATCH: 12V 10mm 6cm\nSPEED: 10mm/s\nFORCE: 12V 10mm 6cm\nTENSION: 12V 10mm 6cm\nSTROKE: 10mm\nPLATE: 6cm\nSOL: ",
+ "kind": "invalid",
+ "reason": "",
+ "error": "Line 1: 'SOL: 12V 10mm 6cm' is no statement: expected `id: shape …`, `a.x > b.y`, `a.x = b.y` or one of name, from, ground, link, bolt, pass, setscrew, feature, duty, drop, cannot.",
+ "built": false,
+ "problems": [],
+ "advice": [],
+ "feedback": "FORGE built and checked that. It is not acceptable yet:\n- Line 1: 'SOL: 12V 10mm 6cm' is no statement: expected `id: shape …`, `a.x > b.y`, `a.x = b.y` or one of name, from, ground, link, bolt, pass, setscrew, feature, duty, drop, cannot.\nAnswer with the whole corrected answer.",
+ "sound": false,
+ "stop": false,
+ "grade": null,
+ "seconds": 38.7
+}

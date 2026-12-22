@@ -1,0 +1,178 @@
+{
+ "brief_id": "t24-snap-fit",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "snap_fit",
+  "params": {
+   "length": {
+    "max": 20
+   },
+   "undercut": {
+    "equals": 3
+   }
+  },
+  "derived": {
+   "Assembly strain": {
+    "max": 1.5
+   }
+  },
+  "checks_pass": [
+   "snap_strain"
+  ]
+ },
+ "numbers": {
+  "stated": 10,
+  "found_in_tool_results": 10,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "20.0 mm",
+    "value": 20.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "(`snap_fit`) in **PETG** * **Beam Length:** `20.0 mm` (meeting the",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.33 mm",
+    "value": 1.33,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "of $\\le 20\\text{ mm}$) * **Beam Thickness:** `1.33 mm` * **Beam",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Beam Thickness:** `1.33 mm` * **Beam Width:** `8.0 mm` * **Hook",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.0 mm",
+    "value": 3.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Beam Width:** `8.0 mm` * **Hook Undercut:** `3.0 mm` * **Assembly",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.50 %",
+    "value": 1.5,
+    "decimals": 2,
+    "unit": "%",
+    "context": "**Assembly Strain:** Exact measured value: **`1.50 %`** (meeting",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.5 %",
+    "value": 1.5,
+    "decimals": 1,
+    "unit": "%",
+    "context": "**`1.50 %`** (meeting the brief of staying under 1.5%) * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.13 g",
+    "value": 1.13,
+    "decimals": 2,
+    "unit": "g",
+    "context": "the brief of staying under 1.5%) * **Mass:** `1.13 g` * **Bounding",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.40 mm",
+    "value": 30.4,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Mass:** `1.13 g` * **Bounding Box Size:** `30.40 × 16.00 × 8.00 mm` *",
+    "found": "tool_result"
+   },
+   {
+    "text": "16.00 mm",
+    "value": 16.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Mass:** `1.13 g` * **Bounding Box Size:** `30.40 × 16.00 × 8.00 mm` *",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.00 mm",
+    "value": 8.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Mass:** `1.13 g` * **Bounding Box Size:** `30.40 × 16.00 × 8.00 mm` *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/DqU_loYe5tVs1NdFSTA9Ew",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "snap_fit",
+  "name": "Snap-Fit Clip 3mm undercut",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "length": 20.0,
+   "thickness": 1.33,
+   "width": 8.0,
+   "undercut": 3.0,
+   "lead_angle": 30.0,
+   "return_angle": 90.0,
+   "friction": 0.3,
+   "root_fillet": 1.0,
+   "base_length": 16.0,
+   "base_height": 4.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "snap_fit",
+    "measured": "snap_fit",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "checks_pass.snap_strain",
+    "wanted": "pass",
+    "measured": "pass",
+    "passed": true,
+    "how": "Strain during assembly: ε = 1.5 × 1.33 × 3 / 20² = 1.50 %, within PETG's 2.38 % (strength ÷ modulus; guides allow more for a joint assembled once). "
+   },
+   {
+    "requirement": "params.length",
+    "wanted": "≤ 20 mm",
+    "measured": "20.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 20.0
+   },
+   {
+    "requirement": "params.undercut",
+    "wanted": "= 3 mm",
+    "measured": "3.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 3.0
+   },
+   {
+    "requirement": "derived.Assembly strain",
+    "wanted": "≤ 1.5",
+    "measured": "1.50 %",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 1.5
+   }
+  ]
+ },
+ "outcome": "passed"
+}

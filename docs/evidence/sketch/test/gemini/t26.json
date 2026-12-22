@@ -1,0 +1,52 @@
+{
+ "picture": "t26",
+ "commit": {
+  "commit": "[revision omitted]",
+  "commit_dirty": true,
+  "commit_is": "the git commit of the checkout the harness ran from; the FORGE server is assumed to run it"
+ },
+ "read_by": {
+  "provider": "gemini",
+  "label": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "usage": {
+   "input_tokens": 2091,
+   "output_tokens": 226,
+   "calls": 1
+  }
+ },
+ "reading": {
+  "kind": "block",
+  "reason": "The drawing shows a solid rectangular block with dimensions.",
+  "unit_written": "cm",
+  "dimensions": [
+   {
+    "name": "length",
+    "value": 5.5,
+    "written": "5.5 cm",
+    "source": "read"
+   },
+   {
+    "name": "width",
+    "value": 4.0,
+    "written": "4 cm",
+    "source": "read"
+   },
+   {
+    "name": "height",
+    "value": 3.0,
+    "written": "3 cm",
+    "source": "read"
+   },
+   {
+    "name": "hole_diameter",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   }
+  ],
+  "unreadable": [],
+  "not_included": []
+ }
+}

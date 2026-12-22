@@ -1,0 +1,123 @@
+{
+ "brief_id": "d04-gear-pair",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "gear_pair",
+  "params": {
+   "module": {
+    "equals": 2
+   },
+   "pinion_teeth": {
+    "min": 18
+   }
+  },
+  "derived": {
+   "Ratio": {
+    "min": 3.99,
+    "max": 4.01
+   },
+   "Centre distance": {
+    "max": 95
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 1,
+  "found_in_tool_results": 1,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "2.0 mm",
+    "value": 2.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "& Measurements - **Module ($m$):** 2.0 mm - **Pinion",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/1SBEsfDHb_ErHwFKPAy2dg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "gear_pair",
+  "name": "Spur Gear Pair 4:1 m2",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 2.0,
+   "pinion_teeth": 18,
+   "gear_teeth": 72,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 0.0,
+   "face_width": 8.0,
+   "pinion_bore_type": "d_shaft",
+   "pinion_bore": 5.0,
+   "gear_bore_type": "round",
+   "gear_bore": 8.0,
+   "flat_depth": 0.5,
+   "base_plate": true,
+   "plate_thickness": 5.0,
+   "plate_margin": 6.0,
+   "shaft_clearance": 0.2,
+   "gap": 2.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "gear_pair",
+    "measured": "gear_pair",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "params.module",
+    "wanted": "= 2 mm",
+    "measured": "2.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 2.0
+   },
+   {
+    "requirement": "params.pinion_teeth",
+    "wanted": "≥ 18",
+    "measured": "18",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 18
+   },
+   {
+    "requirement": "derived.Ratio",
+    "wanted": "3.99 ≤ x ≤ 4.01",
+    "measured": "4.0000 : 1",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 4.0
+   },
+   {
+    "requirement": "derived.Centre distance",
+    "wanted": "≤ 95",
+    "measured": "90.000 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 90.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

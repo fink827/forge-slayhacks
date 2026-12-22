@@ -1,0 +1,167 @@
+{
+ "brief_id": "t19-plate-pattern",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "mounting_plate",
+  "material": "al6061",
+  "max_mass_g": 235,
+  "min_size_mm": [
+   150,
+   100,
+   6
+  ],
+  "max_size_mm": [
+   150,
+   100,
+   6
+  ],
+  "params": {
+   "pattern": {
+    "equals": "circular"
+   },
+   "circle_count": {
+    "equals": 8
+   },
+   "circle_pcd": {
+    "equals": 60
+   },
+   "center_hole_diameter": {
+    "equals": 30
+   }
+  }
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://127.0.0.1:8200/s/9n1lNW3t4EUnfoAfTB3rkA",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "mounting_plate",
+  "name": "Aluminium 6061 Adapter Plate (150x100x6 mm)",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "length": 150.0,
+   "width": 100.0,
+   "thickness": 6.0,
+   "corner_radius": 4.0,
+   "corner_holes": false,
+   "corner_hole_diameter": 3.4,
+   "corner_hole_inset": 6.0,
+   "pattern": "circular",
+   "grid_rows": 2,
+   "grid_cols": 2,
+   "grid_spacing_x": 31.0,
+   "grid_spacing_y": 31.0,
+   "circle_count": 8,
+   "circle_pcd": 60.0,
+   "pattern_hole_diameter": 3.4,
+   "center_hole_diameter": 30.0,
+   "countersink": false,
+   "countersink_diameter": 6.5,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 9,
+  "total": 9,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "mounting_plate",
+    "measured": "mounting_plate",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 235 g",
+    "measured": "230.15 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 230.14973091462966,
+    "limit": 235
+   },
+   {
+    "requirement": "max_size_mm",
+    "wanted": "≤ 150 × 100 × 6 mm (largest first)",
+    "measured": "150.00 × 100.00 × 6.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     150.0,
+     100.0,
+     6.0
+    ],
+    "limit": [
+     150.0,
+     100.0,
+     6.0
+    ]
+   },
+   {
+    "requirement": "min_size_mm",
+    "wanted": "≥ 150 × 100 × 6 mm (largest first)",
+    "measured": "150.00 × 100.00 × 6.00 mm (largest first)",
+    "passed": true,
+    "how": "bounding box of the exact CAD solid; both sides sorted largest-first, so orientation doesn't matter; each of the three must be within (allowing 1 part in 10⁹ of floating-point noise)",
+    "value": [
+     150.0,
+     100.0,
+     6.0
+    ],
+    "limit": [
+     150.0,
+     100.0,
+     6.0
+    ]
+   },
+   {
+    "requirement": "params.pattern",
+    "wanted": "= circular",
+    "measured": "circular",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "circular"
+   },
+   {
+    "requirement": "params.circle_count",
+    "wanted": "= 8",
+    "measured": "8",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8
+   },
+   {
+    "requirement": "params.circle_pcd",
+    "wanted": "= 60 mm",
+    "measured": "60.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 60.0
+   },
+   {
+    "requirement": "params.center_hole_diameter",
+    "wanted": "= 30 mm",
+    "measured": "30.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 30.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

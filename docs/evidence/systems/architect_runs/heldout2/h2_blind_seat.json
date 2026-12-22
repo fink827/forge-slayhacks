@@ -1,0 +1,141 @@
+{
+ "id": "h2_blind_seat",
+ "kind": "far",
+ "request": "Put one 626 bearing in the middle of a 64 × 56 × 10 mm coupon. It should sit flush in a blind pocket entered from above, with solid material below the pocket. Leave this as a bearing-seat sample without a shaft.",
+ "date": "2026-12-09",
+ "pass": true,
+ "missed": [],
+ "route_ok": true,
+ "model": "gemini-3.5-flash-lite",
+ "tokens": 22433,
+ "seconds": 10.5,
+ "stopped_by": null,
+ "error": null,
+ "declined": null,
+ "waits": [],
+ "attempts": [
+  {
+   "n": 1,
+   "ok": false,
+   "built": true,
+   "problems": [
+    "Interference between parts: 1 pair of parts overlap: coupon and bearing by 329.87 mm³"
+   ],
+   "advice": [
+    "coupon and bearing overlap by 329.9 mm³: the seat does not match where bearing sits: in the joint at bearing.outer set \"depth\": 6 and \"reverse\": true (that leaves a 4.0 mm lip)."
+   ],
+   "parts": 2
+  },
+  {
+   "n": 2,
+   "ok": true,
+   "built": true,
+   "problems": [],
+   "advice": [],
+   "parts": 2
+  }
+ ],
+ "notes": [
+  "The coupon thickness is linked to leave solid material beneath the pocket.",
+  "The bearing is placed flush against the top face inside the pocket.",
+  "A blind pass joint with reverse and correct depth creates the pocket with a retaining lip at the bottom."
+ ],
+ "checks": [
+  {
+   "id": "mates",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "All 1 mates hold. 0 were measured on the solids (axes in line, clearances, shafts inside their bores, faces touching); the other 1 only place a part."
+  },
+  {
+   "id": "interference",
+   "status": "pass",
+   "basis": "measured",
+   "detail": "No two parts overlap (1 pairs checked)."
+  },
+  {
+   "id": "retention",
+   "status": "warn",
+   "basis": "measured",
+   "detail": "bearing is free away from coupon (+z). Only friction in the fit holds a free part. bearing toward coupon (−z): held by coupon after 0.00 mm."
+  }
+ ],
+ "spec": {
+  "kind": "system",
+  "spec_version": 1,
+  "name": "Bearing Seat Sample",
+  "units": "mm",
+  "ground": "coupon",
+  "parts": [
+   {
+    "id": "coupon",
+    "template": "custom",
+    "hardware": null,
+    "name": "Coupon",
+    "material": "petg",
+    "params": {
+     "base_shape": "box",
+     "length": 64.0,
+     "width": 56.0,
+     "height": 10.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    },
+    "features": []
+   },
+   {
+    "id": "bearing",
+    "template": null,
+    "hardware": "bearing_626",
+    "name": "Bearing",
+    "material": null,
+    "params": {},
+    "features": []
+   }
+  ],
+  "links": [
+   {
+    "set": "coupon.height",
+    "to": "bearing.width + 4",
+    "why": "ensure solid material below the pocket"
+   }
+  ],
+  "mates": [
+   {
+    "a": "coupon.top",
+    "b": "bearing.side_a",
+    "kind": "against",
+    "offset": "-bearing.width",
+    "dx": 0.0,
+    "dy": 0.0,
+    "angle": 0.0,
+    "title": "Bearing seated flush in the top pocket"
+   }
+  ],
+  "joints": [
+   {
+    "kind": "pass",
+    "at": "bearing.outer",
+    "dx": 0.0,
+    "dy": 0.0,
+    "reverse": true,
+    "through": [
+     "coupon"
+    ],
+    "into": null,
+    "onto": null,
+    "along": 0.0,
+    "angle": 0.0,
+    "access": false,
+    "size": null,
+    "fit": "medium",
+    "clearance": 0.0,
+    "depth": 6.0,
+    "opening": "bearing.outer_diameter - 3.0",
+    "title": "Blind pocket with a lip for the bearing"
+   }
+  ],
+  "duty": null
+ },
+ "full_credit": "unverified"
+}

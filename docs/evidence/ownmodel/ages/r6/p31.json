@@ -1,0 +1,21 @@
+{
+ "n": 1,
+ "answer": "name Plate with motors and arm\nplate: plate petg length=160 width=60 thickness=6 corner_holes=no\nmotor_*2: @nema17\narm_*2: box petg length=80 width=20 height=10\nplate.bottom > motor_*.face at=-40,0;40,0\nmotor_*.shaft > arm_*.bottom +plate.thickness+4\npass motor_*.pilot thru plate c=0.3\nbolt motor_*.mount_* thru plate\npass motor_*.shaft thru arm_* c=0.1",
+ "kind": "spec",
+ "reason": "",
+ "error": "",
+ "built": true,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "sound": true,
+ "stop": true,
+ "grade": {
+  "pass": false,
+  "declined": false,
+  "why": [
+   "apart: axes are 80.0 mm apart, wanted 70"
+  ]
+ },
+ "seconds": 8.9
+}

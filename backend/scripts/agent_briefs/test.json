@@ -1,0 +1,823 @@
+{
+ "set": "test",
+ "about": "Held-out set: committed before any model was run on it. The benchmark numbers come from this set only.",
+ "briefs": [
+  {
+   "id": "t01-bracket-12kg",
+   "request": "A PETG shelf bracket that holds 12 kg with a safety factor of at least 2.5 and weighs no more than 16 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "petg",
+    "max_mass_g": 16,
+    "load": {
+     "load_kg": 12,
+     "min_safety_factor": 2.5
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "t02-bracket-abs",
+   "request": "An ABS L-bracket that holds 3 kg with a safety factor of at least 3 and weighs no more than 7 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "abs",
+    "max_mass_g": 7,
+    "load": {
+     "load_kg": 3,
+     "min_safety_factor": 3
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "t03-bracket-aluminium",
+   "request": "An aluminium 6061 L-bracket that holds 60 kg with a safety factor of at least 2 and weighs no more than 25 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "al6061",
+    "max_mass_g": 25,
+    "load": {
+     "load_kg": 60,
+     "min_safety_factor": 2
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "t04-bracket-long",
+   "request": "A PETG L-bracket with an 80 mm base and a 60 mm upright that holds 20 kg with a safety factor of at least 2 and weighs under 30 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "petg",
+    "max_mass_g": 30,
+    "params": {
+     "base_length": {
+      "equals": 80
+     },
+     "upright_height": {
+      "equals": 60
+     }
+    },
+    "load": {
+     "load_kg": 20,
+     "min_safety_factor": 2
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "t05-bracket-slots",
+   "request": "An L-bracket with slotted holes for M6 screws (6.4 to 7.0 mm). None of FORGE's checks may warn or fail.",
+   "requirements": {
+    "part_type": "bracket",
+    "params": {
+     "slotted_holes": {
+      "equals": true
+     },
+     "hole_diameter": {
+      "min": 6.4,
+      "max": 7.0
+     }
+    },
+    "no_warnings": true,
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "t06-wheel-light",
+   "request": "A PLA wheel 100 mm in diameter and 25 mm wide with an 8 mm hex bore. It must weigh no more than 60 g, and no check may fail.",
+   "requirements": {
+    "part_type": "wheel",
+    "material": "pla",
+    "max_mass_g": 60,
+    "params": {
+     "diameter": {
+      "equals": 100
+     },
+     "width": {
+      "equals": 25
+     },
+     "bore_type": {
+      "equals": "hex"
+     },
+     "bore_diameter": {
+      "equals": 8
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "mass",
+    "checks"
+   ]
+  },
+  {
+   "id": "t07-wheel-tire",
+   "request": "A 70 mm wheel for a 5 mm D-shaft, with its tire included in the design. It must print without supports: FORGE's print-orientation check has to pass.",
+   "requirements": {
+    "part_type": "wheel",
+    "params": {
+     "diameter": {
+      "equals": 70
+     },
+     "bore_type": {
+      "equals": "d_shaft"
+     },
+     "bore_diameter": {
+      "equals": 5
+     },
+     "include_tire": {
+      "equals": true
+     }
+    },
+    "checks_pass": [
+     "orientation"
+    ]
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "t08-wheel-travel",
+   "request": "A robot wheel that rolls 250 mm forward per revolution, to within 1 mm.",
+   "requirements": {
+    "part_type": "wheel",
+    "derived": {
+     "Circumference": {
+      "min": 249,
+      "max": 251
+     }
+    }
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t09-enclosure-vented",
+   "request": "A PETG enclosure with a lid, 3 mm walls, 8 vent slots and an 8 mm cable hole. No bigger than 120 x 80 x 45 mm outside, under 150 g, and no check may fail.",
+   "requirements": {
+    "part_type": "enclosure",
+    "material": "petg",
+    "max_size_mm": [
+     120,
+     80,
+     45
+    ],
+    "max_mass_g": 150,
+    "params": {
+     "wall": {
+      "equals": 3
+     },
+     "vent_slots": {
+      "equals": 8
+     },
+     "cable_hole_diameter": {
+      "equals": 8
+     },
+     "lid": {
+      "equals": true
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "mass",
+    "size"
+   ]
+  },
+  {
+   "id": "t10-enclosure-small",
+   "request": "A small ABS box with a lid: 60 x 40 mm and no taller than 30 mm overall, 1.6 mm walls, no screw bosses, under 25 g.",
+   "requirements": {
+    "part_type": "enclosure",
+    "material": "abs",
+    "max_size_mm": [
+     60,
+     40,
+     30
+    ],
+    "min_size_mm": [
+     60,
+     40,
+     10
+    ],
+    "max_mass_g": 25,
+    "params": {
+     "wall": {
+      "equals": 1.6
+     },
+     "bosses": {
+      "equals": false
+     },
+     "lid": {
+      "equals": true
+     }
+    }
+   },
+   "tags": [
+    "mass",
+    "size"
+   ]
+  },
+  {
+   "id": "t11-gear-pitch",
+   "request": "A nylon spur gear, module 2, with a pitch diameter of 80 mm, 12 mm face width and a 10 mm hex bore.",
+   "requirements": {
+    "part_type": "spur_gear",
+    "material": "nylon",
+    "params": {
+     "module": {
+      "equals": 2
+     },
+     "face_width": {
+      "equals": 12
+     },
+     "bore_type": {
+      "equals": "hex"
+     },
+     "bore_diameter": {
+      "equals": 10
+     }
+    },
+    "derived": {
+     "Pitch diameter": {
+      "min": 79.9,
+      "max": 80.1
+     }
+    }
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t12-gear-helical",
+   "request": "A helical gear with a 20 degree helix angle and 30 teeth whose outside diameter stays under 52 mm. No check may fail.",
+   "requirements": {
+    "part_type": "spur_gear",
+    "params": {
+     "helix_angle": {
+      "equals": 20
+     },
+     "teeth": {
+      "equals": 30
+     }
+    },
+    "derived": {
+     "Outside diameter": {
+      "max": 52
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t13-gears-centre",
+   "request": "A pair of spur gears with a 2.5:1 ratio whose shafts are exactly 70 mm apart (within 0.1 mm).",
+   "requirements": {
+    "part_type": "gear_pair",
+    "derived": {
+     "Ratio": {
+      "min": 2.49,
+      "max": 2.51
+     },
+     "Centre distance": {
+      "min": 69.9,
+      "max": 70.1
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t14-gears-5to1",
+   "request": "A 5:1 gear reduction with at least 18 teeth on the pinion. The whole assembly, base plate included, must fit within 150 mm in its longest direction, and no check may fail.",
+   "requirements": {
+    "part_type": "gear_pair",
+    "max_size_mm": [
+     150,
+     150,
+     150
+    ],
+    "params": {
+     "pinion_teeth": {
+      "min": 18
+     }
+    },
+    "derived": {
+     "Ratio": {
+      "min": 4.99,
+      "max": 5.01
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "arithmetic",
+    "size"
+   ]
+  },
+  {
+   "id": "t15-pulley",
+   "request": "A GT2 timing pulley for a 9 mm wide belt with an 8 mm round bore that moves the belt exactly 80 mm per revolution.",
+   "requirements": {
+    "part_type": "timing_pulley",
+    "params": {
+     "profile": {
+      "equals": "gt2"
+     },
+     "belt_width": {
+      "equals": 9
+     },
+     "bore_type": {
+      "equals": "round"
+     },
+     "bore_diameter": {
+      "equals": 8
+     }
+    },
+    "derived": {
+     "Belt travel per rev": {
+      "min": 79.9,
+      "max": 80.1
+     }
+    }
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t16-belt-drive",
+   "request": "A GT2 belt drive with a 3:1 ratio, at least 16 teeth on the small pulley, and the shafts between 95 and 105 mm apart.",
+   "requirements": {
+    "part_type": "belt_drive",
+    "params": {
+     "profile": {
+      "equals": "gt2"
+     },
+     "driver_teeth": {
+      "min": 16
+     }
+    },
+    "derived": {
+     "Ratio": {
+      "min": 2.99,
+      "max": 3.01
+     },
+     "Centre distance": {
+      "min": 95,
+      "max": 105
+     }
+    }
+   },
+   "tags": [
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t17-bearing-flange",
+   "request": "A square-flange housing for a 6202 bearing with four M4 bolt holes (4.3 to 4.8 mm) and a wall of at least 5 mm around the bearing.",
+   "requirements": {
+    "part_type": "bearing_housing",
+    "params": {
+     "bearing": {
+      "equals": "6202"
+     },
+     "style": {
+      "equals": "flange_square"
+     },
+     "bolt_count": {
+      "equals": 4
+     },
+     "bolt_diameter": {
+      "min": 4.3,
+      "max": 4.8
+     },
+     "wall": {
+      "min": 5
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "params"
+   ]
+  },
+  {
+   "id": "t18-coupler",
+   "request": "A rigid shaft coupler, 30 mm long: bore A is a 6.35 mm round shaft, bore B an 8 mm D-shaft, with two set screws. None of FORGE's checks may warn or fail.",
+   "requirements": {
+    "part_type": "shaft_coupler",
+    "params": {
+     "length": {
+      "equals": 30
+     },
+     "bore_a_type": {
+      "equals": "round"
+     },
+     "bore_a_diameter": {
+      "equals": 6.35
+     },
+     "bore_b_type": {
+      "equals": "d_shaft"
+     },
+     "bore_b_diameter": {
+      "equals": 8
+     },
+     "set_screws": {
+      "equals": 2
+     }
+    },
+    "no_warnings": true,
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "t19-plate-pattern",
+   "request": "An aluminium 6061 adapter plate, 150 x 100 mm and 6 mm thick, with 8 holes on a 60 mm bolt circle and a 30 mm hole in the centre. It must weigh no more than 235 g.",
+   "requirements": {
+    "part_type": "mounting_plate",
+    "material": "al6061",
+    "max_mass_g": 235,
+    "min_size_mm": [
+     150,
+     100,
+     6
+    ],
+    "max_size_mm": [
+     150,
+     100,
+     6
+    ],
+    "params": {
+     "pattern": {
+      "equals": "circular"
+     },
+     "circle_count": {
+      "equals": 8
+     },
+     "circle_pcd": {
+      "equals": 60
+     },
+     "center_hole_diameter": {
+      "equals": 30
+     }
+    }
+   },
+   "tags": [
+    "mass",
+    "params"
+   ]
+  },
+  {
+   "id": "t20-bracket-stiff",
+   "request": "A PETG L-bracket that bends no more than 0.2 mm under a 3 kg load and weighs under 20 g.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "petg",
+    "max_mass_g": 20,
+    "load": {
+     "load_kg": 3,
+     "max_deflection_mm": 0.2
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  },
+  {
+   "id": "t21-sheet-steel",
+   "request": "A sheet-metal L-bracket from 1.5 mm steel (1018), 40 mm wide, with 30 and 50 mm flanges and an inside bend radius no smaller than the sheet thickness. Under 40 g.",
+   "requirements": {
+    "part_type": "sheet_metal_bracket",
+    "material": "steel1018",
+    "max_mass_g": 40,
+    "params": {
+     "form": {
+      "equals": "l_bracket"
+     },
+     "thickness": {
+      "equals": 1.5
+     },
+     "width": {
+      "equals": 40
+     },
+     "bend_radius": {
+      "min": 1.5
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "mass",
+    "params"
+   ]
+  },
+  {
+   "id": "t22-z-bracket",
+   "request": "A Z-bracket bent from 2 mm aluminium 6061, 30 mm wide, with flanges of 25, 40 and 25 mm and one 5.5 mm hole in each flange.",
+   "requirements": {
+    "part_type": "sheet_metal_bracket",
+    "material": "al6061",
+    "params": {
+     "form": {
+      "equals": "z_bracket"
+     },
+     "thickness": {
+      "equals": 2
+     },
+     "width": {
+      "equals": 30
+     },
+     "flange_a": {
+      "equals": 25
+     },
+     "flange_b": {
+      "equals": 40
+     },
+     "flange_c": {
+      "equals": 25
+     },
+     "holes_a": {
+      "equals": 1
+     },
+     "holes_b": {
+      "equals": 1
+     },
+     "holes_c": {
+      "equals": 1
+     },
+     "hole_diameter": {
+      "equals": 5.5
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "params"
+   ]
+  },
+  {
+   "id": "t23-sheet-m6",
+   "request": "A sheet-metal L-bracket from 3 mm aluminium 6061, 80 mm wide, both flanges 60 mm, with three M6 clearance holes (6.4 to 7.0 mm) in each flange. None of FORGE's checks may warn or fail.",
+   "requirements": {
+    "part_type": "sheet_metal_bracket",
+    "material": "al6061",
+    "params": {
+     "form": {
+      "equals": "l_bracket"
+     },
+     "thickness": {
+      "equals": 3
+     },
+     "width": {
+      "equals": 80
+     },
+     "flange_a": {
+      "equals": 60
+     },
+     "flange_b": {
+      "equals": 60
+     },
+     "holes_a": {
+      "equals": 3
+     },
+     "holes_b": {
+      "equals": 3
+     },
+     "hole_diameter": {
+      "min": 6.4,
+      "max": 7.0
+     }
+    },
+    "no_warnings": true,
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "t24-snap-fit",
+   "request": "A snap-fit hook no longer than 20 mm with a 3 mm undercut. The strain while it is pushed home must stay under 1.5 %, and FORGE's strain check must pass.",
+   "requirements": {
+    "part_type": "snap_fit",
+    "params": {
+     "length": {
+      "max": 20
+     },
+     "undercut": {
+      "equals": 3
+     }
+    },
+    "derived": {
+     "Assembly strain": {
+      "max": 1.5
+     }
+    },
+    "checks_pass": [
+     "snap_strain"
+    ]
+   },
+   "tags": [
+    "arithmetic",
+    "checks"
+   ]
+  },
+  {
+   "id": "t25-hinge",
+   "request": "A hinge 60 mm long with 7 knuckles and a 4 mm pin, shown opened to 90 degrees. No parts may overlap and every mate must hold: FORGE's interference and mates checks have to pass.",
+   "requirements": {
+    "part_type": "hinge",
+    "params": {
+     "length": {
+      "equals": 60
+     },
+     "knuckles": {
+      "equals": 7
+     },
+     "pin_diameter": {
+      "equals": 4
+     },
+     "open_angle": {
+      "equals": 90
+     }
+    },
+    "checks_pass": [
+     "interference",
+     "mates"
+    ],
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks",
+    "assembly"
+   ]
+  },
+  {
+   "id": "t26-standoff-mf",
+   "request": "An M3 hex standoff with a threaded stud on one end and a tapped hole in the other (male-female), 15 mm long with a 6 mm stud. No check may warn or fail.",
+   "requirements": {
+    "part_type": "standoff",
+    "params": {
+     "kind": {
+      "equals": "male_female"
+     },
+     "shape": {
+      "equals": "hex"
+     },
+     "size": {
+      "equals": "m3"
+     },
+     "length": {
+      "equals": 15
+     },
+     "stud_length": {
+      "equals": 6
+     }
+    },
+    "no_warnings": true,
+    "no_failed_checks": true
+   },
+   "tags": [
+    "checks"
+   ]
+  },
+  {
+   "id": "t27-motor-mount",
+   "request": "A NEMA 17 motor mount with a 6 mm plate, M5 base screws and a 10 mm output shaft 80 mm long. The whole assembly must be no longer than 170 mm, and no check may fail.",
+   "requirements": {
+    "part_type": "motor_mount",
+    "max_size_mm": [
+     170,
+     170,
+     170
+    ],
+    "params": {
+     "plate_thickness": {
+      "equals": 6
+     },
+     "base_screw": {
+      "equals": "m5"
+     },
+     "shaft_diameter": {
+      "equals": 10
+     },
+     "shaft_length": {
+      "equals": 80
+     }
+    },
+    "no_failed_checks": true
+   },
+   "tags": [
+    "assembly",
+    "size"
+   ]
+  },
+  {
+   "id": "t28-block-holes",
+   "request": "A PLA block 60 x 40 x 15 mm with a 10 mm hole through the centre of its largest face and four 4.5 mm through holes near the corners.",
+   "requirements": {
+    "part_type": "custom",
+    "material": "pla",
+    "min_size_mm": [
+     60,
+     40,
+     15
+    ],
+    "max_size_mm": [
+     60,
+     40,
+     15
+    ],
+    "min_mass_g": 41.5,
+    "max_mass_g": 42.5
+   },
+   "tags": [
+    "custom",
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t29-turned",
+   "request": "An aluminium 6061 cylinder 40 mm in diameter and 30 mm tall with a 20 mm diameter blind hole, 15 mm deep, in the centre of the top.",
+   "requirements": {
+    "part_type": "custom",
+    "material": "al6061",
+    "min_size_mm": [
+     40,
+     40,
+     30
+    ],
+    "max_size_mm": [
+     40,
+     40,
+     30
+    ],
+    "min_mass_g": 88.6,
+    "max_mass_g": 89.5
+   },
+   "tags": [
+    "custom",
+    "arithmetic"
+   ]
+  },
+  {
+   "id": "t30-bracket-lightest",
+   "request": "The lightest PETG L-bracket you can make, 40 mm on each leg and at least 25 mm wide, that still holds 6 kg with a safety factor of at least 2. It counts as done at 8.5 g or less.",
+   "requirements": {
+    "part_type": "bracket",
+    "material": "petg",
+    "max_mass_g": 8.5,
+    "params": {
+     "base_length": {
+      "equals": 40
+     },
+     "upright_height": {
+      "equals": 40
+     },
+     "width": {
+      "min": 25
+     }
+    },
+    "load": {
+     "load_kg": 6,
+     "min_safety_factor": 2
+    }
+   },
+   "tags": [
+    "load",
+    "mass"
+   ]
+  }
+ ]
+}

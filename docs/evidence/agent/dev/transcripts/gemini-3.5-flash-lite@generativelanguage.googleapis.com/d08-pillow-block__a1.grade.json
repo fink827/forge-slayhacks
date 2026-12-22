@@ -1,0 +1,130 @@
+{
+ "brief_id": "d08-pillow-block",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bearing_housing",
+  "params": {
+   "bearing": {
+    "equals": "6001"
+   },
+   "style": {
+    "equals": "pillow_block"
+   },
+   "bolt_diameter": {
+    "min": 5.3,
+    "max": 5.8
+   }
+  },
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 4,
+  "found_in_tool_results": 4,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "12 mm",
+    "value": 12.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "from CAD) * **Bearing:** 6001 ball bearing (12 mm bore × 28 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "28 mm",
+    "value": 28.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Bearing:** 6001 ball bearing (12 mm bore × 28 mm OD × 8 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "8 mm",
+    "value": 8.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "6001 ball bearing (12 mm bore × 28 mm OD × 8 mm width) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "5.5 mm",
+    "value": 5.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "lip (outer race retention), and slotted 5.5 mm bolt holes",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/__cEbJnGS4OPrIFe-mocbQ",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bearing_housing",
+  "name": "6001 Pillow Block Housing",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "bearing": "6001",
+   "fit_allowance": 0.15,
+   "lip_thickness": 1.5,
+   "lip_diameter": 0.0,
+   "style": "pillow_block",
+   "wall": 4.0,
+   "flange_size": 0.0,
+   "bolt_count": 3,
+   "bolt_diameter": 5.5,
+   "base_thickness": 6.0,
+   "bolt_spacing": 0.0,
+   "slotted": true,
+   "slot_length": 4.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bearing_housing",
+    "measured": "bearing_housing",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 9 checks of this part"
+   },
+   {
+    "requirement": "params.bearing",
+    "wanted": "= 6001",
+    "measured": "6001",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "6001"
+   },
+   {
+    "requirement": "params.style",
+    "wanted": "= pillow_block",
+    "measured": "pillow_block",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "pillow_block"
+   },
+   {
+    "requirement": "params.bolt_diameter",
+    "wanted": "5.3 ≤ x ≤ 5.8 mm",
+    "measured": "5.5 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 5.5
+   }
+  ]
+ },
+ "outcome": "passed"
+}

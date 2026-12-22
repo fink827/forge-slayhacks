@@ -1,0 +1,76 @@
+{
+ "picture": "d01",
+ "commit": {
+  "commit": "[revision omitted]",
+  "commit_dirty": false,
+  "commit_is": "the git commit of the checkout the harness ran from; the FORGE server is assumed to run it"
+ },
+ "read_by": {
+  "provider": "gemini",
+  "label": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "usage": {
+   "input_tokens": 2063,
+   "output_tokens": 388,
+   "calls": 1
+  }
+ },
+ "reading": {
+  "kind": "plate",
+  "reason": "I see a rectangular plate with four corner holes and thickness indicated.",
+  "unit_written": "mm",
+  "dimensions": [
+   {
+    "name": "length",
+    "value": 100.0,
+    "written": "100",
+    "source": "read"
+   },
+   {
+    "name": "width",
+    "value": 60.0,
+    "written": "60",
+    "source": "read"
+   },
+   {
+    "name": "thickness",
+    "value": 5.0,
+    "written": "5",
+    "source": "read"
+   },
+   {
+    "name": "corner_radius",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   },
+   {
+    "name": "corner_holes",
+    "value": 1.0,
+    "written": "4x",
+    "source": "read"
+   },
+   {
+    "name": "corner_hole_diameter",
+    "value": 5.0,
+    "written": "Ø5",
+    "source": "read"
+   },
+   {
+    "name": "corner_hole_inset",
+    "value": 8.0,
+    "written": "8",
+    "source": "read"
+   },
+   {
+    "name": "center_hole_diameter",
+    "value": 0.0,
+    "written": "",
+    "source": "drawn"
+   }
+  ],
+  "unreadable": [],
+  "not_included": []
+ }
+}

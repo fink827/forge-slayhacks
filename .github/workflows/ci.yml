@@ -1,0 +1,224 @@
+# Runs on every pull request and every push to main, the backend tests in eight parallel jobs. The browser e2e suite is slow (~7 min plus
+# setup) and uses Actions minutes, so it runs only when started by hand (Actions → CI → Run workflow).
+name: CI
+
+on:
+  workflow_dispatch:
+    inputs:
+      e2e:
+        description: "Also run the Playwright e2e suite"
+        type: boolean
+        default: true
+
+# the workflow only reads the repository; its token gets no write access
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Backend tests (${{ matrix.part }} of 8)
+    runs-on: ubuntu-24.04  # x86-64: gmsh/pyamg (FEA) have wheels here; pinned: apt failed on the 26.04 image
+    # The suite took 36.6 min here on 2026-12-01 with 1085 tests; it has 3308 now, so the test files
+    # are dealt out to eight jobs. Every file runs in exactly one of them (see "Tests").
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      # OCP/VTK link X11/GL client libraries at import time (same list as backend/Dockerfile)
+      # Most of these are already on the runner image. apt is retried and allowed to fail (on
+      # 2026-11-11 the runner could not resolve the Ubuntu mirrors, twice); the import check after
+      # pip install is what decides whether OpenCascade can run.
+      - name: System libraries for OpenCascade/VTK
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update || echo "::warning::apt-get update failed"
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends libgl1 libegl1 libglu1-mesa libglib2.0-0 \
+            libx11-6 libxext6 libxrender1 libxcursor1 libxft2 libxinerama1 libxfixes3 libxi6 libsm6 \
+            libice6 libfontconfig1 libfreetype6 \
+            || echo "::warning::apt-get install failed; the OpenCascade import check decides"
+      - run: pip install -r requirements.txt pyflakes
+      # Fails on any known advisory in the installed packages (pip-audit has no severity filter;
+      # a documented exception would be an --ignore-vuln ID here). The list is frozen before
+      # pip-audit itself is installed, so only FORGE's own dependencies are checked.
+      # CVE-2026-137940 (Pillow's ImageMath: integer division can crash), published 2026-12-21: no fixed version yet, and FORGE
+      # never uses ImageMath. Take the exception out when a fixed Pillow is out.
+      - name: Python dependency advisories (pip-audit)
+        run: |
+          pip freeze --exclude-editable > "$RUNNER_TEMP/freeze.txt"
+          pip install pip-audit
+          pip-audit -r "$RUNNER_TEMP/freeze.txt" --no-deps --disable-pip --progress-spinner off --ignore-vuln CVE-2026-137940
+      - name: OpenCascade imports
+        run: python -c "import OCP, cadquery; from forge import engine; print('OpenCascade OK')"
+      - name: Lint (pyflakes)
+        run: python -m pyflakes forge scripts tests  # the whole backend (clean since 2026-11-12)
+      - name: Tests
+        env:
+          FORGE_DB: ${{ runner.temp }}/forge-ci.db
+        run: |
+          ls tests/test_*.py | awk -v p=${{ matrix.part }} 'NR % 8 == p % 8' > "$RUNNER_TEMP/files.txt"
+          wc -l "$RUNNER_TEMP/files.txt"
+          python -m pytest -q -p no:cacheprovider --durations=10 $(cat "$RUNNER_TEMP/files.txt")
+
+  frontend:
+    name: Frontend typecheck and lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      # The website runs these packages: a high or critical advisory fails CI (the Next.js remote
+      # code execution of 2025, GHSA-9qr9-h5gf-34mp, is how the first website VM was taken over).
+      - name: npm advisories in production dependencies
+        run: npm audit --omit=dev --audit-level=high
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npx eslint src e2e
+
+  # The deployable images (docker-compose.yml) were never built on the development Mac (no
+  # Docker there). This builds both on x86-64 Linux, starts them the way a host would, and checks
+  # through the frontend's /api proxy that the kernel, FEA and generative design are available,
+  # that no server key is configured, and that a part builds. Not on pull requests (minutes).
+  docker:
+    name: Docker images build and start
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      FORGE_DOMAIN: localhost  # for docker-compose.prod.yml
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build images (the backend build runs its own smoke test)
+        run: docker compose build
+      - name: Start
+        run: docker compose up -d
+      - name: Health through the frontend proxy
+        run: |
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:3000/api/health -o health.json; then break; fi
+            sleep 5
+          done
+          cat health.json
+          python3 - <<'PY'
+          import json
+          h = json.load(open("health.json"))
+          assert h["status"] == "ok" and h["cad"] == "ok", h
+          assert h["fea"] is True and h["generative"] is True, "FEA/generative unavailable in the image"
+          assert h["llm"]["configured"] is False, "a server-side key is configured"
+          print("health ok")
+          PY
+      - name: A part builds through the proxy
+        run: |
+          curl -sf -X POST http://localhost:3000/api/build -H 'content-type: application/json' \
+            -d '{"spec":{"template":"bracket","params":{}}}' -o build.json
+          python3 -c "import json; d = json.load(open('build.json')); assert not d.get('error'), d; v = d['analysis']['totals']['volume_mm3']; assert v > 0, v; print('bracket volume', round(v, 3), 'mm3')"
+      # The production overlay (docs/DEPLOY_VM.md): Caddy in front with HTTPS (a local
+      # certificate for "localhost" here), the frontend port closed, and a generative run's
+      # progress streamed through Caddy and Next.js line by line.
+      - name: Behind Caddy (docker-compose.prod.yml)
+        run: |
+          docker compose stop
+          docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+          for i in $(seq 1 60); do
+            if curl -sfk https://localhost/api/health -o health.json; then break; fi
+            sleep 5
+          done
+          cat health.json
+          python3 -c "import json; h = json.load(open('health.json')); assert h['cad'] == 'ok' and h['fea'] is True, h"
+          if curl -s -m 5 http://localhost:3000 -o /dev/null; then echo "frontend port 3000 is still open"; exit 1; fi
+      - name: A generative run streams through Caddy
+        run: |
+          python3 - <<'PY'
+          import json, ssl, time, urllib.request
+          ctx = ssl._create_unverified_context()  # Caddy's local certificate for "localhost"
+          H = {"content-type": "application/json", "X-Forge-Client": "ci-docker-caddy-0001"}
+          def post(path, body):
+              return urllib.request.urlopen(urllib.request.Request("https://localhost" + path, json.dumps(body).encode(), H), context=ctx, timeout=600)
+          spec = {"template": "bracket", "params": {}}
+          s = json.load(post("/api/fea/suggest", {"spec": spec}))
+          body = {"spec": spec, "fixtures": s["fixtures"], "loads": [{"faces": s["load_faces"], "force_n": 50, "direction": s["direction"]}],
+                  "target_fraction": 0.4, "resolution": "draft"}
+          t0, times, events = time.time(), [], []
+          for line in post("/api/generative/stream", body):
+              if line.strip():
+                  times.append(time.time() - t0); events.append(json.loads(line))
+          print(len(events), "events; first at %.1f s, last at %.1f s" % (times[0], times[-1]), "; ends with", events[-1]["type"])
+          assert events[-1]["type"] == "result", events[-1]
+          # streamed, not buffered to the end: the first event long before the last
+          assert times[0] < 0.5 * times[-1], times[:3]
+          PY
+      - name: Container logs
+        if: always()
+        run: docker compose -f docker-compose.yml -f docker-compose.prod.yml logs --no-color --tail 200
+      - name: Stop
+        if: always()
+        run: docker compose -f docker-compose.yml -f docker-compose.prod.yml down -v
+
+  e2e:
+    name: Browser e2e (manual)
+    if: github.event_name == 'workflow_dispatch' && inputs.e2e
+    needs: [backend, frontend]
+    runs-on: ubuntu-24.04  # pinned with the backend job (apt)
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      # Most of these are already on the runner image. apt is retried and allowed to fail (on
+      # 2026-11-11 the runner could not resolve the Ubuntu mirrors, twice); the import check after
+      # pip install is what decides whether OpenCascade can run.
+      - name: System libraries for OpenCascade/VTK
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update || echo "::warning::apt-get update failed"
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends libgl1 libegl1 libglu1-mesa libglib2.0-0 \
+            libx11-6 libxext6 libxrender1 libxcursor1 libxft2 libxinerama1 libxfixes3 libxi6 libsm6 \
+            libice6 libfontconfig1 libfreetype6 \
+            || echo "::warning::apt-get install failed; the OpenCascade import check decides"
+      - name: Backend environment (run.sh expects backend/.venv)
+        working-directory: backend
+        run: python -m venv .venv && .venv/bin/pip install -r requirements.txt
+      - name: OpenCascade imports
+        working-directory: backend
+        run: .venv/bin/python -c "import OCP, cadquery; from forge import engine; print('OpenCascade OK')"
+      - name: Frontend and browsers
+        working-directory: frontend
+        run: npm ci && npx playwright install --with-deps chromium
+      - name: Playwright
+        working-directory: frontend
+        env:
+          FORGE_DB: ${{ runner.temp }}/forge-e2e.db
+        run: npm run test:e2e
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-results
+          path: frontend/test-results
+          retention-days: 7

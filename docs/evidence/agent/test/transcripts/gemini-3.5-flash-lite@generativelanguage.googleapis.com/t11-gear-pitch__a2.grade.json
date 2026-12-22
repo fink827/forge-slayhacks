@@ -1,0 +1,123 @@
+{
+ "brief_id": "t11-gear-pitch",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "spur_gear",
+  "material": "nylon",
+  "params": {
+   "module": {
+    "equals": 2
+   },
+   "face_width": {
+    "equals": 12
+   },
+   "bore_type": {
+    "equals": "hex"
+   },
+   "bore_diameter": {
+    "equals": 10
+   }
+  },
+  "derived": {
+   "Pitch diameter": {
+    "min": 79.9,
+    "max": 80.1
+   }
+  }
+ },
+ "numbers": {
+  "stated": 0,
+  "found_in_tool_results": 0,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": []
+ },
+ "view_url": "http://localhost:3000/s/xs1jiWTRntP8DhAYyZhM5g",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "spur_gear",
+  "name": "Nylon Spur Gear m2 z40 hex10",
+  "material": "nylon",
+  "units": "mm",
+  "params": {
+   "module": 2.0,
+   "teeth": 40,
+   "pressure_angle": 20.0,
+   "backlash": 0.1,
+   "helix_angle": 0.0,
+   "helix_hand": "right",
+   "face_width": 12.0,
+   "bore_type": "hex",
+   "bore_diameter": 10.0,
+   "flat_depth": 0.5,
+   "hub_diameter": 0.0,
+   "hub_length": 5.0,
+   "lightening_holes": 0,
+   "lightening_hole_diameter": 6.0,
+   "chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 7,
+  "total": 7,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "spur_gear",
+    "measured": "spur_gear",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "nylon (Nylon PA12)",
+    "measured": "nylon (Nylon PA12)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "params.module",
+    "wanted": "= 2 mm",
+    "measured": "2.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 2.0
+   },
+   {
+    "requirement": "params.face_width",
+    "wanted": "= 12 mm",
+    "measured": "12.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 12.0
+   },
+   {
+    "requirement": "params.bore_type",
+    "wanted": "= hex",
+    "measured": "hex",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "hex"
+   },
+   {
+    "requirement": "params.bore_diameter",
+    "wanted": "= 10 mm",
+    "measured": "10.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 10.0
+   },
+   {
+    "requirement": "derived.Pitch diameter",
+    "wanted": "79.9 ≤ x ≤ 80.1",
+    "measured": "80.000 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 80.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

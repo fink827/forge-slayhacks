@@ -1,0 +1,440 @@
+{
+ "set": "dev",
+ "format": "forge-agent-bench/1",
+ "graded_by": "FORGE's check_requirements tool (deterministic engineering code) on the design saved by the run's last successful save_design; the model's own text is not used for the outcome",
+ "pass_rate_is": "passed ÷ graded runs; failed, no_design and error all count as not passed",
+ "task_prompt": "You are the design engineer. The user's message is a design brief. Design the part with FORGE's tools: pick the part type, build it, and check it against everything the brief asks for (size, mass, material, strength, the checks) with the tools, changing the design until it meets the brief. Then call save_design exactly once, for the final design. Finish with a short answer that gives the link save_design returned and the numbers that show the design meets the brief, quoting only numbers the tools returned.",
+ "context_policy": "Tool results are grouped: build_part and fix_warnings (results that carry a design), check_strength, and check_requirements. In each group the latest result and the latest result without isError are sent to the model in full. Every earlier result of a group that is longer than 400 characters is sent shortened: its JSON keeps only the keys ok, error, reasons, saved, checks_summary, safety_factor, verdict, max_deflection_mm, load, passed, met, total, changed, and from `measured` only size_mm, volume_cm3, mass_g, plus a `_shortened` note saying it was superseded and how long the full result was (a result that is not JSON is cut to its first 200 characters with the same note). Results of other tools, and every message that is not a tool result, are always sent in full. Tool-call arguments that are not a JSON object are sent back in the assistant message as {} (the raw text is kept in steps[].response). The transcript keeps every message in full in `messages`; steps[].request.shortened lists the indices shortened in each request.",
+ "number_rule": "A stated number is a number in the model's final answer followed by a unit (mm, cm, m, µm, g, kg, N, kN, MPa, GPa, mm², cm², mm³, cm³, %, °), or a number following the words 'safety factor' (optionally with 'of', 'is', '=', ':', '≈', '~' or 'about' between), or each number of a list such as '80 × 40 × 60 mm'. Text inside <think>…</think> is ignored. Signs are ignored and thousands separators removed. A stated number with d decimal places (as written: '12.30' has 2, '12' has 0) is found when some number v in the run's tool results satisfies |v − s| ≤ 0.5·10^−d (+1e−9), that is, v rounds to s at the precision the model wrote. It is also found when the stated value converted to FORGE's units (mm, g, N, MPa, cm³; e.g. 0.0123 kg → 12.3 g, 1.2 cm → 12 mm) matches by the same rule, with d increased by the decimal shift of the conversion. The numbers in the tool results are every JSON number in every tool result FORGE returned in that run, and every number written inside their strings. A number not found there but present in the brief's own text counts as 'from the brief' (restating a requirement is not a measured claim); the rest are 'not found'.",
+ "models": [
+  {
+   "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+   "model": "gemini-3.5-flash-lite",
+   "endpoint_host": "generativelanguage.googleapis.com",
+   "temperature": 0.0,
+   "caps": {
+    "max_tokens": 300000,
+    "max_tool_calls": 40,
+    "max_turns": 30,
+    "max_wall_s": 1200.0
+   },
+   "forge_commits": [
+    "[revision omitted]"
+   ],
+   "dates": [
+    "2026-12-05"
+   ],
+   "runs_complete": 10,
+   "graded": 10,
+   "passed": 9,
+   "failed": 1,
+   "no_design": 0,
+   "error": 0,
+   "not_graded": 0,
+   "pass_rate": 0.9,
+   "median": {
+    "turns": 7.5,
+    "tool_calls": 6.5,
+    "total_tokens": 57497.0,
+    "active_s": 31.109
+   },
+   "runs_without_token_counts": 0,
+   "stop_reasons": {
+    "answered": 10
+   },
+   "numbers": {
+    "answers": 10,
+    "stated": 65,
+    "correct": 65,
+    "found_in_tool_results": 65,
+    "from_brief": 0,
+    "not_found": 0,
+    "answers_with_numbers_not_found": []
+   },
+   "incomplete": [],
+   "runs": [
+    {
+     "brief_id": "d01-bracket-light",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d01-bracket-light__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 17,
+     "tool_calls": 16,
+     "harness_corrections": 0,
+     "total_tokens": 167986,
+     "tokens_unreported_calls": 0,
+     "active_s": 183.449,
+     "view_url": "http://127.0.0.1:8200/s/YZrndsDfmnJ0ZqpTzN3G3w",
+     "numbers": {
+      "stated": 0,
+      "found_in_tool_results": 0,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d02-wheel-clean",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d02-wheel-clean__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 7,
+     "tool_calls": 6,
+     "harness_corrections": 0,
+     "total_tokens": 57136,
+     "tokens_unreported_calls": 0,
+     "active_s": 21.508,
+     "view_url": "http://127.0.0.1:8200/s/Os9GwVcB057tbZPblKcc5A",
+     "numbers": {
+      "stated": 8,
+      "found_in_tool_results": 8,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d03-enclosure",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d03-enclosure__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 6,
+     "tool_calls": 5,
+     "harness_corrections": 0,
+     "total_tokens": 46062,
+     "tokens_unreported_calls": 0,
+     "active_s": 19.876,
+     "view_url": "http://127.0.0.1:8200/s/mjQy-WDxUTtsmxDc8Uyztg",
+     "numbers": {
+      "stated": 13,
+      "found_in_tool_results": 13,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d04-gear-pair",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d04-gear-pair__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 8,
+     "tool_calls": 7,
+     "harness_corrections": 0,
+     "total_tokens": 65470,
+     "tokens_unreported_calls": 0,
+     "active_s": 39.314,
+     "view_url": "http://127.0.0.1:8200/s/1SBEsfDHb_ErHwFKPAy2dg",
+     "numbers": {
+      "stated": 1,
+      "found_in_tool_results": 1,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d05-u-channel",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d05-u-channel__a1.json",
+     "outcome": "failed",
+     "stop_reason": "answered",
+     "turns": 15,
+     "tool_calls": 14,
+     "harness_corrections": 0,
+     "total_tokens": 128237,
+     "tokens_unreported_calls": 0,
+     "active_s": 49.726,
+     "view_url": "http://127.0.0.1:8200/s/YY1jGJ9g_xAgqja2Q9s2Hw",
+     "unmet": [
+      "part_type: wanted sheet_metal_bracket, measured custom",
+      "params.form: wanted = u_channel, measured the part is a custom, not a sheet_metal_bracket",
+      "params.thickness: wanted = 1.5 mm, measured the part is a custom, not a sheet_metal_bracket",
+      "params.width: wanted = 60 mm, measured the part is a custom, not a sheet_metal_bracket",
+      "params.flange_a: wanted = 25 mm, measured the part is a custom, not a sheet_metal_bracket",
+      "params.flange_b: wanted = 40 mm, measured the part is a custom, not a sheet_metal_bracket",
+      "params.flange_c: wanted = 25 mm, measured the part is a custom, not a sheet_metal_bracket",
+      "params.bend_radius: wanted ≥ 1.5 mm, measured the part is a custom, not a sheet_metal_bracket"
+     ],
+     "numbers": {
+      "stated": 10,
+      "found_in_tool_results": 10,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d06-plate",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d06-plate__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 7,
+     "tool_calls": 6,
+     "harness_corrections": 0,
+     "total_tokens": 55366,
+     "tokens_unreported_calls": 0,
+     "active_s": 21.627,
+     "view_url": "http://127.0.0.1:8200/s/0_fvlhPg_kumCTbxhj6dFA",
+     "numbers": {
+      "stated": 6,
+      "found_in_tool_results": 6,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d07-standoff",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d07-standoff__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 8,
+     "tool_calls": 7,
+     "harness_corrections": 0,
+     "total_tokens": 57858,
+     "tokens_unreported_calls": 0,
+     "active_s": 35.449,
+     "view_url": "http://127.0.0.1:8200/s/-vNHm02zfYcoMKABps-geA",
+     "numbers": {
+      "stated": 8,
+      "found_in_tool_results": 8,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d08-pillow-block",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d08-pillow-block__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 7,
+     "tool_calls": 6,
+     "harness_corrections": 0,
+     "total_tokens": 54180,
+     "tokens_unreported_calls": 0,
+     "active_s": 24.773,
+     "view_url": "http://127.0.0.1:8200/s/__cEbJnGS4OPrIFe-mocbQ",
+     "numbers": {
+      "stated": 4,
+      "found_in_tool_results": 4,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d09-gusset-bracket",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d09-gusset-bracket__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 7,
+     "tool_calls": 6,
+     "harness_corrections": 0,
+     "total_tokens": 55602,
+     "tokens_unreported_calls": 0,
+     "active_s": 168.863,
+     "view_url": "http://127.0.0.1:8200/s/Xv8J5tj3ZmKUEQhiOxhuug",
+     "numbers": {
+      "stated": 9,
+      "found_in_tool_results": 9,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d10-spacer",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-3.5-flash-lite@generativelanguage.googleapis.com/d10-spacer__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 9,
+     "tool_calls": 8,
+     "harness_corrections": 0,
+     "total_tokens": 70948,
+     "tokens_unreported_calls": 0,
+     "active_s": 26.77,
+     "view_url": "http://127.0.0.1:8200/s/_ibae459oDEhAn3PbXbEnQ",
+     "numbers": {
+      "stated": 6,
+      "found_in_tool_results": 6,
+      "from_brief": 0,
+      "not_found": []
+     }
+    }
+   ]
+  },
+  {
+   "label": "gemini-4-hydrogen@generativelanguage.googleapis.com",
+   "model": "gemini-4-hydrogen",
+   "endpoint_host": "generativelanguage.googleapis.com",
+   "temperature": 0.0,
+   "caps": {
+    "max_tokens": 300000,
+    "max_tool_calls": 40,
+    "max_turns": 30,
+    "max_wall_s": 1200.0
+   },
+   "forge_commits": [
+    "[revision omitted] (with uncommitted changes)"
+   ],
+   "dates": [
+    "2026-12-05"
+   ],
+   "runs_complete": 1,
+   "graded": 1,
+   "passed": 1,
+   "failed": 0,
+   "no_design": 0,
+   "error": 0,
+   "not_graded": 0,
+   "pass_rate": 1.0,
+   "median": {
+    "turns": 12.0,
+    "tool_calls": 11.0,
+    "total_tokens": 120589.0,
+    "active_s": 138.36
+   },
+   "runs_without_token_counts": 0,
+   "stop_reasons": {
+    "answered": 1
+   },
+   "numbers": {
+    "answers": 1,
+    "stated": 29,
+    "correct": 29,
+    "found_in_tool_results": 29,
+    "from_brief": 0,
+    "not_found": 0,
+    "answers_with_numbers_not_found": []
+   },
+   "incomplete": [
+    {
+     "brief_id": "d02-wheel-clean",
+     "attempt": 1,
+     "status": "interrupted",
+     "transcript": "transcripts/gemini-4-hydrogen@generativelanguage.googleapis.com/d02-wheel-clean__a1.json"
+    }
+   ],
+   "runs": [
+    {
+     "brief_id": "d01-bracket-light",
+     "attempt": 1,
+     "transcript": "transcripts/gemini-4-hydrogen@generativelanguage.googleapis.com/d01-bracket-light__a1.json",
+     "outcome": "passed",
+     "stop_reason": "answered",
+     "turns": 12,
+     "tool_calls": 11,
+     "harness_corrections": 0,
+     "total_tokens": 120589,
+     "tokens_unreported_calls": 0,
+     "active_s": 138.36,
+     "view_url": "http://127.0.0.1:8200/s/QZsglwTZuBDjKTXjnMSjgw",
+     "numbers": {
+      "stated": 29,
+      "found_in_tool_results": 29,
+      "from_brief": 0,
+      "not_found": []
+     }
+    }
+   ]
+  },
+  {
+   "label": "qwen2.5-7b-instruct-q4km@local",
+   "model": "qwen2.5-7b-instruct",
+   "endpoint_host": "127.0.0.1",
+   "temperature": 0.0,
+   "caps": {
+    "max_tokens": 300000,
+    "max_tool_calls": 40,
+    "max_turns": 30,
+    "max_wall_s": 1200.0
+   },
+   "forge_commits": [
+    "[revision omitted]"
+   ],
+   "dates": [
+    "2026-12-05"
+   ],
+   "runs_complete": 2,
+   "graded": 2,
+   "passed": 0,
+   "failed": 0,
+   "no_design": 2,
+   "error": 0,
+   "not_graded": 0,
+   "pass_rate": 0.0,
+   "median": {
+    "turns": 25.5,
+    "tool_calls": 25.0,
+    "total_tokens": 263174.0,
+    "active_s": 1226.921
+   },
+   "runs_without_token_counts": 0,
+   "stop_reasons": {
+    "max_tokens": 1,
+    "max_wall_s": 1
+   },
+   "numbers": {
+    "answers": 2,
+    "stated": 0,
+    "correct": 0,
+    "found_in_tool_results": 0,
+    "from_brief": 0,
+    "not_found": 0,
+    "answers_with_numbers_not_found": []
+   },
+   "incomplete": [
+    {
+     "brief_id": "d03-enclosure",
+     "attempt": 1,
+     "status": "interrupted",
+     "transcript": "transcripts/qwen2.5-7b-instruct-q4km@local/d03-enclosure__a1.json"
+    }
+   ],
+   "runs": [
+    {
+     "brief_id": "d01-bracket-light",
+     "attempt": 1,
+     "transcript": "transcripts/qwen2.5-7b-instruct-q4km@local/d01-bracket-light__a1.json",
+     "outcome": "no_design",
+     "stop_reason": "max_wall_s",
+     "turns": 22,
+     "tool_calls": 21,
+     "harness_corrections": 0,
+     "total_tokens": 226085,
+     "tokens_unreported_calls": 0,
+     "active_s": 1346.432,
+     "view_url": null,
+     "numbers": {
+      "stated": 0,
+      "found_in_tool_results": 0,
+      "from_brief": 0,
+      "not_found": []
+     }
+    },
+    {
+     "brief_id": "d02-wheel-clean",
+     "attempt": 1,
+     "transcript": "transcripts/qwen2.5-7b-instruct-q4km@local/d02-wheel-clean__a1.json",
+     "outcome": "no_design",
+     "stop_reason": "max_tokens",
+     "turns": 29,
+     "tool_calls": 29,
+     "harness_corrections": 0,
+     "total_tokens": 300263,
+     "tokens_unreported_calls": 0,
+     "active_s": 1107.41,
+     "view_url": null,
+     "numbers": {
+      "stated": 0,
+      "found_in_tool_results": 0,
+      "from_brief": 0,
+      "not_found": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "brief_id": "t15-pulley",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "timing_pulley",
+  "params": {
+   "profile": {
+    "equals": "gt2"
+   },
+   "belt_width": {
+    "equals": 9
+   },
+   "bore_type": {
+    "equals": "round"
+   },
+   "bore_diameter": {
+    "equals": 8
+   }
+  },
+  "derived": {
+   "Belt travel per rev": {
+    "min": 79.9,
+    "max": 80.1
+   }
+  }
+ },
+ "numbers": {
+  "stated": 9,
+  "found_in_tool_results": 9,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "2 mm",
+    "value": 2.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Belt Profile & Travel:** GT2 profile (2 mm pitch), **40",
+    "found": "tool_result"
+   },
+   {
+    "text": "25.465 mm",
+    "value": 25.465,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "**40 teeth**, giving a pitch diameter of **25.465 mm** and moving",
+    "found": "tool_result"
+   },
+   {
+    "text": "80 mm",
+    "value": 80.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "diameter of **25.465 mm** and moving the belt **80 mm per",
+    "found": "tool_result"
+   },
+   {
+    "text": "9 mm",
+    "value": 9.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "mm}$). * **Belt Width:** Designed for a **9 mm wide belt**",
+    "found": "tool_result"
+   },
+   {
+    "text": "1 mm",
+    "value": 1.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "a **9 mm wide belt** (with retaining flanges and 1 mm width",
+    "found": "tool_result"
+   },
+   {
+    "text": "8 mm",
+    "value": 8.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "and 1 mm width clearance). * **Bore & Hub:** **8 mm round bore**",
+    "found": "tool_result"
+   },
+   {
+    "text": "16 mm",
+    "value": 16.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Bore & Hub:** **8 mm round bore** with a **16 mm hub** length",
+    "found": "tool_result"
+   },
+   {
+    "text": "7 mm",
+    "value": 7.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**8 mm round bore** with a **16 mm hub** length 7 mm, including 2",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.27 g",
+    "value": 8.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "for M3 tap / set screws). * **Mass & Size:** **8.27 g** (in PETG),",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/Amhu5uGimdTnlhB_yCIpFw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "timing_pulley",
+  "name": "GT2 40-tooth Timing Pulley (9 mm belt, 8 mm bore)",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "profile": "gt2",
+   "teeth": 40,
+   "belt_width": 9.0,
+   "width_clearance": 1.0,
+   "flanges": true,
+   "flange_height": 1.9,
+   "flange_thickness": 1.2,
+   "hub_diameter": 16.0,
+   "hub_length": 7.0,
+   "set_screws": 2,
+   "set_screw_diameter": 2.5,
+   "bore_type": "round",
+   "bore_diameter": 8.0,
+   "flat_depth": 0.5,
+   "bore_clearance": 0.15
+  },
+  "features": []
+ },
+ "check": {
+  "met": 6,
+  "total": 6,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "timing_pulley",
+    "measured": "timing_pulley",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "params.profile",
+    "wanted": "= gt2",
+    "measured": "gt2",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "gt2"
+   },
+   {
+    "requirement": "params.belt_width",
+    "wanted": "= 9 mm",
+    "measured": "9.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 9.0
+   },
+   {
+    "requirement": "params.bore_type",
+    "wanted": "= round",
+    "measured": "round",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": "round"
+   },
+   {
+    "requirement": "params.bore_diameter",
+    "wanted": "= 8 mm",
+    "measured": "8.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 8.0
+   },
+   {
+    "requirement": "derived.Belt travel per rev",
+    "wanted": "79.9 ≤ x ≤ 80.1",
+    "measured": "80 mm",
+    "passed": true,
+    "how": "computed by the part type from the parameters (closed-form), compared as displayed: rounded to the digits shown",
+    "value": 80.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

@@ -1,0 +1,20 @@
+{
+ "n": 1,
+ "answer": "cannot FORGE's parts include no hinges",
+ "kind": "decline",
+ "reason": "FORGE's parts include no hinges",
+ "error": "",
+ "built": false,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "sound": false,
+ "stop": true,
+ "grade": {
+  "pass": true,
+  "declined": true,
+  "why": [],
+  "reason": "FORGE's parts include no hinges"
+ },
+ "seconds": 0.3
+}

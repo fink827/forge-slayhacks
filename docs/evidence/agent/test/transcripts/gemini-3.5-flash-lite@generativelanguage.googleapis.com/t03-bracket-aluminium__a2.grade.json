@@ -1,0 +1,239 @@
+{
+ "brief_id": "t03-bracket-aluminium",
+ "attempt": 2,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "al6061",
+  "max_mass_g": 25,
+  "load": {
+   "load_kg": 60,
+   "min_safety_factor": 2
+  }
+ },
+ "numbers": {
+  "stated": 19,
+  "found_in_tool_results": 19,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "60 kg",
+    "value": 60.0,
+    "decimals": 0,
+    "unit": "kg",
+    "context": "3D & Download Files:** [Aluminium 6061 L-Bracket 60kg](http://localh",
+    "found": "tool_result"
+   },
+   {
+    "text": "2.7 g",
+    "value": 2.7,
+    "decimals": 1,
+    "unit": "g",
+    "context": "Check * **Material:** Aluminium 6061-T6 (density 2.7 g/cm³, yield",
+    "found": "tool_result"
+   },
+   {
+    "text": "276 MPa",
+    "value": 276.0,
+    "decimals": 0,
+    "unit": "MPa",
+    "context": "6061-T6 (density 2.7 g/cm³, yield strength 276 MPa) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "g/cm³, yield strength 276 MPa) * **Dimensions:** 30 mm × 30 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "strength 276 MPa) * **Dimensions:** 30 mm × 30 mm base/upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 mm",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "**Dimensions:** 30 mm × 30 mm base/upright legs, 25 mm width, 3.5 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.5 mm",
+    "value": 3.5,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "30 mm × 30 mm base/upright legs, 25 mm width, 3.5 mm thickness",
+    "found": "tool_result"
+   },
+   {
+    "text": "3 mm",
+    "value": 3.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "clearance holes on each leg for M5 fasteners, a 3 mm inner bend",
+    "found": "tool_result"
+   },
+   {
+    "text": "2 mm",
+    "value": 2.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "for M5 fasteners, a 3 mm inner bend radius, and 2 mm outer edge",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.00 mm",
+    "value": 30.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "outer edge fillets). * **Bounding Box (size):** 30.00 mm × 30.00 mm ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "30.00 mm",
+    "value": 30.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "fillets). * **Bounding Box (size):** 30.00 mm × 30.00 mm × 25.00 mm *",
+    "found": "tool_result"
+   },
+   {
+    "text": "25.00 mm",
+    "value": 25.0,
+    "decimals": 2,
+    "unit": "mm",
+    "context": "**Bounding Box (size):** 30.00 mm × 30.00 mm × 25.00 mm * **Mass:**",
+    "found": "tool_result"
+   },
+   {
+    "text": "12.61 g",
+    "value": 12.61,
+    "decimals": 2,
+    "unit": "g",
+    "context": "30.00 mm × 30.00 mm × 25.00 mm * **Mass:** **12.61 g** (well below",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 g",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "g",
+    "context": "mm * **Mass:** **12.61 g** (well below your 25 g limit). *",
+    "found": "tool_result"
+   },
+   {
+    "text": "588.4 N",
+    "value": 588.4,
+    "decimals": 1,
+    "unit": "N",
+    "context": "Fine Mesh):** **Safety factor 2.02** under a 588.4 N load (~60.00",
+    "found": "tool_result"
+   },
+   {
+    "text": "60.00 kg",
+    "value": 60.0,
+    "decimals": 2,
+    "unit": "kg",
+    "context": "**Safety factor 2.02** under a 588.4 N load (~60.00 kg acting",
+    "found": "tool_result"
+   },
+   {
+    "text": "136.94 MPa",
+    "value": 136.94,
+    "decimals": 2,
+    "unit": "MPa",
+    "context": "The peak von Mises stress at 99th percentile is 136.94 MPa (max",
+    "found": "tool_result"
+   },
+   {
+    "text": "0.526 mm",
+    "value": 0.526,
+    "decimals": 3,
+    "unit": "mm",
+    "context": "at 99th percentile is 136.94 MPa (max deflection 0.526 mm), safely",
+    "found": "tool_result"
+   },
+   {
+    "text": "safety factor 2.02",
+    "value": 2.02,
+    "decimals": 2,
+    "unit": "",
+    "context": "25 g limit). * **Strength (FEA Fine Mesh):** **Safety factor 2.02** under a",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://localhost:3000/s/PcDi7Hka3Y5yF7cBnvTOhg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "Aluminium 6061 L-Bracket 60kg",
+  "material": "al6061",
+  "units": "mm",
+  "params": {
+   "base_length": 30.0,
+   "upright_height": 30.0,
+   "width": 25.0,
+   "thickness": 3.5,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 5.3,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": false,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 4,
+  "total": 4,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "al6061 (Aluminium 6061-T6)",
+    "measured": "al6061 (Aluminium 6061-T6)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 25 g",
+    "measured": "12.61 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 12.61211047735001,
+    "limit": 25
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 2 under 588.4 N (≈ 60.00 kg)",
+    "measured": "2.02",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (32,485 10-node quadratic tetrahedrons, 1.22 mm): yield strength of Aluminium 6061-T6 (276 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 2 upright holes; the load pushes down on the shelf.",
+    "value": 2.0155522742878356,
+    "limit": 2
+   }
+  ]
+ },
+ "outcome": "passed"
+}

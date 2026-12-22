@@ -1,0 +1,19 @@
+{
+ "n": 1,
+ "answer": "name Two plates on standoffs\nlower: plate petg length=140 width=60 thickness=4 corner_holes=no\nupper: plate petg length=lower.length width=lower.width thickness=lower.thickness corner_holes=no\nstandoff_*6: cylinder petg diameter=12 height=28\nlower.top > standoff_*.bottom at=(lower.length/2-9),lower.width/2-9;0,lower.width/2-9;-(lower.length/2-9),lower.width/2-9;(lower.length/2-9),-(lower.width/2-9);0,-(lower.width/2-9);-(lower.length/2-9),-(lower.width/2-9)\nlower.top > upper.bottom +standoff_1.height\nbolt standoff_*.bottom M3 thru lower into standoff_*\nbolt standoff_*.top M3 thru upper into standoff_*",
+ "kind": "spec",
+ "reason": "",
+ "error": "",
+ "built": true,
+ "problems": [],
+ "advice": [],
+ "feedback": null,
+ "sound": true,
+ "stop": true,
+ "grade": {
+  "pass": true,
+  "declined": false,
+  "why": []
+ },
+ "seconds": 12.7
+}

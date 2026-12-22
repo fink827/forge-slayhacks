@@ -1,0 +1,186 @@
+{
+ "brief_id": "t30-bracket-lightest",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com+after-[revision omitted]",
+ "requirements": {
+  "part_type": "bracket",
+  "material": "petg",
+  "max_mass_g": 8.5,
+  "params": {
+   "base_length": {
+    "equals": 40
+   },
+   "upright_height": {
+    "equals": 40
+   },
+   "width": {
+    "min": 25
+   }
+  },
+  "load": {
+   "load_kg": 6,
+   "min_safety_factor": 2
+  }
+ },
+ "numbers": {
+  "stated": 8,
+  "found_in_tool_results": 8,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "40 mm",
+    "value": 40.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "& Requirements Check * **Dimensions:** 40 mm × 40 mm legs,",
+    "found": "tool_result"
+   },
+   {
+    "text": "40 mm",
+    "value": 40.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "& Requirements Check * **Dimensions:** 40 mm × 40 mm legs, 25 mm",
+    "found": "tool_result"
+   },
+   {
+    "text": "25 mm",
+    "value": 25.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "Check * **Dimensions:** 40 mm × 40 mm legs, 25 mm width, with",
+    "found": "tool_result"
+   },
+   {
+    "text": "3.3 mm",
+    "value": 3.3,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "25 mm width, with an optimized thickness of **3.3 mm**. *",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.04 g",
+    "value": 8.04,
+    "decimals": 2,
+    "unit": "g",
+    "context": "optimized thickness of **3.3 mm**. * **Mass:** **8.04 g** (meeting",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.5 g",
+    "value": 8.5,
+    "decimals": 1,
+    "unit": "g",
+    "context": "mm**. * **Mass:** **8.04 g** (meeting the < 8.5 g",
+    "found": "tool_result"
+   },
+   {
+    "text": "58.8 N",
+    "value": 58.8,
+    "decimals": 1,
+    "unit": "N",
+    "context": "with fine-mesh finite-element analysis under a 58.8 N load (6.0 kg)",
+    "found": "tool_result"
+   },
+   {
+    "text": "6.0 kg",
+    "value": 6.0,
+    "decimals": 1,
+    "unit": "kg",
+    "context": "finite-element analysis under a 58.8 N load (6.0 kg) on the wall",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/r_nhstvovjTRwG61Y_YjSg",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "Light PETG L-Bracket",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 40.0,
+   "upright_height": 40.0,
+   "width": 25.0,
+   "thickness": 3.3,
+   "bend_radius": 1.0,
+   "base_holes": 1,
+   "upright_holes": 1,
+   "hole_diameter": 0.5,
+   "slotted_holes": false,
+   "slot_length": 6.0,
+   "gusset": false,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 0.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 7,
+  "total": 7,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "material",
+    "wanted": "petg (PETG)",
+    "measured": "petg (PETG)",
+    "passed": true,
+    "how": "the spec's material"
+   },
+   {
+    "requirement": "max_mass_g",
+    "wanted": "≤ 8.5 g",
+    "measured": "8.04 g",
+    "passed": true,
+    "how": "volume × density, exact solid (compared allowing 1 part in 10⁹ of floating-point noise)",
+    "value": 8.041410306460731,
+    "limit": 8.5
+   },
+   {
+    "requirement": "load.min_safety_factor",
+    "wanted": "≥ 2 under 58.8 N (≈ 6.00 kg)",
+    "measured": "2.02",
+    "passed": true,
+    "how": "linear-static FEA on the fine mesh (36,516 10-node quadratic tetrahedrons, 1.75 mm): tensile strength of PETG (50 MPa) ÷ the 99th-percentile von Mises stress. Bolted to a wall through its 1 upright holes; the load pushes down on the shelf.",
+    "value": 2.023523269420483,
+    "limit": 2
+   },
+   {
+    "requirement": "params.base_length",
+    "wanted": "= 40 mm",
+    "measured": "40.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 40.0
+   },
+   {
+    "requirement": "params.upright_height",
+    "wanted": "= 40 mm",
+    "measured": "40.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 40.0
+   },
+   {
+    "requirement": "params.width",
+    "wanted": "≥ 25 mm",
+    "measured": "25.0 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 25.0
+   }
+  ]
+ },
+ "outcome": "passed"
+}

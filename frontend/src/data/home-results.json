@@ -1,0 +1,22 @@
+{
+ "strength": {
+  "part": "Finger A",
+  "safety_factor": 4.698400522006397,
+  "asked": 2.0,
+  "load_factor": 2.0,
+  "material": "PETG",
+  "max_mpa": 10.641919471490286
+ },
+ "package": {
+  "files": 36,
+  "sheets": 9,
+  "bytes": 2331693
+ },
+ "print": {
+  "files": 6,
+  "pieces": 10,
+  "filament_g": 130,
+  "bed_mm": 180.0,
+  "supports": false
+ }
+}

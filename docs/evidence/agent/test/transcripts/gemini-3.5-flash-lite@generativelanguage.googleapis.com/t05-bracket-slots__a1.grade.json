@@ -1,0 +1,177 @@
+{
+ "brief_id": "t05-bracket-slots",
+ "attempt": 1,
+ "label": "gemini-3.5-flash-lite@generativelanguage.googleapis.com",
+ "requirements": {
+  "part_type": "bracket",
+  "params": {
+   "slotted_holes": {
+    "equals": true
+   },
+   "hole_diameter": {
+    "min": 6.4,
+    "max": 7.0
+   }
+  },
+  "no_warnings": true,
+  "no_failed_checks": true
+ },
+ "numbers": {
+  "stated": 10,
+  "found_in_tool_results": 10,
+  "from_brief": 0,
+  "not_found": [],
+  "numbers": [
+   {
+    "text": "6.6 mm",
+    "value": 6.6,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "with slotted mounting holes for M6 clearance (6.6 mm hole diameter",
+    "found": "tool_result"
+   },
+   {
+    "text": "8 mm",
+    "value": 8.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "for M6 clearance (6.6 mm hole diameter with 8 mm slot length)",
+    "found": "tool_result"
+   },
+   {
+    "text": "1.27 g",
+    "value": 1.27,
+    "decimals": 2,
+    "unit": "g",
+    "context": "Type:** L-Bracket * **Material:** PETG (density 1.27 g/cm³) *",
+    "found": "tool_result"
+   },
+   {
+    "text": "50 mm",
+    "value": 50.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "PETG (density 1.27 g/cm³) * **Dimensions:** 50 mm base length ×",
+    "found": "tool_result"
+   },
+   {
+    "text": "50 mm",
+    "value": 50.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "g/cm³) * **Dimensions:** 50 mm base length × 50 mm upright",
+    "found": "tool_result"
+   },
+   {
+    "text": "30 mm",
+    "value": 30.0,
+    "decimals": 0,
+    "unit": "mm",
+    "context": "50 mm base length × 50 mm upright height × 30 mm width × 4.0",
+    "found": "tool_result"
+   },
+   {
+    "text": "4.0 mm",
+    "value": 4.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "length × 50 mm upright height × 30 mm width × 4.0 mm thickness *",
+    "found": "tool_result"
+   },
+   {
+    "text": "8.0 mm",
+    "value": 8.0,
+    "decimals": 1,
+    "unit": "mm",
+    "context": "**Holes:** 2 slotted holes per leg (Ø6.6 mm with 8.0 mm slot",
+    "found": "tool_result"
+   },
+   {
+    "text": "13.45 g",
+    "value": 13.45,
+    "decimals": 2,
+    "unit": "g",
+    "context": "(Ø6.6 mm with 8.0 mm slot length) * **Mass:** 13.45 g (measured",
+    "found": "tool_result"
+   },
+   {
+    "text": "10.594 cm³",
+    "value": 10.594,
+    "decimals": 3,
+    "unit": "cm³",
+    "context": "13.45 g (measured exact from CAD volume 10.594 cm³) *",
+    "found": "tool_result"
+   }
+  ]
+ },
+ "view_url": "http://127.0.0.1:8200/s/ICWxgZk-Uj0LWjPwsBBqbw",
+ "saved_spec": {
+  "spec_version": 1,
+  "template": "bracket",
+  "name": "L-Bracket with M6 Slots",
+  "material": "petg",
+  "units": "mm",
+  "params": {
+   "base_length": 50.0,
+   "upright_height": 50.0,
+   "width": 30.0,
+   "thickness": 4.0,
+   "bend_radius": 3.0,
+   "base_holes": 2,
+   "upright_holes": 2,
+   "hole_diameter": 6.6,
+   "slotted_holes": true,
+   "slot_length": 8.0,
+   "gusset": false,
+   "gusset_thickness": 4.0,
+   "gusset_size": 20.0,
+   "edge_fillet": 2.0,
+   "edge_chamfer": 0.0
+  },
+  "features": []
+ },
+ "check": {
+  "met": 5,
+  "total": 5,
+  "results": [
+   {
+    "requirement": "part_type",
+    "wanted": "bracket",
+    "measured": "bracket",
+    "passed": true,
+    "how": "the spec's part type"
+   },
+   {
+    "requirement": "no_failed_checks",
+    "wanted": "no check fails",
+    "measured": "0 fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "no_warnings",
+    "wanted": "no check warns or fails",
+    "measured": "0 warn or fail",
+    "passed": true,
+    "how": "status of FORGE's 8 checks of this part"
+   },
+   {
+    "requirement": "params.slotted_holes",
+    "wanted": "= True",
+    "measured": "True",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": true
+   },
+   {
+    "requirement": "params.hole_diameter",
+    "wanted": "6.4 ≤ x ≤ 7 mm",
+    "measured": "6.6 mm",
+    "passed": true,
+    "how": "the spec's parameter, exact",
+    "value": 6.6
+   }
+  ]
+ },
+ "outcome": "passed"
+}

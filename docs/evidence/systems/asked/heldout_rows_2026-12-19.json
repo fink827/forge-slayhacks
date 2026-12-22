@@ -1,0 +1,3553 @@
+{
+ "held_base_150": {
+  "request": "A small two-wheel robot base, 150 mm long and 130 mm wide, with 80 mm wheels on two StepperOnline NEMA 17 motors, that carries 0.5 kg up a 10 degree slope.",
+  "rows": [
+   {
+    "quote": "two-wheel",
+    "start": 8,
+    "end": 17,
+    "asked": "2",
+    "thing": "Left wheel, Right wheel",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "150 mm long",
+    "start": 30,
+    "end": 41,
+    "asked": "150 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "it could be the whole machine or its main part"
+   },
+   {
+    "quote": "130 mm wide",
+    "start": 46,
+    "end": 57,
+    "asked": "130 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "it could be the whole machine or its main part"
+   },
+   {
+    "quote": "80 mm",
+    "start": 64,
+    "end": 69,
+    "asked": "80 mm",
+    "thing": "Left wheel, Right wheel: diameter",
+    "measured": "80 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two StepperOnline NEMA 17 motors",
+    "start": 80,
+    "end": 112,
+    "asked": "2 × StepperOnline 17HS19-2004S1 motor",
+    "thing": "Motors",
+    "measured": "2 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "0.5 kg",
+    "start": 127,
+    "end": 133,
+    "asked": "0.5 kg",
+    "thing": "Load the checks used",
+    "measured": "0.5 kg",
+    "status": "matches",
+    "basis": "what the checks used",
+    "why": ""
+   },
+   {
+    "quote": "10 degree",
+    "start": 139,
+    "end": 148,
+    "asked": "10°",
+    "thing": "Slope the checks used",
+    "measured": "10°",
+    "status": "matches",
+    "basis": "what the checks used",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "deck": [
+    "Deck",
+    {
+     "length": 150.0,
+     "width": 130.0,
+     "thickness": 6.0,
+     "corner_radius": 8.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "skid_front": [
+    "Front skid",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 3.3500000000000014,
+     "diameter": 16.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "skid_rear": [
+    "Rear skid",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 3.3500000000000014,
+     "diameter": 16.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "bracket_l": [
+    "Left motor bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 2.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor_l": [
+    "Left motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ],
+   "wheel_l": [
+    "Left wheel",
+    {
+     "diameter": 80.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ],
+   "bracket_r": [
+    "Right motor bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 2.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor_r": [
+    "Right motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ],
+   "wheel_r": [
+    "Right wheel",
+    {
+     "diameter": 80.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ]
+  }
+ },
+ "held_base_generic": {
+  "request": "A two-wheel robot base with a 180 × 130 mm deck and 90 mm wheels, using two generic NEMA 17 motors with 34 mm long bodies.",
+  "rows": [
+   {
+    "quote": "two-wheel",
+    "start": 2,
+    "end": 11,
+    "asked": "2",
+    "thing": "Left wheel, Right wheel",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "180 × 130 mm",
+    "start": 30,
+    "end": 42,
+    "asked": "180 × 130 mm",
+    "thing": "Deck: size",
+    "measured": "180 × 130 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "90 mm",
+    "start": 52,
+    "end": 57,
+    "asked": "90 mm",
+    "thing": "Left wheel, Right wheel: diameter",
+    "measured": "90 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two generic NEMA 17 motors",
+    "start": 72,
+    "end": 98,
+    "asked": "2 × NEMA 17 motor",
+    "thing": "Motors",
+    "measured": "2 × NEMA 17 stepper motor",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "34 mm long",
+    "start": 104,
+    "end": 114,
+    "asked": "34 mm",
+    "thing": "Left motor, Right motor: body length",
+    "measured": "34 mm",
+    "status": "matches",
+    "basis": "the part's own dimension",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "deck": [
+    "Deck",
+    {
+     "length": 180.0,
+     "width": 130.0,
+     "thickness": 6.0,
+     "corner_radius": 8.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "skid_front": [
+    "Front skid",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 8.350000000000001,
+     "diameter": 16.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "skid_rear": [
+    "Rear skid",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 8.350000000000001,
+     "diameter": 16.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "bracket_l": [
+    "Left motor bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 2.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor_l": [
+    "Left motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 34.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    }
+   ],
+   "wheel_l": [
+    "Left wheel",
+    {
+     "diameter": 90.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ],
+   "bracket_r": [
+    "Right motor bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 2.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor_r": [
+    "Right motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 34.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    }
+   ],
+   "wheel_r": [
+    "Right wheel",
+    {
+     "diameter": 90.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ]
+  }
+ },
+ "held_cannot_engine": {
+  "request": "A four-wheel go-kart with a petrol engine, a chain drive, a steering rack and leaf-spring suspension for a 70 kg driver.",
+  "rows": null,
+  "note": "no specification saved"
+ },
+ "held_gears_5": {
+  "request": "A 5 : 1 spur gear reduction with module 1 gears for a StepperOnline NEMA 17 motor, delivering 120 N·cm at the output shaft.",
+  "rows": [
+   {
+    "quote": "5 : 1",
+    "start": 2,
+    "end": 7,
+    "asked": "5 : 1",
+    "thing": "Gear ratio",
+    "measured": "5 : 1 (100 and 20 teeth)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "module 1",
+    "start": 33,
+    "end": 41,
+    "asked": "module 1",
+    "thing": "Gears: module",
+    "measured": "1",
+    "status": "matches",
+    "basis": "the part's own dimension",
+    "why": ""
+   },
+   {
+    "quote": "StepperOnline NEMA 17 motor",
+    "start": 54,
+    "end": 81,
+    "asked": "1 × StepperOnline 17HS19-2004S1 motor",
+    "thing": "Motors",
+    "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "120 N·cm",
+    "start": 94,
+    "end": 102,
+    "asked": "120 N·cm",
+    "thing": "Output torque the checks used",
+    "measured": "120 N·cm",
+    "status": "matches",
+    "basis": "what the checks used",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "back": [
+    "Back plate",
+    {
+     "base_shape": "box",
+     "length": 160.0,
+     "width": 130.0,
+     "height": 5.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "front": [
+    "Front plate",
+    {
+     "base_shape": "box",
+     "length": 160.0,
+     "width": 130.0,
+     "height": 5.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ],
+   "pinion": [
+    "Pinion",
+    {
+     "module": 1.0,
+     "teeth": 20,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 10.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 8.0,
+     "hub_length": 4.5,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    }
+   ],
+   "gear": [
+    "Output gear",
+    {
+     "module": 1.0,
+     "teeth": 100,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 8.0,
+     "hub_length": 4.8,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    }
+   ],
+   "bearing_back": [
+    "Back bearing",
+    {
+     "designation": "625",
+     "bore_diameter": 5.0,
+     "outer_diameter": 16.0,
+     "width": 5.0,
+     "shaft_abutment_min": 7.4,
+     "shaft_abutment_max": 8.3,
+     "housing_abutment_max": 13.6,
+     "recess_diameter": 13.22,
+     "static_load_rating_n": 380.0,
+     "dynamic_load_rating_n": 1140.0
+    }
+   ],
+   "bearing_front": [
+    "Front bearing",
+    {
+     "designation": "625",
+     "bore_diameter": 5.0,
+     "outer_diameter": 16.0,
+     "width": 5.0,
+     "shaft_abutment_min": 7.4,
+     "shaft_abutment_max": 8.3,
+     "housing_abutment_max": 13.6,
+     "recess_diameter": 13.22,
+     "static_load_rating_n": 380.0,
+     "dynamic_load_rating_n": 1140.0
+    }
+   ],
+   "shaft": [
+    "Output shaft",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 45.0,
+     "diameter": 5.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_1": [
+    "Spacer 1",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_2": [
+    "Spacer 2",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_3": [
+    "Spacer 3",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_4": [
+    "Spacer 4",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 20.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "held_gears_608": {
+  "request": "A 1.5 : 1 spur gear reduction for a StepperOnline NEMA 17 motor, with an 8 mm output shaft in two 608 ball bearings, delivering 30 N·cm.",
+  "rows": [
+   {
+    "quote": "1.5 : 1",
+    "start": 2,
+    "end": 9,
+    "asked": "1.5 : 1",
+    "thing": "Gear ratio",
+    "measured": "1.5 : 1 (30 and 20 teeth)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "StepperOnline NEMA 17 motor",
+    "start": 36,
+    "end": 63,
+    "asked": "1 × StepperOnline 17HS19-2004S1 motor",
+    "thing": "Motors",
+    "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "8 mm",
+    "start": 73,
+    "end": 77,
+    "asked": "8 mm",
+    "thing": "Output shaft: diameter",
+    "measured": "8 mm",
+    "status": "matches",
+    "basis": "the part's own dimension",
+    "why": ""
+   },
+   {
+    "quote": "two 608 ball bearings",
+    "start": 94,
+    "end": 115,
+    "asked": "2 × ball bearing 608",
+    "thing": "Bearings",
+    "measured": "2 × Ball bearing 608",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "30 N·cm",
+    "start": 128,
+    "end": 135,
+    "asked": "30 N·cm",
+    "thing": "Output torque the checks used",
+    "measured": "30 N·cm",
+    "status": "matches",
+    "basis": "what the checks used",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "back": [
+    "Back plate",
+    {
+     "base_shape": "box",
+     "length": 120.0,
+     "width": 84.0,
+     "height": 7.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "front": [
+    "Front plate",
+    {
+     "base_shape": "box",
+     "length": 120.0,
+     "width": 84.0,
+     "height": 7.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ],
+   "pinion": [
+    "Pinion",
+    {
+     "module": 1.5,
+     "teeth": 20,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 10.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 8.0,
+     "hub_length": 3.5,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    }
+   ],
+   "gear": [
+    "Output gear",
+    {
+     "module": 1.5,
+     "teeth": 30,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "round",
+     "bore_diameter": 8.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 11.0,
+     "hub_length": 3.8,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    }
+   ],
+   "bearing_back": [
+    "Back bearing",
+    {
+     "designation": "608",
+     "bore_diameter": 8.0,
+     "outer_diameter": 22.0,
+     "width": 7.0
+    }
+   ],
+   "bearing_front": [
+    "Front bearing",
+    {
+     "designation": "608",
+     "bore_diameter": 8.0,
+     "outer_diameter": 22.0,
+     "width": 7.0
+    }
+   ],
+   "shaft": [
+    "Output shaft",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 47.0,
+     "diameter": 8.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_1": [
+    "Spacer 1",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 18.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_2": [
+    "Spacer 2",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 18.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_3": [
+    "Spacer 3",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 18.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_4": [
+    "Spacer 4",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 18.0,
+     "diameter": 9.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "held_gripper_120": {
+  "request": "A two-finger gripper with fingers 120 mm long and 15 mm wide, driven by a StepperOnline NEMA 17 through two equal gears, to hold a 60 mm wide object of 50 g.",
+  "rows": [
+   {
+    "quote": "two-finger",
+    "start": 2,
+    "end": 12,
+    "asked": "2",
+    "thing": "Finger A, Finger B",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "120 mm long",
+    "start": 34,
+    "end": 45,
+    "asked": "120 mm",
+    "thing": "Finger A, Finger B: length",
+    "measured": "120 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "15 mm wide",
+    "start": 50,
+    "end": 60,
+    "asked": "15 mm",
+    "thing": "Finger A, Finger B: width",
+    "measured": "15 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "StepperOnline NEMA 17",
+    "start": 74,
+    "end": 95,
+    "asked": "1 × StepperOnline 17HS19-2004S1 motor",
+    "thing": "Motors",
+    "measured": "1 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "two",
+    "start": 104,
+    "end": 107,
+    "asked": "2",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what is counted can't be told"
+   },
+   {
+    "quote": "60 mm wide",
+    "start": 131,
+    "end": 141,
+    "asked": "60 mm",
+    "thing": "Width of the object to grip",
+    "measured": "60 mm",
+    "status": "matches",
+    "basis": "what the checks used",
+    "why": ""
+   },
+   {
+    "quote": "50 g",
+    "start": 152,
+    "end": 156,
+    "asked": "50 g",
+    "thing": "Mass of the object to grip",
+    "measured": "50 g",
+    "status": "matches",
+    "basis": "what the checks used",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "back": [
+    "Back plate",
+    {
+     "base_shape": "box",
+     "length": 140.0,
+     "width": 80.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "front": [
+    "Front plate",
+    {
+     "base_shape": "box",
+     "length": 140.0,
+     "width": 80.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ],
+   "gear_a": [
+    "Drive gear",
+    {
+     "module": 1.5,
+     "teeth": 24,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "d_shaft",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 12.0,
+     "hub_length": 6.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    }
+   ],
+   "gear_b": [
+    "Driven gear",
+    {
+     "module": 1.5,
+     "teeth": 24,
+     "pressure_angle": 20.0,
+     "backlash": 0.1,
+     "helix_angle": 0.0,
+     "helix_hand": "right",
+     "face_width": 8.0,
+     "bore_type": "round",
+     "bore_diameter": 6.0,
+     "flat_depth": 0.5,
+     "hub_diameter": 12.0,
+     "hub_length": 6.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 6.0,
+     "chamfer": 0.0
+    }
+   ],
+   "bearing_back": [
+    "Back bearing",
+    {
+     "designation": "626",
+     "bore_diameter": 6.0,
+     "outer_diameter": 19.0,
+     "width": 6.0
+    }
+   ],
+   "bearing_front": [
+    "Front bearing",
+    {
+     "designation": "626",
+     "bore_diameter": 6.0,
+     "outer_diameter": 19.0,
+     "width": 6.0
+    }
+   ],
+   "shaft": [
+    "Pivot shaft",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 45.0,
+     "diameter": 6.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "finger_a": [
+    "Finger A",
+    {
+     "base_shape": "box",
+     "length": 120.0,
+     "width": 15.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "finger_b": [
+    "Finger B",
+    {
+     "base_shape": "box",
+     "length": 120.0,
+     "width": 15.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_1": [
+    "Spacer 1",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_2": [
+    "Spacer 2",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_3": [
+    "Spacer 3",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_4": [
+    "Spacer 4",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 24.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "held_gripper_arm": {
+  "request": "A NEMA 17 motor mounted on a 90 × 90 mm plate that swings a single gripper-like arm, 110 mm long and 14 mm wide, fixed on the motor shaft.",
+  "rows": [
+   {
+    "quote": "NEMA 17 motor",
+    "start": 2,
+    "end": 15,
+    "asked": "1 × NEMA 17 motor",
+    "thing": "Motors",
+    "measured": "1 × NEMA 17 stepper motor",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "90 × 90 mm",
+    "start": 29,
+    "end": 39,
+    "asked": "90 × 90 mm",
+    "thing": "Base plate: size",
+    "measured": "90 × 90 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "110 mm long",
+    "start": 85,
+    "end": 96,
+    "asked": "110 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "14 mm wide",
+    "start": 101,
+    "end": 111,
+    "asked": "14 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   }
+  ],
+  "sizes": {
+   "base": [
+    "Base plate",
+    {
+     "length": 90.0,
+     "width": 90.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket": [
+    "Motor bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    }
+   ],
+   "arm": [
+    "Swing arm",
+    {
+     "base_shape": "box",
+     "length": 110.0,
+     "width": 14.0,
+     "height": 6.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "held_stand_50": {
+  "request": "A NEMA 17 motor with a 20 mm long shaft on an L-bracket on a 150 × 100 mm base plate 8 mm thick, with a 50 mm wheel that is 12 mm wide.",
+  "rows": [
+   {
+    "quote": "NEMA 17 motor",
+    "start": 2,
+    "end": 15,
+    "asked": "1 × NEMA 17 motor",
+    "thing": "Motors",
+    "measured": "1 × NEMA 17 stepper motor",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "20 mm long",
+    "start": 23,
+    "end": 33,
+    "asked": "20 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “shaft”"
+   },
+   {
+    "quote": "150 × 100 mm",
+    "start": 61,
+    "end": 73,
+    "asked": "150 × 100 mm",
+    "thing": "Base: size",
+    "measured": "150 × 100 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "8 mm thick",
+    "start": 85,
+    "end": 95,
+    "asked": "8 mm",
+    "thing": "Base: thickness",
+    "measured": "8 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "50 mm",
+    "start": 104,
+    "end": 109,
+    "asked": "50 mm",
+    "thing": "Wheel: diameter",
+    "measured": "50 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "12 mm wide",
+    "start": 124,
+    "end": 134,
+    "asked": "12 mm",
+    "thing": "Wheel: width",
+    "measured": "12 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "base": [
+    "Base",
+    {
+     "length": 150.0,
+     "width": 100.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket": [
+    "Motor bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 56.3,
+     "width": 46.3,
+     "thickness": 4.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 40.0,
+     "shaft_length": 20.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    }
+   ],
+   "wheel": [
+    "Wheel",
+    {
+     "diameter": 50.0,
+     "width": 12.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ]
+  }
+ },
+ "held_three_plates": {
+  "request": "A stack of three 120 × 90 mm plates on standoffs, 35 mm between one plate and the next, all screwed together.",
+  "rows": [
+   {
+    "quote": "three 120 × 90 mm plates",
+    "start": 11,
+    "end": 35,
+    "asked": "3",
+    "thing": "Bottom plate, Middle plate, Top plate",
+    "measured": "3",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "120 × 90 mm",
+    "start": 17,
+    "end": 28,
+    "asked": "120 × 90 mm",
+    "thing": "Bottom plate, Middle plate, Top plate: size",
+    "measured": "120 × 90 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "35 mm between",
+    "start": 50,
+    "end": 63,
+    "asked": "35 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what the gap is between can't be told"
+   },
+   {
+    "quote": "one plate",
+    "start": 64,
+    "end": 73,
+    "asked": "1",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "a limit or a range, not one value"
+   }
+  ],
+  "sizes": {
+   "plate_bottom": [
+    "Bottom plate",
+    {
+     "length": 120.0,
+     "width": 90.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "plate_middle": [
+    "Middle plate",
+    {
+     "length": 120.0,
+     "width": 90.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "plate_top": [
+    "Top plate",
+    {
+     "length": 120.0,
+     "width": 90.0,
+     "thickness": 4.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "spacer_b1": [
+    "Bottom Standoff 1",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_b2": [
+    "Bottom Standoff 2",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_b3": [
+    "Bottom Standoff 3",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_b4": [
+    "Bottom Standoff 4",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_t1": [
+    "Top Standoff 1",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_t2": [
+    "Top Standoff 2",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_t3": [
+    "Top Standoff 3",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "spacer_t4": [
+    "Top Standoff 4",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 35.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "held_turntable": {
+  "request": "A turntable: a round disc 120 mm in diameter and 6 mm thick on the upward-pointing shaft of a NEMA 17 motor that hangs under a 140 × 140 mm plate.",
+  "rows": [
+   {
+    "quote": "120 mm in diameter",
+    "start": 26,
+    "end": 44,
+    "asked": "120 mm",
+    "thing": "Turntable disc: diameter",
+    "measured": "120 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "6 mm thick",
+    "start": 49,
+    "end": 59,
+    "asked": "6 mm",
+    "thing": "Turntable disc: thickness",
+    "measured": "6 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "NEMA 17 motor",
+    "start": 94,
+    "end": 107,
+    "asked": "1 × NEMA 17 motor",
+    "thing": "Motors",
+    "measured": "1 × NEMA 17 stepper motor",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "140 × 140 mm",
+    "start": 127,
+    "end": 139,
+    "asked": "140 × 140 mm",
+    "thing": "Base plate: size",
+    "measured": "140 × 140 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "plate": [
+    "Base plate",
+    {
+     "length": 140.0,
+     "width": 140.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": true,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    }
+   ],
+   "disc": [
+    "Turntable disc",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 6.0,
+     "diameter": 120.0,
+     "inner_diameter": 5.0
+    }
+   ]
+  }
+ },
+ "held_two_motors": {
+  "request": "Two NEMA 17 motors side by side on one flat plate, 60 mm between their shafts, each shaft going through the plate and carrying a 40 mm wheel.",
+  "rows": [
+   {
+    "quote": "Two NEMA 17 motors side",
+    "start": 0,
+    "end": 23,
+    "asked": "2 × NEMA 17 motor",
+    "thing": "Motors",
+    "measured": "2 × NEMA 17 stepper motor",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "one flat plate",
+    "start": 35,
+    "end": 49,
+    "asked": "1",
+    "thing": "Mounting plate",
+    "measured": "1",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "60 mm between",
+    "start": 51,
+    "end": 64,
+    "asked": "60 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “shaft”"
+   },
+   {
+    "quote": "40 mm",
+    "start": 129,
+    "end": 134,
+    "asked": "40 mm",
+    "thing": "Left wheel, Right wheel: diameter",
+    "measured": "40 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "plate": [
+    "Mounting plate",
+    {
+     "length": 140.0,
+     "width": 90.0,
+     "thickness": 6.0,
+     "corner_radius": 5.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor_l": [
+    "Left motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 300.0,
+     "holding_torque_ncm": 40.0
+    }
+   ],
+   "motor_r": [
+    "Right motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 40.0,
+     "shaft_length": 24.0,
+     "mass_g": 300.0,
+     "holding_torque_ncm": 40.0
+    }
+   ],
+   "wheel_l": [
+    "Left wheel",
+    {
+     "diameter": 40.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ],
+   "wheel_r": [
+    "Right wheel",
+    {
+     "diameter": 40.0,
+     "width": 15.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 5.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ]
+  }
+ },
+ "held_wheel_bearing": {
+  "request": "A single free-running 70 mm wheel on an 8 mm axle that turns in a 608 ball bearing seated in the upright of an L-bracket, with the bracket screwed to a base plate.",
+  "rows": [
+   {
+    "quote": "70 mm",
+    "start": 22,
+    "end": 27,
+    "asked": "70 mm",
+    "thing": "Free Wheel: diameter",
+    "measured": "70 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "8 mm",
+    "start": 40,
+    "end": 44,
+    "asked": "8 mm",
+    "thing": "Axle Shaft: diameter",
+    "measured": "8 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "608 ball bearing",
+    "start": 66,
+    "end": 82,
+    "asked": "1 × ball bearing 608",
+    "thing": "Bearings",
+    "measured": "1 × Ball bearing 608",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "base": [
+    "Base Plate",
+    {
+     "length": 90.0,
+     "width": 70.0,
+     "thickness": 6.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket": [
+    "Bracket",
+    {
+     "base_length": 50.0,
+     "upright_height": 64.0,
+     "width": 30.0,
+     "thickness": 8.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bearing": [
+    "Bearing",
+    {
+     "designation": "608",
+     "bore_diameter": 8.0,
+     "outer_diameter": 22.0,
+     "width": 7.0
+    }
+   ],
+   "axle": [
+    "Axle Shaft",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 41.0,
+     "diameter": 8.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "wheel": [
+    "Free Wheel",
+    {
+     "diameter": 70.0,
+     "width": 24.0,
+     "rim_thickness": 5.0,
+     "web_thickness": 4.0,
+     "web_position": "center",
+     "hub_diameter": 14.0,
+     "hub_extension": 0.0,
+     "bore_type": "round",
+     "bore_diameter": 8.0,
+     "flat_depth": 0.5,
+     "bore_clearance": 0.1,
+     "bore_lead_in": 0.0,
+     "tire_groove": false,
+     "tire_groove_width": 9.0,
+     "tire_groove_depth": 2.0,
+     "traction_grooves": 0,
+     "traction_groove_width": 1.5,
+     "traction_groove_depth": 1.0,
+     "lightening_holes": 0,
+     "lightening_hole_diameter": 10.0,
+     "mounting_holes": 0,
+     "mounting_hole_diameter": 3.2,
+     "mounting_hole_pcd": 22.0,
+     "edge_fillet": 0.0,
+     "edge_chamfer": 0.0,
+     "include_tire": false,
+     "tire_thickness": 3.0
+    }
+   ]
+  }
+ },
+ "h2_ball_screw": {
+  "request": "Use an actual preloaded recirculating ball screw and matching ball nut to convert stepper rotation into linear travel. I need the moving nut and the recirculation hardware in the assembly, with the preload modeled.",
+  "rows": null,
+  "note": "no specification saved"
+ },
+ "h2_bench_feet": {
+  "request": "Give me a 126 × 82 × 8 mm bench plate with four separate Ø18 × 12 mm cylindrical feet. Put the feet underneath on a centered 96 × 54 mm rectangular pattern, and secure each with its own M3 screw from above.",
+  "rows": [
+   {
+    "quote": "126 × 82 × 8 mm",
+    "start": 10,
+    "end": 25,
+    "asked": "126 × 82 × 8 mm",
+    "thing": "Bench plate: size",
+    "measured": "126 × 82 × 8 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "four separate",
+    "start": 43,
+    "end": 56,
+    "asked": "4",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what is counted can't be told"
+   },
+   {
+    "quote": "Ø18",
+    "start": 57,
+    "end": 60,
+    "asked": "18 mm (no unit given; read as mm)",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “separate”"
+   },
+   {
+    "quote": "12 mm",
+    "start": 63,
+    "end": 68,
+    "asked": "12 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "which size of the foot is meant isn't said"
+   },
+   {
+    "quote": "96 × 54 mm",
+    "start": 125,
+    "end": 135,
+    "asked": "96 × 54 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “pattern”"
+   },
+   {
+    "quote": "M3 screw",
+    "start": 186,
+    "end": 194,
+    "asked": "M3",
+    "thing": "Screws in the machine",
+    "measured": "4 × M3",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "plate": [
+    "Bench plate",
+    {
+     "length": 126.0,
+     "width": 82.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "foot_1": [
+    "Foot 1",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "foot_2": [
+    "Foot 2",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "foot_3": [
+    "Foot 3",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "foot_4": [
+    "Foot 4",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 12.0,
+     "diameter": 18.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "h2_blind_seat": {
+  "request": "Put one 626 bearing in the middle of a 64 × 56 × 10 mm coupon. It should sit flush in a blind pocket entered from above, with solid material below the pocket. Leave this as a bearing-seat sample without a shaft.",
+  "rows": [
+   {
+    "quote": "one 626 bearing",
+    "start": 4,
+    "end": 19,
+    "asked": "1 × ball bearing 626",
+    "thing": "Bearings",
+    "measured": "1 × Ball bearing 626",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "64 × 56 × 10 mm",
+    "start": 39,
+    "end": 54,
+    "asked": "64 × 56 × 10 mm",
+    "thing": "Coupon: size",
+    "measured": "64 × 56 × 10 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "coupon": [
+    "Coupon",
+    {
+     "base_shape": "box",
+     "length": 64.0,
+     "width": 56.0,
+     "height": 10.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "bearing": [
+    "Bearing",
+    {
+     "designation": "626",
+     "bore_diameter": 6.0,
+     "outer_diameter": 19.0,
+     "width": 6.0
+    }
+   ]
+  }
+ },
+ "h2_capture": {
+  "request": "I need a three-piece retaining sandwich: a 106 × 78 × 10 mm lower plate, a Ø68 × 7 mm round mask with a Ø36 mm clear center, and an 82 × 62 × 5 mm top cover. Center all three and clamp them together with four M3 screws through both upper pieces into the lower plate.",
+  "rows": null,
+  "note": "no specification saved"
+ },
+ "h2_catalog_servo": {
+  "request": "Build the linkage around the exact purchased Hitec HS-55 servo with its real spline and matching horn. The servo and horn must appear as the specified bought parts in the bill of materials.",
+  "rows": null,
+  "note": "no specification saved"
+ },
+ "h2_corner_fixture": {
+  "request": "A corner locating jig for the bench: 132 × 116 × 9 mm base, two identical L brackets with 30 mm feet, 32 mm upright legs, 36 mm widths and 5 mm stock. Put them at right angles to make two adjacent sides of a square pocket, with both feet outside the pocket. The upright faces facing the pocket should each be 25 mm from the base center. Two M3 bolts per bracket.",
+  "rows": [
+   {
+    "quote": "132 × 116 × 9 mm",
+    "start": 37,
+    "end": 53,
+    "asked": "132 × 116 × 9 mm",
+    "thing": "Base Plate: size",
+    "measured": "132 × 116 × 9 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two identical L brackets",
+    "start": 60,
+    "end": 84,
+    "asked": "2",
+    "thing": "Bracket A, Bracket B",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "30 mm",
+    "start": 90,
+    "end": 95,
+    "asked": "30 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “foot”"
+   },
+   {
+    "quote": "32 mm",
+    "start": 102,
+    "end": 107,
+    "asked": "32 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “leg”"
+   },
+   {
+    "quote": "36 mm",
+    "start": 122,
+    "end": 127,
+    "asked": "36 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “width”"
+   },
+   {
+    "quote": "5 mm",
+    "start": 139,
+    "end": 143,
+    "asked": "5 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “stock”"
+   },
+   {
+    "quote": "two adjacent sides",
+    "start": 184,
+    "end": 202,
+    "asked": "2",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “side”"
+   },
+   {
+    "quote": "25 mm",
+    "start": 309,
+    "end": 314,
+    "asked": "25 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "a position, not a size"
+   },
+   {
+    "quote": "Two M3 bolts",
+    "start": 337,
+    "end": 349,
+    "asked": "2 × M3 each",
+    "thing": "Bracket A, Bracket B: M3 screws in each",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "base": [
+    "Base Plate",
+    {
+     "length": 132.0,
+     "width": 116.0,
+     "thickness": 9.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket_a": [
+    "Bracket A",
+    {
+     "base_length": 30.0,
+     "upright_height": 32.0,
+     "width": 36.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket_b": [
+    "Bracket B",
+    {
+     "base_length": 30.0,
+     "upright_height": 32.0,
+     "width": 36.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ]
+  }
+ },
+ "h2_dual_face": {
+  "request": "Use a single 166 × 82 × 9 mm plate as a two-sided motor fit-up. Fit two StepperOnline 17HS19-2004S1 motors flush on opposite faces, at 39 mm each side of center along the long axis. Each shaft must come out the far side of its own mounting face. Use all four mounting screws on each motor. No wheels or gears.",
+  "rows": [
+   {
+    "quote": "166 × 82 × 9 mm",
+    "start": 13,
+    "end": 28,
+    "asked": "166 × 82 × 9 mm",
+    "thing": "Mounting plate: size",
+    "measured": "166 × 82 × 9 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two-sided",
+    "start": 40,
+    "end": 49,
+    "asked": "2",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “sided”"
+   },
+   {
+    "quote": "two StepperOnline 17HS19-2004S1 motors",
+    "start": 68,
+    "end": 106,
+    "asked": "2 × StepperOnline 17HS19-2004S1 motor",
+    "thing": "Motors",
+    "measured": "2 × StepperOnline 17HS19-2004S1 stepper motor (NEMA 17, 59 N·cm)",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "39 mm",
+    "start": 135,
+    "end": 140,
+    "asked": "39 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "four mounting screws",
+    "start": 254,
+    "end": 274,
+    "asked": "4 each",
+    "thing": "Motor A, Motor B: screws in each",
+    "measured": "4",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "plate": [
+    "Mounting plate",
+    {
+     "length": 166.0,
+     "width": 82.0,
+     "thickness": 9.0,
+     "corner_radius": 8.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor_a": [
+    "Motor A",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ],
+   "motor_b": [
+    "Motor B",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 48.0,
+     "shaft_diameter": 5.0,
+     "shaft_length": 24.0,
+     "shaft_flat_across": 4.5,
+     "shaft_flat_length": 15.0,
+     "mass_g": 390.0,
+     "holding_torque_ncm": 59.0,
+     "rated_current_a": 2.0,
+     "step_angle_deg": 1.8,
+     "designation": "StepperOnline 17HS19-2004S1 stepper motor"
+    }
+   ]
+  }
+ },
+ "h2_guide_insert": {
+  "request": "A replaceable guide insert for a fixture: Ø32 mm outside, Ø14 mm through bore, 16 mm tall. Sit it centered on a 92 × 70 × 8 mm shoe with a matching Ø14 mm through-hole. Fasten the insert with three M3 screws from beneath the shoe on a Ø24 mm bolt circle.",
+  "rows": [
+   {
+    "quote": "Ø32 mm",
+    "start": 42,
+    "end": 48,
+    "asked": "32 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "it could be the whole machine or its main part"
+   },
+   {
+    "quote": "Ø14 mm",
+    "start": 58,
+    "end": 64,
+    "asked": "14 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "16 mm tall",
+    "start": 79,
+    "end": 89,
+    "asked": "16 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "a size FORGE does not look up (inside sizes, holes, spacings)"
+   },
+   {
+    "quote": "92 × 70 × 8 mm",
+    "start": 112,
+    "end": 126,
+    "asked": "92 × 70 × 8 mm",
+    "thing": "Shoe: size",
+    "measured": "92 × 70 × 8 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "Ø14 mm",
+    "start": 148,
+    "end": 154,
+    "asked": "14 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "three M3 screws",
+    "start": 192,
+    "end": 207,
+    "asked": "3 × M3",
+    "thing": "Screws in the machine",
+    "measured": "3 × M3",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "Ø24 mm",
+    "start": 235,
+    "end": 241,
+    "asked": "24 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “circle”"
+   }
+  ],
+  "sizes": {
+   "shoe": [
+    "Shoe",
+    {
+     "length": 92.0,
+     "width": 70.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "shoe_hole": [
+    "Shoe center hole",
+    {
+     "base_shape": "tube",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 8.0,
+     "diameter": 14.0,
+     "inner_diameter": 1.0
+    }
+   ],
+   "insert": [
+    "Guide insert",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 16.0,
+     "diameter": 32.0,
+     "inner_diameter": 14.0
+    }
+   ]
+  }
+ },
+ "h2_inspection_bridge": {
+  "request": "I need a freestanding inspection bridge. The crosspiece is 142 × 46 × 8 mm. Use two solid 28 × 46 mm end blocks, 34 mm tall, with their outer faces flush with the crosspiece ends. Screw down into each block with two M4 screws. Leave the passage open underneath.",
+  "rows": [
+   {
+    "quote": "142 × 46 × 8 mm",
+    "start": 59,
+    "end": 74,
+    "asked": "142 × 46 × 8 mm",
+    "thing": "Crosspiece: size",
+    "measured": "142 × 46 × 8 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two solid 28 × 46 mm end blocks",
+    "start": 80,
+    "end": 111,
+    "asked": "2",
+    "thing": "Left end block, Right end block",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "28 × 46 mm",
+    "start": 90,
+    "end": 100,
+    "asked": "28 × 46 mm",
+    "thing": "Left end block, Right end block: size",
+    "measured": "28 × 46 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "34 mm tall",
+    "start": 113,
+    "end": 123,
+    "asked": "34 mm",
+    "thing": "Left end block, Right end block: height",
+    "measured": "34 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two M4 screws",
+    "start": 212,
+    "end": 225,
+    "asked": "2 × M4 each",
+    "thing": "Left end block, Right end block: M4 screws in each",
+    "measured": "2",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "crosspiece": [
+    "Crosspiece",
+    {
+     "length": 142.0,
+     "width": 46.0,
+     "thickness": 8.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "block_left": [
+    "Left end block",
+    {
+     "base_shape": "box",
+     "length": 28.0,
+     "width": 46.0,
+     "height": 34.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "block_right": [
+    "Right end block",
+    {
+     "base_shape": "box",
+     "length": 28.0,
+     "width": 46.0,
+     "height": 34.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "h2_lap_splice": {
+  "request": "Join a 96 × 34 × 9 mm strip and a 76 × 34 × 5 mm strip end to end with a 24 mm lap. Put the thinner strip on top and run two M3 screws down through it into the thick strip.",
+  "rows": [
+   {
+    "quote": "96 × 34 × 9 mm",
+    "start": 7,
+    "end": 21,
+    "asked": "96 × 34 × 9 mm",
+    "thing": "Thick strip, Thin strip: size (1 of 2)",
+    "measured": "96 × 34 × 9 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "76 × 34 × 5 mm",
+    "start": 34,
+    "end": 48,
+    "asked": "76 × 34 × 5 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “end”"
+   },
+   {
+    "quote": "24 mm",
+    "start": 73,
+    "end": 78,
+    "asked": "24 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “lap”"
+   },
+   {
+    "quote": "two M3 screws",
+    "start": 121,
+    "end": 134,
+    "asked": "2 × M3",
+    "thing": "Screws in the machine",
+    "measured": "2 × M3",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "thick_strip": [
+    "Thick strip",
+    {
+     "base_shape": "box",
+     "length": 96.0,
+     "width": 34.0,
+     "height": 9.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "thin_strip": [
+    "Thin strip",
+    {
+     "base_shape": "box",
+     "length": 76.0,
+     "width": 34.0,
+     "height": 5.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "h2_mixed_seats": {
+  "request": "Build a bearing comparison coupon, 112 × 54 × 12 mm. Seat a 6000 and a 6200 flush in the same face, with centers 46 mm apart along the long centerline and symmetric about the middle. Each stepped recess should open through a Ø12 mm hole behind the bearing. No shaft.",
+  "rows": [
+   {
+    "quote": "112 × 54 × 12 mm",
+    "start": 35,
+    "end": 51,
+    "asked": "112 × 54 × 12 mm",
+    "thing": "Coupon plate: size",
+    "measured": "112 × 54 × 12 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "6000",
+    "start": 60,
+    "end": 64,
+    "asked": "6000",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "FORGE does not read this kind of number"
+   },
+   {
+    "quote": "6200",
+    "start": 71,
+    "end": 75,
+    "asked": "6200",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "FORGE does not read this kind of number"
+   },
+   {
+    "quote": "46 mm apart",
+    "start": 113,
+    "end": 124,
+    "asked": "46 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "a distance between centres or holes"
+   },
+   {
+    "quote": "Ø12 mm",
+    "start": 225,
+    "end": 231,
+    "asked": "12 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “hole”"
+   }
+  ],
+  "sizes": {
+   "coupon": [
+    "Coupon plate",
+    {
+     "length": 112.0,
+     "width": 54.0,
+     "thickness": 12.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bearing_6000": [
+    "Bearing 6000",
+    {
+     "designation": "6000",
+     "bore_diameter": 10.0,
+     "outer_diameter": 26.0,
+     "width": 8.0
+    }
+   ],
+   "bearing_6200": [
+    "Bearing 6200",
+    {
+     "designation": "6200",
+     "bore_diameter": 10.0,
+     "outer_diameter": 30.0,
+     "width": 9.0
+    }
+   ]
+  }
+ },
+ "h2_motor_coupon": {
+  "request": "Make a 92 × 66 × 9 mm motor-fit coupon for a generic NEMA 17 with a 36 mm body and a 30 mm shaft. Set the shaft axis 17 mm from the plate center along the long direction. The motor bolts to the back with all four mounting screws, and the pilot and shaft must pass into or through the plate as appropriate. Leave the shaft bare.",
+  "rows": [
+   {
+    "quote": "92 × 66 × 9 mm",
+    "start": 7,
+    "end": 21,
+    "asked": "92 × 66 × 9 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "which sizes of the motor are meant isn't said"
+   },
+   {
+    "quote": "NEMA 17",
+    "start": 53,
+    "end": 60,
+    "asked": "1 × NEMA 17 motor",
+    "thing": "Motors",
+    "measured": "1 × NEMA 17 stepper motor",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   },
+   {
+    "quote": "36 mm",
+    "start": 68,
+    "end": 73,
+    "asked": "36 mm",
+    "thing": "Motor: body length",
+    "measured": "36 mm",
+    "status": "matches",
+    "basis": "the part's own dimension",
+    "why": ""
+   },
+   {
+    "quote": "30 mm",
+    "start": 85,
+    "end": 90,
+    "asked": "30 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “shaft”"
+   },
+   {
+    "quote": "17 mm",
+    "start": 117,
+    "end": 122,
+    "asked": "17 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "a position, not a size"
+   },
+   {
+    "quote": "four mounting screws",
+    "start": 208,
+    "end": 228,
+    "asked": "4",
+    "thing": "Screws in the machine",
+    "measured": "4 × M3",
+    "status": "matches",
+    "basis": "counted",
+    "why": ""
+   }
+  ],
+  "sizes": {
+   "plate": [
+    "Mounting plate",
+    {
+     "length": 92.0,
+     "width": 66.0,
+     "thickness": 9.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "motor": [
+    "Motor",
+    {
+     "flange": 42.3,
+     "bolt_square": 31.0,
+     "pilot_diameter": 22.0,
+     "pilot_height": 2.0,
+     "shaft_diameter": 5.0,
+     "mount_thread_diameter": 3.0,
+     "mount_thread_depth": 4.5,
+     "body_length": 36.0,
+     "shaft_length": 30.0,
+     "mass_g": 0.0,
+     "holding_torque_ncm": 0.0
+    }
+   ]
+  }
+ },
+ "h2_nesting_demo": {
+  "request": "For a nesting sample, make three separate concentric pieces. Start with a flat Ø76 × 8 mm base. Seat a Ø30 mm solid plug, 11 mm tall, at its center. Around the plug put a Ø54 mm outside ring, 8 mm tall, with 0.40 mm clearance across the diameter. Plug and ring both sit directly on the base.",
+  "rows": [
+   {
+    "quote": "three separate concentric pieces",
+    "start": 27,
+    "end": 59,
+    "asked": "3",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “piece”"
+   },
+   {
+    "quote": "Ø76",
+    "start": 79,
+    "end": 82,
+    "asked": "76 mm (no unit given; read as mm)",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “flat”"
+   },
+   {
+    "quote": "8 mm",
+    "start": 85,
+    "end": 89,
+    "asked": "8 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "which size of the base is meant isn't said"
+   },
+   {
+    "quote": "Ø30 mm",
+    "start": 103,
+    "end": 109,
+    "asked": "30 mm",
+    "thing": "Solid plug: diameter",
+    "measured": "30 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "11 mm tall",
+    "start": 122,
+    "end": 132,
+    "asked": "11 mm",
+    "thing": "Solid plug: height",
+    "measured": "11 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "Ø54 mm",
+    "start": 171,
+    "end": 177,
+    "asked": "54 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "8 mm tall",
+    "start": 192,
+    "end": 201,
+    "asked": "8 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "0.40 mm",
+    "start": 208,
+    "end": 215,
+    "asked": "0.4 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "a distance whose two ends aren't named"
+   }
+  ],
+  "sizes": {
+   "base": [
+    "Base plate",
+    {
+     "length": 76.0,
+     "width": 76.0,
+     "thickness": 8.0,
+     "corner_radius": 20.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "plug": [
+    "Solid plug",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 11.0,
+     "diameter": 30.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "ring": [
+    "Outside ring",
+    {
+     "base_shape": "tube",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 8.0,
+     "diameter": 54.0,
+     "inner_diameter": 30.4
+    }
+   ]
+  }
+ },
+ "h2_opposed_fences": {
+  "request": "Make a bench guide from a 160 × 94 × 10 mm base and two mirror-facing L brackets. Each bracket has a 32 mm foot, a 38 mm upright, a width of 48 mm and 5 mm stock. Leave a 44 mm clear channel between the two upright faces facing the channel. Bolt each foot to the base with two M3 screws.",
+  "rows": [
+   {
+    "quote": "160 × 94 × 10 mm",
+    "start": 26,
+    "end": 42,
+    "asked": "160 × 94 × 10 mm",
+    "thing": "Base plate: size",
+    "measured": "160 × 94 × 10 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "two mirror",
+    "start": 52,
+    "end": 62,
+    "asked": "2",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what is counted can't be told"
+   },
+   {
+    "quote": "32 mm",
+    "start": 101,
+    "end": 106,
+    "asked": "32 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “foot”"
+   },
+   {
+    "quote": "38 mm",
+    "start": 115,
+    "end": 120,
+    "asked": "38 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “upright”"
+   },
+   {
+    "quote": "48 mm",
+    "start": 141,
+    "end": 146,
+    "asked": "48 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "the request gives more than one value here"
+   },
+   {
+    "quote": "5 mm",
+    "start": 151,
+    "end": 155,
+    "asked": "5 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "the request gives more than one value here"
+   },
+   {
+    "quote": "44 mm",
+    "start": 171,
+    "end": 176,
+    "asked": "44 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “channel”"
+   },
+   {
+    "quote": "two upright faces",
+    "start": 203,
+    "end": 220,
+    "asked": "2",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “face”"
+   },
+   {
+    "quote": "two M3 screws",
+    "start": 273,
+    "end": 286,
+    "asked": "2 × M3",
+    "thing": "Screws in the machine",
+    "measured": "4 × M3",
+    "status": "not compared",
+    "basis": "counted",
+    "why": "a number for each of several parts, and which parts can't be told"
+   }
+  ],
+  "sizes": {
+   "base": [
+    "Base plate",
+    {
+     "length": 160.0,
+     "width": 94.0,
+     "thickness": 10.0,
+     "corner_radius": 4.0,
+     "corner_holes": false,
+     "corner_hole_diameter": 3.4,
+     "corner_hole_inset": 6.0,
+     "pattern": "none",
+     "grid_rows": 2,
+     "grid_cols": 2,
+     "grid_spacing_x": 31.0,
+     "grid_spacing_y": 31.0,
+     "circle_count": 6,
+     "circle_pcd": 40.0,
+     "pattern_hole_diameter": 3.4,
+     "center_hole_diameter": 0.0,
+     "countersink": false,
+     "countersink_diameter": 6.5,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket_left": [
+    "Left bracket",
+    {
+     "base_length": 32.0,
+     "upright_height": 38.0,
+     "width": 48.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ],
+   "bracket_right": [
+    "Right bracket",
+    {
+     "base_length": 32.0,
+     "upright_height": 38.0,
+     "width": 48.0,
+     "thickness": 5.0,
+     "bend_radius": 3.0,
+     "base_holes": 2,
+     "upright_holes": 0,
+     "hole_diameter": 3.4,
+     "slotted_holes": false,
+     "slot_length": 6.0,
+     "gusset": false,
+     "gusset_thickness": 4.0,
+     "gusset_size": 20.0,
+     "edge_fillet": 2.0,
+     "edge_chamfer": 0.0
+    }
+   ]
+  }
+ },
+ "h2_pin_gauge": {
+  "request": "Model a Ø10 × 46 mm loose gauge pin centered through a 68 × 46 × 12 mm rectangular gauge block. Leave 0.30 mm diametral clearance and center the pin through the thickness so the same length sticks out on either side.",
+  "rows": [
+   {
+    "quote": "Ø10",
+    "start": 8,
+    "end": 11,
+    "asked": "10 mm (no unit given; read as mm)",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "what this size belongs to can't be told"
+   },
+   {
+    "quote": "46 mm",
+    "start": 14,
+    "end": 19,
+    "asked": "46 mm",
+    "thing": "Gauge Pin: diameter",
+    "measured": "10 mm",
+    "status": "not compared",
+    "basis": "measured on the solid",
+    "why": "another size of the same part is this number, so which one is meant is not certain"
+   },
+   {
+    "quote": "68 × 46 × 12 mm",
+    "start": 55,
+    "end": 70,
+    "asked": "68 × 46 × 12 mm",
+    "thing": "Gauge Block: size",
+    "measured": "68 × 46 × 12 mm",
+    "status": "matches",
+    "basis": "measured on the solid",
+    "why": ""
+   },
+   {
+    "quote": "0.30 mm",
+    "start": 102,
+    "end": 109,
+    "asked": "0.3 mm",
+    "thing": "",
+    "measured": null,
+    "status": "not compared",
+    "basis": null,
+    "why": "no part here is called “clearance”"
+   }
+  ],
+  "sizes": {
+   "block": [
+    "Gauge Block",
+    {
+     "base_shape": "box",
+     "length": 68.0,
+     "width": 46.0,
+     "height": 12.0,
+     "diameter": 40.0,
+     "inner_diameter": 20.0
+    }
+   ],
+   "pin": [
+    "Gauge Pin",
+    {
+     "base_shape": "cylinder",
+     "length": 50.0,
+     "width": 50.0,
+     "height": 46.0,
+     "diameter": 10.0,
+     "inner_diameter": 20.0
+    }
+   ]
+  }
+ },
+ "h2_vacuum_pickup": {
+  "request": "Make a vacuum pickup head with a functioning pump, flexible suction cup and sealed vacuum circuit. The acceptance check must establish that the cup will hold a porous workpiece when the pump runs.",
+  "rows": null,
+  "note": "no specification saved"
+ }
+}
